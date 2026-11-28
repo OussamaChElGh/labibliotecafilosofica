@@ -47,42 +47,179 @@ if (dashboardRoute) {
 if (catalog) {
   const form = catalog.querySelector("form");
   const search = form.elements.q;
-  const category = form.elements.tema;
+  const clearBtn = form.querySelector("[data-clear-search]");
+  const genreSelect = catalog.querySelector('select[name="genero"], select[name="tema"]');
+  const langSelect = catalog.querySelector('select[name="idioma"]');
+  const sortSelect = catalog.querySelector('select[name="orden"]');
+  const facetsBar = catalog.querySelector(".catalog-facets");
+  const typeTabs = [...catalog.querySelectorAll("[data-type-tab]")];
+  const quickBtns = [...catalog.querySelectorAll("[data-quick-query]")];
+  const activeBox = catalog.querySelector("[data-active-filters]");
+  const resetBtn = catalog.querySelector("[data-reset-filters]");
+  const grid = catalog.querySelector(".catalog-grid");
   const status = catalog.querySelector("[data-status]");
-  const parameters = new URLSearchParams(location.search);
-  let pdfOnly = parameters.get("scope") === "pdf";
-  search.value = parameters.get("q") || "";
   const more = catalog.querySelector("[data-more]");
-  const normalize = (value) => value.normalize("NFD").replace(/\p{M}/gu, "").toLocaleLowerCase("es");
-  const cards = [...catalog.querySelectorAll("[data-search]")].map((element) => ({
+  const normalize = (value) => String(value || "").normalize("NFD").replace(/\p{M}/gu, "").toLocaleLowerCase("es");
+
+  const items = [...catalog.querySelectorAll("[data-search]")].map((element, index) => ({
     element,
+    idx: Number(element.dataset.idx ?? index),
+    type: element.dataset.type || "libro",
+    genres: (element.dataset.genres || element.dataset.category || "").split(/\s+/).filter(Boolean),
+    lang: element.dataset.lang || "es",
+    online: element.dataset.online === "true",
+    pdf: element.dataset.pdf === "true",
+    epub: element.dataset.epub === "true",
+    title: element.dataset.title || "",
+    author: element.dataset.author || "",
     text: normalize(element.dataset.search),
-    categories: element.dataset.category.split(" "),
   }));
-  const batch = 18;
+
+  const params = new URLSearchParams(location.search);
+  let activeType = params.get("tipo") || (params.get("scope") === "pdf" ? "libro" : "all");
+  search.value = params.get("q") || "";
+  if (genreSelect && params.get("genero")) genreSelect.value = params.get("genero");
+  if (langSelect && params.get("idioma")) langSelect.value = params.get("idioma");
+  if (sortSelect && params.get("orden")) sortSelect.value = params.get("orden");
+
+  const batch = 24;
   let limit = batch;
+  let currentSort = "";
+
+  const renderActiveChips = () => {
+    if (!activeBox) return;
+    activeBox.replaceChildren();
+    const chips = [];
+    if (search.value.trim()) chips.push([`Búsqueda: «${search.value.trim()}»`, () => { search.value = ""; }]);
+    if (activeType !== "all") {
+      const lbl = typeTabs.find((b) => b.dataset.typeTab === activeType)?.textContent.replace(/\s*\(\d+\)/, "") || activeType;
+      chips.push([lbl, () => { activeType = "all"; }]);
+    }
+    if (genreSelect?.value) chips.push([genreSelect.selectedOptions[0]?.textContent.replace(/\s*\(\d+\)/, "") || genreSelect.value, () => { genreSelect.value = ""; }]);
+    if (langSelect?.value) chips.push([langSelect.selectedOptions[0]?.textContent || langSelect.value, () => { langSelect.value = ""; }]);
+    activeBox.hidden = chips.length === 0;
+    for (const [label, onClear] of chips) {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "filter-chip";
+      btn.textContent = `${label} ×`;
+      btn.addEventListener("click", () => { onClear(); refresh(); });
+      activeBox.append(btn);
+    }
+  };
 
   function update() {
-    const words = normalize(search.value.trim()).split(/\s+/).filter(Boolean);
-    let matches = 0;
-    for (const { element, text, categories } of cards) {
-      const match = (!pdfOnly || element.dataset.pdf === "true") && (!category.value || categories.includes(category.value)) && words.every((word) => text.includes(word));
-      if (match) matches++;
-      element.hidden = !match || matches > limit;
+    const sortMode = sortSelect?.value || "destacados";
+    if (grid && sortMode !== currentSort) {
+      currentSort = sortMode;
+      const ordered = [...items].sort((a, b) => {
+        if (sortMode === "titulo") return a.title.localeCompare(b.title, "es");
+        if (sortMode === "autor") return a.author.localeCompare(b.author, "es") || a.title.localeCompare(b.title, "es");
+        return a.idx - b.idx;
+      });
+      for (const it of ordered) grid.append(it.element);
     }
+
+    typeTabs.forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.typeTab === activeType)));
+    if (clearBtn) clearBtn.hidden = !search.value.trim();
+
+    const words = normalize(search.value.trim()).split(/\s+/).filter(Boolean);
+    const gVal = genreSelect?.value || "";
+    const lVal = langSelect?.value || "";
+
+    let matches = 0;
+    const orderedElements = grid ? [...grid.children] : items.map((i) => i.element);
+    const byEl = new Map(items.map((i) => [i.element, i]));
+    for (const el of orderedElements) {
+      const item = byEl.get(el);
+      if (!item) continue;
+      const matchType =
+        activeType === "all" ||
+        (activeType === "online" && item.type === "libro" && item.online) ||
+        item.type === activeType;
+      const matchGenre = !gVal || item.genres.includes(gVal);
+      const matchLang = !lVal || item.lang === lVal;
+      const matchWords = words.every((w) => item.text.includes(w));
+      const match = matchType && matchGenre && matchLang && matchWords;
+      if (match) matches++;
+      el.hidden = !match || matches > limit;
+    }
+
     const shown = Math.min(matches, limit);
-    status.textContent = matches ? `${shown} de ${matches} publicaciones` : "Sin resultados. Prueba otro término o tema.";
-    more.hidden = matches <= limit;
+    status.textContent = matches ? `Mostrando ${shown} de ${matches} resultados` : "Sin resultados. Prueba otro término o quita algún filtro.";
+    if (more) more.hidden = matches <= limit;
+    renderActiveChips();
   }
 
   const refresh = () => { limit = batch; update(); };
   form.hidden = false;
+  if (facetsBar) facetsBar.hidden = false;
   form.addEventListener("submit", (event) => { event.preventDefault(); refresh(); });
-  form.addEventListener("input", refresh);
-  form.addEventListener("reset", () => { pdfOnly = false; requestAnimationFrame(refresh); });
-  more.addEventListener("click", () => { limit += batch; update(); });
+  search.addEventListener("input", refresh);
+  clearBtn?.addEventListener("click", () => { search.value = ""; search.focus(); refresh(); });
+  genreSelect?.addEventListener("change", refresh);
+  langSelect?.addEventListener("change", refresh);
+  sortSelect?.addEventListener("change", refresh);
+  typeTabs.forEach((b) => b.addEventListener("click", () => { activeType = b.dataset.typeTab; refresh(); }));
+  quickBtns.forEach((b) => b.addEventListener("click", () => { search.value = b.dataset.quickQuery; activeType = "all"; if (genreSelect) genreSelect.value = ""; if (langSelect) langSelect.value = ""; refresh(); search.focus(); }));
+  resetBtn?.addEventListener("click", () => { search.value = ""; activeType = "all"; if (genreSelect) genreSelect.value = ""; if (langSelect) langSelect.value = ""; if (sortSelect) sortSelect.value = "destacados"; refresh(); });
+  more?.addEventListener("click", () => { limit += batch; update(); });
   update();
   if (location.hash === "#buscar") search.focus();
+}
+
+// Filtros locales y paginación en las páginas de /libros-pdf-gratis/, géneros, idiomas y autores.
+for (const listing of document.querySelectorAll("[data-shelf-listing]")) {
+  const filters = listing.querySelector("[data-shelf-filters]");
+  const grid = listing.querySelector(".book-grid");
+  if (!grid) continue;
+  const pills = [...listing.querySelectorAll("[data-shelf-filter]")];
+  const query = listing.querySelector("[data-shelf-query]");
+  const status = listing.querySelector("[data-shelf-status]");
+  const moreBtn = listing.querySelector("[data-shelf-more]");
+  const normalize = (v) => String(v || "").normalize("NFD").replace(/\p{M}/gu, "").toLocaleLowerCase("es");
+  const cards = [...grid.children].map((el) => ({
+    el,
+    search: normalize(el.dataset.search || el.textContent),
+    genres: (el.dataset.genres || "").split(/\s+/).filter(Boolean),
+    online: el.dataset.online === "true",
+    pdf: el.dataset.pdf === "true",
+    epub: el.dataset.epub === "true",
+    origin: el.dataset.origin || "",
+  }));
+  const batch = 36;
+  let limit = batch;
+  let active = "all";
+  if (filters) filters.hidden = false;
+
+  const renderShelf = () => {
+    const words = normalize(query?.value.trim() || "").split(/\s+/).filter(Boolean);
+    let matches = 0;
+    for (const c of cards) {
+      const okFilter =
+        active === "all" ||
+        (active === "online" && c.online) ||
+        (active === "pdf" && c.pdf) ||
+        (active === "epub" && c.epub) ||
+        (active === "original" && c.origin === "original") ||
+        (active === "traducido" && c.origin === "traducido") ||
+        c.genres.includes(active);
+      const okWords = words.every((w) => c.search.includes(w));
+      const match = okFilter && okWords;
+      if (match) matches++;
+      c.el.hidden = !match || (moreBtn ? matches > limit : false);
+    }
+    pills.forEach((p) => p.setAttribute("aria-pressed", String(p.dataset.shelfFilter === active)));
+    if (status) {
+      const shown = moreBtn ? Math.min(matches, limit) : matches;
+      status.textContent = matches ? `Mostrando ${shown} de ${matches}` : "Sin coincidencias";
+    }
+    if (moreBtn) moreBtn.hidden = matches <= limit;
+  };
+  pills.forEach((p) => p.addEventListener("click", () => { active = p.dataset.shelfFilter; limit = batch; renderShelf(); }));
+  query?.addEventListener("input", () => { limit = batch; renderShelf(); });
+  moreBtn?.addEventListener("click", () => { limit += batch; renderShelf(); });
+  renderShelf();
 }
 
 const menus = [...document.querySelectorAll(".nav-disclosure")];

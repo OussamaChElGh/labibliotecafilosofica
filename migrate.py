@@ -81,7 +81,7 @@ def shell(title, route, body, description="", noindex=False, schema=None, canoni
 <button class="mobile-menu-toggle" type="button" aria-controls="primary-navigation" aria-expanded="false" hidden>Menú <span aria-hidden="true">☰</span></button><nav class="main-nav" id="primary-navigation" aria-label="Navegación principal">{navigation()}<a class="mobile-library-link" href="/mi-biblioteca/">Mi biblioteca ↗</a></nav>
 <div class="header-tools"><a class="personal-link" href="/mi-biblioteca/">Mi biblioteca</a><a class="header-search" href="/biblioteca/#buscar">{SEARCH_ICON}<span>Buscar</span></a></div></div></header>
 <main id="contenido">{body}</main>
-<footer class="editorial-footer"><div class="footer-explore wrap"><div><p>Una lectura lleva a otra.</p><a class="footer-invitation" href="/libros-pdf-gratis/">Sigue explorando<span aria-hidden="true">↗</span></a></div><nav aria-label="Explorar la biblioteca"><a href="/libros-pdf-gratis/">Libros PDF</a><a href="/historia/">Historia de las ideas</a><a href="/libros-pdf-gratis/autores/">Autores</a><a href="/mi-biblioteca/">Mis libros guardados</a></nav></div><div class="footer-wordmark wrap" aria-hidden="true">La Biblioteca<br><em>Filosófica.</em></div><div class="bar"><a class="brand" href="/">La Biblioteca Filosófica</a><nav aria-label="Información del sitio">
+<footer class="editorial-footer"><div class="footer-explore wrap"><div><p>Una lectura lleva a otra.</p><a class="footer-invitation" href="/libros-pdf-gratis/">Sigue explorando<span aria-hidden="true">↗</span></a></div><nav aria-label="Explorar la biblioteca"><a href="/leer/">Leer online</a><a href="/libros-pdf-gratis/">Libros PDF</a><a href="/resumenes/">Resúmenes</a><a href="/frases/">Frases célebres</a><a href="/rutas/lecturas-ebau-selectividad/">Rutas de lectura</a><a href="/historia/">Historia de las ideas</a><a href="/libros-pdf-gratis/autores/">Autores</a><a href="/mi-biblioteca/">Mis libros guardados</a></nav></div><div class="footer-wordmark wrap" aria-hidden="true">La Biblioteca<br><em>Filosófica.</em></div><div class="bar"><a class="brand" href="/">La Biblioteca Filosófica</a><nav aria-label="Información del sitio">
 <a href="/acerca-de-labibliotecafilosofica/">Acerca de</a><a href="/politica-de-privacidad/">Privacidad</a><a href="/aviso-legal/">Aviso legal</a></nav></div></footer>
 </body></html>"""
 
@@ -100,17 +100,19 @@ FEATURES = (
 def navigation():
     """Menú principal. Enlaza a índices que crecen solos, nunca a libros sueltos."""
     groups = (
-        ('Leer gratis', 'Lectura online y guías', ('Obras completas online', '/leer/'), [
-            ('Resúmenes y guías de lectura', '/resumenes/'),
-            ('Frases célebres', '/frases/'), ('Introducción a la filosofía', '/rutas/introduccion-a-la-filosofia/')]),
-        ('Libros PDF', 'Descarga gratis', ('Todos los libros PDF', '/libros-pdf-gratis/'), [
-            ('Filosofía', '/libros-pdf-gratis/filosofia-pdf/'), ('Por autor', '/libros-pdf-gratis/autores/'),
-            ('Por género', '/libros-pdf-gratis/generos-literarios/'), ('Por idioma', '/libros-pdf-gratis/idiomas/')]),
+        ('Leer gratis', 'Lectura online y descarga', ('Obras completas online', '/leer/'), [
+            ('Catálogo de libros PDF', '/libros-pdf-gratis/'), ('Filosofía en PDF', '/libros-pdf-gratis/filosofia-pdf/'),
+            ('Por género', '/libros-pdf-gratis/generos-literarios/'), ('Por idioma', '/libros-pdf-gratis/idiomas/'),
+            ('Buscador completo', '/biblioteca/')]),
+        ('Guías y rutas', 'Resúmenes, frases y rutas', ('Resúmenes y guías de lectura', '/resumenes/'), [
+            ('Frases célebres', '/frases/'), ('Lecturas EBAU / Selectividad', '/rutas/lecturas-ebau-selectividad/'),
+            ('Estoicismo para empezar', '/rutas/estoicismo-para-empezar/'), ('Novela filosófica para empezar', '/rutas/novela-filosofica-para-empezar/'),
+            ('Introducción a la filosofía', '/rutas/introduccion-a-la-filosofia/')]),
         ('Autores', 'Sus obras, resúmenes y frases', ('Todos los autores', '/libros-pdf-gratis/autores/'), [
             ('Platón', '/libros-pdf-gratis/autores/platon/'), ('Aristóteles', '/libros-pdf-gratis/autores/aristoteles/'),
-            ('Tomás de Aquino', '/libros-pdf-gratis/autores/tomas-de-aquino/'), ('Voltaire', '/libros-pdf-gratis/autores/voltaire/'),
-            ('Nietzsche', '/libros-pdf-gratis/autores/nietzsche/'), ('Albert Camus', '/libros-pdf-gratis/autores/albert-camus/'),
-            ('Hannah Arendt', '/libros-pdf-gratis/autores/hannah-arendt/'), ('Michel Foucault', '/libros-pdf-gratis/autores/michael-foucault/')]),
+            ('Descartes', '/libros-pdf-gratis/autores/descartes/'), ('Nietzsche', '/libros-pdf-gratis/autores/nietzsche/'),
+            ('Voltaire', '/libros-pdf-gratis/autores/voltaire/'), ('Albert Camus', '/libros-pdf-gratis/autores/albert-camus/'),
+            ('Cervantes', '/libros-pdf-gratis/autores/miguel-de-cervantes/'), ('Shakespeare', '/libros-pdf-gratis/autores/william-shakespeare/')]),
         ('Historia', 'Historia de la filosofía', ('Toda la historia', '/historia/'), [
             ('Antigüedad', '/historia-filosofia-en-la-antiguedad/'), ('Edad Media', '/la-filosofia-medieval/'),
             ('Renacimiento y Modernidad', '/historia-filosofia-renacimiento-y-filosofia-moderna/'),

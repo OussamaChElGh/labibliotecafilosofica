@@ -311,7 +311,7 @@ def build(meta, blocks):
                          'data-ad-slot="6569903387" data-ad-format="auto" data-full-width-responsive="true"></ins>'
                          '<script>(adsbygoogle=window.adsbygoogle||[]).push({});</script></aside>')
         aff_q = quote_plus(f'{meta["title"]} {meta["author"]}'.strip())
-        cover_file = PUBLIC / "leer" / slug / "portada-ficha.jpg"
+        cover_file = OUTPUT / "leer" / slug / "portada-ficha.jpg"
         cover_tag = f'<img src="/leer/{escape(slug)}/portada-ficha.jpg" alt="" width="120" height="180" loading="lazy">' if cover_file.exists() else ""
         reader_paper = (f'<aside class="paper-box" data-paper-box aria-label="Edición en papel">'
                         f'<div class="paper-box-cover">{cover_tag}</div><div class="paper-box-body">'
@@ -705,14 +705,32 @@ def update_home(metas):
     home.write_text(document, encoding="utf-8")
 
 
-def update_sitemap(routes):
-    sitemap = OUTPUT / "sitemap.xml"
-    content = sitemap.read_text(encoding="utf-8")
-    missing = [r for r in routes if f"<loc>{BASE}{r}</loc>" not in content]
-    if missing:
-        entries = "".join(f"<url><loc>{BASE}{r}</loc></url>\n" for r in missing)
-        content = content.replace("</urlset>", entries + "</urlset>")
-        sitemap.write_text(content, encoding="utf-8")
+def update_sitemap(routes, metas=()):
+    """Añade las rutas nuevas al sitemap que les toca. sitemap.xml es un índice desde el 27-11-2026:
+    capítulos → sitemap-lectura.xml, resúmenes y frases → sitemap-resumenes.xml, índices → sitemap-core.xml
+    y fichas → sitemap-fichas.xml. /leer/<slug>/ de las obras con ficha redirige a la ficha y no se incluye."""
+    from datetime import date
+    today = date.today().isoformat()
+    redirected = {f'/leer/{m["slug"]}/' for m in metas if m.get("ficha")}
+    files = {name: OUTPUT / f"sitemap-{name}.xml" for name in ("core", "fichas", "resumenes", "lectura")}
+    known = "".join(f.read_text(encoding="utf-8") for f in files.values() if f.exists())
+    pending = {name: [] for name in files}
+    for route in dict.fromkeys(routes):
+        if route in redirected or f"<loc>{BASE}{route}</loc>" in known:
+            continue
+        if route in ("/leer/", "/resumenes/", "/frases/"):
+            name = "core"
+        elif route.endswith("/resumen/") or route.startswith("/frases/"):
+            name = "resumenes"
+        elif route.startswith("/leer/"):
+            name = "lectura"
+        else:
+            name = "fichas"
+        pending[name].append(f"<url><loc>{BASE}{route}</loc><lastmod>{today}</lastmod></url>\n")
+    for name, entries in pending.items():
+        if entries:
+            content = files[name].read_text(encoding="utf-8")
+            files[name].write_text(content.replace("</urlset>", "".join(entries) + "</urlset>"), encoding="utf-8")
 
 
 def update_redirects(metas):
@@ -762,18 +780,37 @@ def remove_stale_chapters(metas):
 
 
 def main():
+    import argparse
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--solo", nargs="+", metavar="SLUG",
+                        help="genera solo estas obras (lectura, ficha y resumen), sin tocar el resto del sitio ni los índices")
+    args = parser.parse_args()
     routes, metas = [], []
     for config in sorted(TEXTS.glob("*.json")):
         meta = json.loads(config.read_text(encoding="utf-8"))
+        if args.solo and meta["slug"] not in args.solo:
+            continue
         blocks = (TEXTS / f'{meta["slug"]}.txt').read_text(encoding="utf-8").split("\n")
         routes += build(meta, blocks)
         if meta.get("ficha"):
             routes.append(write_ficha(meta))
         metas.append(meta)
+    if args.solo:
+        # Regenerar todo reescribe miles de páginas publicadas que hoy difieren de lo que generaría
+        # (ver README): con --solo solo se tocan las obras indicadas, sus redirecciones y el sitemap.
+        missing = set(args.solo) - {m["slug"] for m in metas}
+        if missing:
+            raise SystemExit(f"No existe textos/<slug>.json para: {', '.join(sorted(missing))}")
+        update_sitemap(routes, metas)
+        update_redirects(metas)
+        stale = remove_stale_chapters(metas)
+        print(f"{len(routes)} páginas de {len(metas)} obras generadas" + (f", {stale} capítulos antiguos redirigidos" if stale else "")
+              + ". Ejecuta ahora completar.py con las mismas obras.")
+        return
     ordered = sorted(metas, key=lambda m: m.get("cover", {}).get("number", 99))
     routes += write_quote_pages(ordered)
     routes += write_hubs(ordered)
-    update_sitemap(routes)
+    update_sitemap(routes, metas)
     update_redirects(metas)
     stale = remove_stale_chapters(metas)
     if stale:

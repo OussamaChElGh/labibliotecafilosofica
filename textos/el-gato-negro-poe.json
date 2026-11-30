@@ -1,0 +1,142 @@
+{
+  "slug": "el-gato-negro-poe",
+  "title": "El gato negro",
+  "author": "Edgar Allan Poe",
+  "author_route": "/libros-pdf-gratis/autores/edgar-allan-poe/",
+  "book_route": "/el-gato-negro-poe/",
+  "translator": "Traducción de Pinillos",
+  "edition": "Edición digital de La Biblioteca Filosófica",
+  "description": "Lee online o descarga gratis El gato negro de Edgar Allan Poe en PDF y EPUB: relato completo, resumen y edición cuidada.",
+  "intro": "<p>Publicado en 1843, <em>El gato negro</em> es uno de los relatos más célebres de Edgar Allan Poe sobre la culpa, la perversidad y el descenso a la locura.</p>",
+  "source_url": "https://es.wikisource.org/wiki/El_gato_negro_%28Pinillos_tr.%29",
+  "source_revision": 1040681,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.es",
+  "cover": {
+    "color": "granate",
+    "number": 109,
+    "art": {
+      "file": "el-gato-negro-poe.jpg",
+      "url": "/leer/el-gato-negro-poe/ilustracion.jpg",
+      "credit": "Ilustración editorial de La Biblioteca Filosófica"
+    }
+  },
+  "speakers": {},
+  "chapters": [
+    {
+      "slug": "parte-1",
+      "title": "I. Plutón y el espíritu de perversidad",
+      "summary": "El narrador recuerda su carácter afable y su amor por los animales hasta que el alcoholismo lo lleva a maltratar y ahorcar a su gato negro, Plutón.",
+      "start": 0,
+      "end": 10
+    },
+    {
+      "slug": "parte-2",
+      "title": "II. El incendio y el segundo gato",
+      "summary": "Tras un incendio que destruye su casa, aparece la silueta de un gato en la pared y, poco después, un nuevo gato negro con una mancha blanca en el pecho.",
+      "start": 11,
+      "end": 20
+    },
+    {
+      "slug": "parte-3",
+      "title": "III. El crimen tras el muro",
+      "summary": "La obsesión crece hasta desencadenar el asesinato en el sótano, el emparedamiento del cadáver y la confesión involuntaria ante la policía.",
+      "start": 21,
+      "end": 31
+    }
+  ],
+  "guide": {
+    "short": "Un hombre condenado a muerte relata cómo el alcoholismo y un impulso irracional de perversidad lo llevaron a torturar a su gato Plutón, cometer un asesinato y quedar delatado por el maullido de un segundo gato tras la pared.",
+    "description": "Resumen completo de El gato negro de Edgar Allan Poe: personajes, ideas clave, citas destacadas y descarga gratis en PDF.",
+    "intro": "<p>Publicado en 1843, <em>El gato negro</em> es una de las cumbres del terror psicológico de Edgar Allan Poe. Más que un relato sobrenatural, explora la culpa, la autocondena y la fascinación humana por hacer el mal sabiendo que no debemos hacerlo.</p>",
+    "abstract": "Un hombre condenado a muerte relata cómo el alcoholismo y un impulso irracional de perversidad lo llevaron a torturar a su gato Plutón, cometer un asesinato y quedar delatado por el maullido de un segundo gato tras la pared.",
+    "about": [
+      "Publicado en 1843, El gato negro es una de las cumbres del terror psicológico de Edgar Allan Poe. Más que un relato sobrenatural, explora la culpa, la autocondena y la fascinación humana por hacer el mal sabiendo que no debemos hacerlo."
+    ],
+    "chapters": {
+      "parte-1": "El narrador recuerda su carácter afable hasta que la bebida y la perversidad lo llevan a ahorcar a Plutón.",
+      "parte-2": "Un incendio destruye su casa y aparece un segundo gato negro con una mancha blanca en el pecho.",
+      "parte-3": "El protagonista mata a su esposa en el sótano, la empareda y queda delatado ante la policía."
+    },
+    "characters": [
+      {
+        "name": "El narrador",
+        "text": "Protagonista anónimo que escribe su confesión la víspera de su ejecución."
+      },
+      {
+        "name": "Plutón",
+        "text": "El primer gato negro, símbolo de la lealtad traicionada y de la culpa del narrador."
+      },
+      {
+        "name": "La esposa",
+        "text": "Mujer paciente y compasiva que intenta proteger a los animales y acaba víctima de la furia del narrador."
+      }
+    ],
+    "ideas": [
+      {
+        "title": "El espíritu de perversidad",
+        "text": "El impulso irracional de obrar mal precisamente porque sabemos que está mal."
+      },
+      {
+        "title": "La culpa proyectada",
+        "text": "El protagonista cree ver en el segundo gato un instrumento de venganza sobrenatural, cuando en realidad es su propia conciencia."
+      },
+      {
+        "title": "La soberbia del criminal",
+        "text": "Su exceso de confianza ante la policía provoca que golpee la pared y revele el crimen."
+      }
+    ],
+    "quotes": [
+      {
+        "text": "NO ESPERO ni solicito fe para la narración tan sencilla como extravagante que está a punto de brotar de mi pluma.",
+        "chapter": "parte-1",
+        "by": "El narrador"
+      }
+    ],
+    "faq": [
+      {
+        "q": "¿Es real la historia de El gato negro?",
+        "a": "No, es un relato de ficción gótica publicado por Edgar Allan Poe en agosto de 1843 en The Saturday Evening Post."
+      },
+      {
+        "q": "¿Qué representa el gato negro en el cuento?",
+        "a": "Representa la conciencia culpable del narrador y la incapacidad de escapar de las consecuencias morales de sus propios actos."
+      }
+    ]
+  },
+  "ficha": {
+    "tema": "la culpa, la perversidad y la locura",
+    "resumen": [
+      "Un hombre condenado a muerte relata cómo el alcoholismo y un impulso irracional de perversidad lo llevaron a torturar a su gato Plutón, cometer un asesinato y quedar delatado por el maullido de un segundo gato tras la pared."
+    ],
+    "personajes": [
+      [
+        "El narrador",
+        "Protagonista anónimo que escribe su confesión la víspera de su ejecución."
+      ],
+      [
+        "Plutón",
+        "El primer gato negro, símbolo de la lealtad traicionada y de la culpa del narrador."
+      ],
+      [
+        "La esposa",
+        "Mujer paciente y compasiva que intenta proteger a los animales y acaba víctima de la furia del narrador."
+      ]
+    ],
+    "ideas": [
+      "El espíritu de perversidad: El impulso irracional de obrar mal precisamente porque sabemos que está mal.",
+      "La culpa proyectada: El protagonista cree ver en el segundo gato un instrumento de venganza sobrenatural, cuando en realidad es su propia conciencia.",
+      "La soberbia del criminal: Su exceso de confianza ante la policía provoca que golpee la pared y revele el crimen."
+    ],
+    "faq": [
+      [
+        "¿Es real la historia de El gato negro?",
+        "No, es un relato de ficción gótica publicado por Edgar Allan Poe en agosto de 1843 en The Saturday Evening Post."
+      ],
+      [
+        "¿Qué representa el gato negro en el cuento?",
+        "Representa la conciencia culpable del narrador y la incapacidad de escapar de las consecuencias morales de sus propios actos."
+      ]
+    ]
+  }
+}

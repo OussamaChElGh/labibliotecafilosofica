@@ -1360,11 +1360,6 @@
       "permanent": true
     },
     {
-      "source": "/leer/cuentos-cortos-en-ingles/",
-      "destination": "/cuentos-cortos-en-ingles/",
-      "permanent": true
-    },
-    {
       "source": "/leer/cuentos-de-amor-de-locura-y-de-muerte-horacio-quiroga/",
       "destination": "/cuentos-de-amor-de-locura-y-de-muerte-horacio-quiroga/",
       "permanent": true
@@ -1822,6 +1817,26 @@
     {
       "source": "/leer/voltaire-zadig/",
       "destination": "/voltaire-zadig/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/cuentos-cortos-en-ingles/",
+      "destination": "/cuentos-cortos-en-ingles/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/el-estudiante-de-salamanca-espronceda/",
+      "destination": "/el-estudiante-de-salamanca-espronceda/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/el-si-de-las-ninas-moratin/",
+      "destination": "/el-si-de-las-ninas-moratin/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/rinconete-y-cortadillo-cervantes/",
+      "destination": "/rinconete-y-cortadillo-cervantes/",
       "permanent": true
     }
   ],

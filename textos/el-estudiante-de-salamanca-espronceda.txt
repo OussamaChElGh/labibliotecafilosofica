@@ -1,0 +1,1799 @@
+H|Parte primera
+V|Sus fueros, sus bríos,
+V|sus premáticas, su voluntad.
+V|Quijote.- Parte primera.
+V|Era más de media noche,
+V|antiguas historias cuentan,
+V|cuando en sueño y en silencio
+V|lóbrego envuelta la tierra,
+V|los vivos muertos parecen,
+V|los muertos la tumba dejan.
+V|Era la hora en que acaso
+V|temerosas voces suenan
+V|informes, en que se escuchan
+V|tácitas pisadas huecas,
+V|y pavorosas fantasmas
+V|entre las densas tinieblas
+V|vagan, y aúllan los perros
+V|amedrentados al verlas:
+V|En que tal vez la campana
+V|de alguna arruinada iglesia
+V|da misteriosos sonidos
+V|de maldición y anatema,
+V|que los sábados convoca
+V|a las brujas a su fiesta.
+V|El cielo estaba sombrío,
+V|no vislumbraba una estrella,
+V|silbaba lúgubre el viento,
+V|y allá en el aire, cual negras
+V|fantasmas, se dibujaban
+V|las torres de las iglesias,
+V|y del gótico castillo
+V|las altísimas almenas,
+V|donde canta o reza acaso
+V|temeroso el centinela.
+V|Todo en fin a media noche
+V|reposaba, y tumba era
+V|de sus dormidos vivientes
+V|la antigua ciudad que riega
+V|el Tormes, fecundo río,
+V|nombrado de los poetas,
+V|la famosa Salamanca,
+V|insigne en armas y letras,
+V|patria de ilustres varones,
+V|noble archivo de las ciencias.
+V|Súbito rumor de espadas
+V|cruje y un ¡ay! se escuchó;
+V|un ay moribundo, un ay
+V|que penetra el corazón,
+V|que hasta los tuétanos hiela
+V|y da al que lo oyó temblor.
+V|Un ¡ay! de alguno que al mundo
+V|pronuncia el último adiós.
+V|El ruido
+V|cesó,
+V|un hombre
+V|pasó
+V|embozado,
+V|y el sombrero
+V|recatado
+V|a los ojos
+V|se caló.
+V|Se desliza
+V|y atraviesa
+V|junto al muro
+V|de una iglesia
+V|y en la sombra
+V|se perdió.
+V|Una calle estrecha y alta,
+V|la calle del Ataúd
+V|cual si de negro crespón
+V|lóbrego eterno capuz
+V|la vistiera, siempre oscura
+V|y de noche sin más luz
+V|que la lámpara que alumbra
+V|una imagen de Jesús,
+V|atraviesa el embozado
+V|la espada en la mano aún,
+V|que lanzó vivo reflejo
+V|al pasar frente a la cruz.
+V|Cual suele la luna tras lóbrega nube
+V|con franjas de plata bordarla en redor,
+V|y luego si el viento la agita, la sube
+V|disuelta a los aires en blanco vapor:
+V|Así vaga sombra de luz y de nieblas,
+V|mística y aérea dudosa visión,
+V|ya brilla, o la esconden las densas tinieblas
+V|cual dulce esperanza, cual vana ilusión.
+V|La calle sombría, la noche ya entrada,
+V|la lámpara triste ya pronta a expirar,
+V|que a veces alumbra la imagen sagrada
+V|y a veces se esconde la sombra a aumentar.
+V|El vago fantasma que acaso aparece,
+V|y acaso se acerca con rápido pie,
+V|y acaso en las sombras tal vez desparece,
+V|cual ánima en pena del hombre que fue,
+V|al más temerario corazón de acero
+V|recelo inspirara, pusiera pavor;
+V|al más maldiciente feroz bandolero
+V|el rezo a los labios trajera el temor.
+V|Mas no al embozado, que aún sangre su espada
+V|destila, el fantasma terror infundió,
+V|y, el arma en la mano con fuerza empuñada,
+V|osado a su encuentro despacio avanzó.
+V|Segundo don Juan Tenorio,
+V|alma fiera e insolente,
+V|irreligioso y valiente,
+V|altanero y reñidor:
+V|Siempre el insulto en los ojos,
+V|en los labios la ironía,
+V|nada teme y toda fía
+V|de su espada y su valor.
+V|Corazón gastado, mofa
+V|de la mujer que corteja,
+V|y, hoy despreciándola, deja
+V|la que ayer se le rindió.
+V|Ni el porvenir temió nunca,
+V|ni recuerda en lo pasado
+V|la mujer que ha abandonado,
+V|ni el dinero que perdió.
+V|Ni vio el fantasma entre sueños
+V|del que mató en desafío,
+V|ni turbó jamás su brío
+V|recelosa previsión.
+V|Siempre en lances y en amores,
+V|siempre en báquicas orgías,
+V|mezcla en palabras impías
+V|un chiste y una maldición.
+V|En Salamanca famoso
+V|por su vida y buen talante,
+V|al atrevido estudiante
+V|le señalan entre mil;
+V|fuero le da su osadía,
+V|le disculpa su riqueza,
+V|su generosa nobleza,
+V|su hermosura varonil.
+V|Que en su arrogancia y sus vicios,
+V|caballeresca apostura,
+V|agilidad y bravura
+V|ninguno alcanza a igualar:
+V|Que hasta en sus crímenes mismos,
+V|en su impiedad y altiveza,
+V|pone un sello de grandeza
+V|don Félix de Montemar.
+V|Bella y más segura que el azul del cielo
+V|con dulces ojos lánguidos y hermosos,
+V|donde acaso el amor brilló entre el velo
+V|del pudor que los cubre candorosos;
+V|tímida estrella que refleja al suelo
+V|rayos de luz brillantes y dudosos,
+V|ángel puro de amor que amor inspira,
+V|fue la inocente y desdichada Elvira.
+V|Elvira, amor del estudiante un día,
+V|tierna y feliz y de su amante ufana,
+V|cuando al placer su corazón se abría,
+V|como el rayo del sol rosa temprana;
+V|del fingido amador que la mentía,
+V|la miel falaz que de sus labios mana
+V|bebe en su ardiente sed, el pecho ajeno
+V|de que oculto en la miel hierve el veneno.
+V|Que no descansa de su madre en brazos
+V|más descuidado el candoroso infante,
+V|que ella en los falsos lisonjeros lazos
+V|que teje astuto el seductor amante:
+V|Dulces caricias, lánguidos abrazos,
+V|placeres ¡ay! que duran un instante,
+V|que habrán de ser eternos imagina
+V|la triste Elvira en su ilusión divina.
+V|Que el alma virgen que halagó un encanto
+V|con nacarado sueño en su pureza,
+V|todo lo juzga verdadero y santo,
+V|presta a todo virtud, presta belleza.
+V|Del cielo azul al tachonado manto,
+V|del sol radiante a la inmortal riqueza,
+V|al aire, al campo, a las fragantes flores,
+V|ella añade esplendor, vida y colores.
+V|Cifró en don Félix la infeliz doncella
+V|toda su dicha, de su amor perdida;
+V|fueron sus ojos a los ojos de ella
+V|astros de gloria, manantial de vida.
+V|Cuando sus labios con sus labios sella
+V|cuando su voz escucha embebida,
+V|embriagada del dios que la enamora,
+V|dulce le mira, extática le adora.
+H|Parte segunda
+V|... Except the hollow sea's.
+V|Mourns o'er the beauty of the Cyclades.
+V|Byron.- Don Juan, canto 4. LXXII.
+V|Está la noche serena
+V|de luceros coronada,
+V|terso el azul de los cielos
+V|como transparente gasa.
+V|Melancólica la luna
+V|va trasmontando la espalda
+V|del otero: su alba frente
+V|tímida apenas levanta,
+V|y el horizonte ilumina,
+V|pura virgen solitaria,
+V|y en su blanca luz süave
+V|el cielo y la tierra baña.
+V|Deslízase el arroyuelo,
+V|fúlgida cinta de plata
+V|al resplandor de la luna,
+V|entre franjas de esmeraldas.
+V|Argentadas chispas brillan
+V|entre las espesas ramas,
+V|y en el seno de las flores
+V|tal vez se aduermen las auras.
+V|Tal vez despiertas susurran,
+V|y al desplegarse sus alas,
+V|mecen el blanco azahar,
+V|mueven la aromosa acacia,
+V|y agitan ramas y flores
+V|y en perfumes se embalsaman:
+V|Tal era pura esta noche,
+V|como aquella en que sus alas
+V|los ángeles desplegaron
+V|sobre la primera llama
+V|que amor encendió en el mundo,
+V|del Edén en la morada.
+V|¡Una mujer! ¿Es acaso
+V|blanca silfa solitaria,
+V|que entre el rayo de la luna
+V|tal vez misteriosa vaga?
+V|Blanco es su vestido, ondea
+V|suelto el cabello a la espalda.
+V|Hoja tras hoja las flores
+V|que lleva en su mano, arranca.
+V|Es su paso incierto y tardo,
+V|inquietas son sus miradas,
+V|mágico ensueño parece
+V|que halaga engañoso el alma.
+V|Ora, vedla, mira al cielo,
+V|ora suspira, y se para:
+V|Una lágrima sus ojos
+V|brotan acaso y abrasa
+V|su mejilla; es una ola
+V|del mar que en fiera borrasca
+V|el viento de las pasiones
+V|ha alborotado en su alma.
+V|Tal vez se sienta, tal vez
+V|azorada se levanta;
+V|el jardín recorre ansiosa,
+V|tal vez a escuchar se para.
+V|Es el susurro del viento
+V|es el murmullo del agua,
+V|no es su voz, no es el sonido
+V|melancólico del arpa.
+V|Son ilusiones que fueron:
+V|Recuerdos ¡ay! que te engañan,
+V|sombras del bien que pasó...
+V|Ya te olvidó el que tú amas.
+V|Esa noche y esa luna
+V|las mismas son que miraran
+V|indiferentes tu dicha,
+V|cual ora ven tu desgracia.
+V|¡Ah! llora sí, ¡pobre Elvira!
+V|¡Triste amante abandonada!
+V|Esas hojas de esas flores
+V|que distraída tú arrancas,
+V|¿sabes adónde, infeliz,
+V|el viento las arrebata?
+V|Donde fueron tus amores,
+V|tu ilusión y tu esperanza;
+V|deshojadas y marchitas,
+V|¡pobres flores de tu alma!
+V|Blanca nube de la aurora,
+V|teñida de ópalo y grana,
+V|naciente luz te colora,
+V|refulgente precursora
+V|de la cándida mañana.
+V|Mas ¡ay! que se disipó
+V|tu pureza virginal,
+V|tu encanto el aire llevó
+V|cual la aventura ideal
+V|que el amor te prometió.
+V|Hojas del árbol caídas
+V|juguetes del viento son:
+V|Las ilusiones perdidas
+V|¡ay! son hojas desprendidas
+V|del árbol del corazón.
+V|¡El corazón sin amor!
+V|Triste páramo cubierto
+V|con la lava del dolor,
+V|oscuro inmenso desierto
+V|donde no nace una flor!
+V|Distante un bosque sombrío,
+V|el sol cayendo en la mar,
+V|en la playa un aduar,
+V|y a los lejos un navío
+V|viento en popa navegar;
+V|óptico vidrio presenta
+V|en fantástica ilusión,
+V|y al ojo encantado ostenta
+V|gratas visiones, que aumenta
+V|rica la imaginación.
+V|Tú eres, mujer, un fanal
+V|transparente de hermosura:
+V|¡Ay de ti! si por tu mal
+V|rompe el hombre en su locura
+V|tu misterioso cristal.
+V|Mas ¡ay! dichosa tú, Elvira,
+V|en tu misma desventura,
+V|que aun deleites te procura,
+V|cuando tu pecho suspira,
+V|tu misteriosa locura:
+V|Que es la razón un tormento,
+V|y vale más delirar
+V|sin juicio, que el sentimiento
+V|cuerdamente analizar,
+V|fijo en él el pensamiento.
+V|Vedla, allí va que sueña en su locura,
+V|presente el bien que para siempre huyó.
+V|Dulces palabras con amor murmura:
+V|Piensa que escucha al pérfido que amó.
+V|Vedla, postrada su piedad implora
+V|cual si presente la mirara allí:
+V|Vedla, que sola se contempla y llora,
+V|miradla delirante sonreír.
+V|Y su frente en revuelto remolino
+V|ha enturbiado su loco pensamiento,
+V|como nublo que en negro torbellino
+V|encubre el cielo y amontona el viento.
+V|Y vedla cuidadosa escoger flores,
+V|y las lleva mezcladas en la falda,
+V|y, corona nupcial de sus amores,
+V|se entretiene en tejer una guirnalda.
+V|Y en medio de su dulce desvarío
+V|triste recuerdo el alma le importuna
+V|y al margen va del argentado río,
+V|y allí las flores echa de una en una;
+V|y las sigue su vista en la corriente,
+V|una tras otras rápidas pasar,
+V|y confusos sus ojos y su mente
+V|se siente con sus lágrimas ahogar:
+V|Y de amor canta, y en su tierna queja
+V|entona melancólica canción,
+V|canción que el alma desgarrada deja,
+V|lamento ¡ay! que llaga el corazón.
+V|¿Qué me valen tu calma y tu terneza,
+V|tranquila noche, solitaria luna,
+V|si no calmáis del hado la crudeza,
+V|ni me dais esperanza de fortuna?
+V|¿Qué me valen la gracia y la belleza,
+V|y amar como jamás amó ninguna,
+V|si la pasión que el alma me devora,
+V|la desconoce aquel que me enamora?
+V|Lágrimas interrumpen su lamento,
+V|inclinan sobre el pecho su semblante,
+V|y de ella en derredor susurra el viento
+V|sus últimas palabras, sollozante.
+V|. . . . . . . . . . . . . . . . . . . . . . . . . . . .
+V|. . . . . . . . . . . . . . . . . . . . . . . . . . . .
+V|. . . . . . . . . . . . . . . . . . . . . . . . . . . .
+V|. . . . . . . . . . . . . . . . . . . . . . . . . . . .
+V|Murió de amor la desdichada Elvira,
+V|cándida rosa que agostó el dolor,
+V|süave aroma que el viajero aspira
+V|y en sus alas el aura arrebató.
+V|Vaso de bendición, ricos colores
+V|reflejó en su cristal la luz del día,
+V|mas la tierra empañó sus resplandores,
+V|y el hombre lo rompió con mano impía.
+V|Una ilusión acarició su mente:
+V|Alma celeste para amar nacida,
+V|era el amor de su vivir la fuente,
+V|estaba junto a su ilusión su vida.
+V|Amada del Señor, flor venturosa,
+V|llena de amor murió y de juventud:
+V|Despertó alegre una alborada hermosa,
+V|y a la tarde durmió en el ataúd.
+V|Mas despertó también de su locura
+V|al término postrero de su vida,
+V|y al abrirse a sus pies la sepultura,
+V|volvió a su mente la razón perdida.
+V|¡La razón fría! ¡La verdad amarga!
+V|¡El bien pasado y el dolor presente!...
+V|¡Ella feliz! ¡que de tan dura carga
+V|sintió el peso al morir únicamente!
+V|Y conociendo ya su fin cercano,
+V|su mejilla una lágrima abrasó;
+V|y así al infiel con temblorosa mano,
+V|moribunda su víctima escribió:
+V|«Voy a morir: perdona si mi acento
+V|vuela importuno a molestar tu oído:
+V|Él es, don Félix, el postrer lamento
+V|de la mujer que tanto te ha querido.
+V|La mano helada de la muerte siento...
+V|Adiós: ni amor ni compasión te pido...
+V|Oye y perdona si al dejar el mundo,
+V|arranca un ¡ay! su angustia al moribundo.
+V|»¡Ah! para siempre adiós. Por ti mi vida
+V|dichosa un tiempo resbalar sentí,
+V|y la palabra de tu boca oída,
+V|éxtasis celestial fue para mí.
+V|Mi mente aún goza la ilusión querida
+V|que para siempre ¡mísera! perdí...
+V|¡Ya todo huyó, desapareció contigo!
+V|¡Dulces horas de amor, yo las bendigo!
+V|»Yo las bendigo, sí, felices horas,
+V|presentes siempre en la memoria mía,
+V|imágenes de amor encantadoras,
+V|que aún vienen a halagarme en mi agonía.
+V|Mas ¡ay! volad, huid, engañadoras
+V|sombras, por siempre; mi postrero día
+V|ha llegado: perdón, perdón, ¡Dios mío!,
+V|si aún gozo en recordar mi desvarío.
+V|»Y tú, don Félix, si te causa enojos
+V|que te recuerde yo mi desventura;
+V|piensa están hartos de llorar mis ojos
+V|lágrimas silenciosas de amargura,
+V|y hoy, al tragar la tumba mis despojos,
+V|concede este consuelo a mi tristura;
+V|estos renglones compasivo mira;
+V|y olvida luego para siempre a Elvira.
+V|»Y jamás turbe mi infeliz memoria
+V|con amargos recuerdos tus placeres;
+V|goces te dé el vivir, triunfos la gloria,
+V|dichas el mundo, amor otras mujeres:
+V|Y si tal vez mi lamentable historia
+V|a tu memoria con dolor trajeres,
+V|llórame, sí; pero palpite exento
+V|tu pecho de roedor remordimiento.
+V|»Adiós por siempre, adiós: un breve instante
+V|siento de vida, y en mi pecho el fuego
+V|aún arde de mi amor; mi vista errante
+V|vaga desvanecida... ¡calma luego,
+V|oh muerte, mi inquietud!... ¡Sola... expirante!...
+V|Ámame: no, perdona: ¡inútil ruego!
+V|¡Adiós! ¡adiós! ¡tu corazón perdí!
+V|-¡Todo acabó en el mundo para mí!»
+V|Así escribió su triste despedida
+V|momentos antes de morir, y al pecho
+V|se estrechó de su madre dolorida,
+V|que en tanto inunda en lágrimas su lecho.
+V|Y exhaló luego su postrer aliento,
+V|y a su madre sus brazos se apretaron
+V|con nervioso y convulso movimiento,
+V|y sus labios un nombre murmuraron.
+V|Y huyó su alma a la mansión dichosa,
+V|do los ángeles moran... Tristes flores
+V|brota la tierra en torno de su losa,
+V|el céfiro lamenta sus amores.
+V|Sobre ella un sauce su ramaje inclina,
+V|sombra le presta en lánguido desmayo,
+V|y allá en la tarde, cuando el sol declina,
+V|baña su tumba en paz su último rayo...
+H|Parte tercera
+V|Cuadro dramático
+V|Sarg. ¿Tenéis más que parar?
+V|Franco. Paro los ojos.
+V|. . . . . . . . . . . . . . . . . . . . . . . .
+V|Los ojos si, los ojos: que descreo
+V|Del que los hizo para tal empleo.
+V|Moreto. San Franco de Sena.
+H|PERSONAS
+V|DON FÉLIX DE MONTEMAR.
+V|DON DIEGO DE PASTRANA.
+V|Seis jugadores.
+V|En derredor de una mesa
+V|hasta seis hombres están,
+V|fija la vista en los naipes,
+V|mientras juegan al parar;
+V|y en sus semblantes se pintan
+V|el despecho y el afán:
+V|Por perder desesperados,
+V|avarientos por ganar.
+V|Reina profundo silencio,
+V|sin que lo rompa jamás
+V|otro ruido que el del oro,
+V|o una voz para jurar.
+V|Pálida lámpara alumbra
+V|con trémula claridad,
+V|negras de humo las paredes
+V|de aquella estancia infernal.
+V|Y el misterioso bramido
+V|se escucha del huracán,
+V|que azota los vidrios frágiles
+V|con sus alas al pasar.
+H|Escena I
+V|JUGADOR 1.º El caballo aún no ha salido.
+V|JUGADOR 2.º ¿Qué carta vino?
+V|JUGADOR 1.º La sota.
+V|JUGADOR 2.º Pues por poco se alborota.
+V|JUGADOR 1.º Un caudal llevo perdido:
+V|¡Voto a Cristo!
+V|JUGADOR 2.º No juréis,
+V|que aún no estáis en la agonía.
+V|JUGADOR 1.º No hay suerte como la mía.
+V|JUGADOR 2.º ¿Y como cuánto perdéis?
+V|JUGADOR 1.º Mil escudos y el dinero
+V|que don Félix me entregó.
+V|JUGADOR 2.º ¿Dónde anda?
+V|JUGADOR 1.º ¡Qué sé yo!
+V|No tardará.
+V|JUGADOR 3.º Envido.
+V|JUGADOR 1.º Quiero.
+H|Escena II
+V|Galán de talle gentil,
+V|la mano izquierda apoyada
+V|en el pomo de la espada,
+V|y el aspecto varonil:
+V|Alta el ala del sombrero
+V|porque descubra la frente,
+V|con airoso continente
+V|entró luego un caballero.
+V|JUGADOR 1.º (Al que entra.)
+V|Don Félix, a buena hora
+V|habéis llegado.
+V|DON FÉLIX ¿Perdisteis?
+V|JUGADOR 1.º El dinero que me disteis
+V|y esta bolsa pecadora.
+V|JUGADOR 2.º Don Félix de Montemar
+V|debe perder. El amor
+V|le negara su favor
+V|cuando le viera ganar.
+V|DON FÉLIX (Con desdén.)
+V|Necesito ahora dinero
+V|y estoy hastiado de amores.
+V|(Al corro, con altivez.)
+V|Dos mil ducados, señores,
+V|por esta cadena quiero.
+V|(Quítase una cadena que lleva al pecho.)
+V|JUGADOR 3.º Alta ponéis la tarifa.
+V|DON FÉLIX (Con altivez.)
+V|La pongo en lo que merece.
+V|Si otra duda se os ofrece,
+V|decid.
+V|(Al corro.)
+V|Se vende y se rifa.
+V|JUGADOR 4.º (Aparte.)
+V|¿Y hay quién sufra tal afrenta?
+V|DON FÉLIX Entre cinco están hallados.
+V|A cuatrocientos ducados
+V|os toca, según mi cuenta.
+V|Al as de oros. Allá va.
+V|(Va echando cartas, que toman los jugadores en silencio.)
+V|Uno, dos...
+V|(Al perdidoso.)
+V|Con vos no cuento.
+V|JUGADOR 1.º Por el motivo lo siento.
+V|JUGADOR 3.º ¡El as! ¡El as! Aquí está.
+V|JUGADOR 1.º Ya ganó.
+V|DON FÉLIX Suerte tenéis.
+V|A un solo golpe de dados
+V|tiro los dos mil ducados.
+V|JUGADOR 3.º ¿En un golpe?
+V|JUGADOR 1.º (A DON FÉLIX.)
+V|Los perdéis.
+V|DON FÉLIX Perdida tengo yo el alma,
+V|y no me importa un ardite.
+V|JUGADOR 3.º Tirad.
+V|DON FÉLIX Al primer embite.
+V|JUGADOR 3.º Tirad pronto.
+V|DON FÉLIX Tened calma:
+V|Que os juego más todavía,
+V|y en cien onzas hago el trato,
+V|y os lleváis este retrato
+V|con marco de pedrería.
+V|JUGADOR 3.º ¿En cien onzas?
+V|DON FÉLIX ¿Qué dudáis?
+V|JUGADOR 1.º (Tomando el retrato.)
+V|¡Hermosa mujer!
+V|JUGADOR 4.º No es caro:
+V|DON FÉLIX ¿Queréis pararlas?
+V|JUGADOR 3.º Las paro.
+V|Más ganaré.
+V|DON FÉLIX Si ganáis
+V|(Se registra todo.)
+V|no tengo otra joya aquí.
+V|JUGADOR 1.º (Mirando el retrato.)
+V|Si esta imagen respira...
+V|DON FÉLIX A estar aquí la jugara
+V|a ella, al retrato y a mí.
+V|JUGADOR 3.º Vengan los dados.
+V|DON FÉLIX Tirad.
+V|JUGADOR 2.º Por don Félix, cien ducados.
+V|JUGADOR 4.º En contra van apostados.
+V|JUGADOR 5.º Cincuenta más. Esperad,
+V|no tiréis.
+V|JUGADOR 2.º Van los cincuenta.
+V|JUGADOR 1.º Yo, sin blanca, a Dios le ruego
+V|por don Félix.
+V|JUGADOR 5.º Hecho el juego.
+V|JUGADOR 3.º ¿Tiro?
+V|DON FÉLIX Tirad con sesenta
+V|de a caballo.
+P|(Todos se agrupan con ansiedad alrededor de la mesa. El JUGADOR 3.º tira los dados.)
+V|JUGADOR 4.º ¿Qué ha salido?
+V|JUGADOR 2.º ¡Mil demonios, que a los dos
+V|nos lleven!
+V|DON FÉLIX (Con calma al 1.º)
+V|¡Bien, vive Dios!
+V|Vuestros ruegos me han valido.
+V|Encomendadme otra vez,
+V|don Juan, al diablo; no sea
+V|que si os oye Dios, me vea
+V|cautivo y esclavo en Fez.
+V|JUGADOR 3.º Don Félix, habéis perdido
+V|sólo el marco, no el retrato,
+V|que entrar la dama en el trato
+V|vuestra intención no habrá sido.
+V|DON FÉLIX ¿Cuánto dierais por la dama?
+V|JUGADOR 3.º Yo, la vida.
+V|DON FÉLIX No la quiero.
+V|Mirad si me dais dinero,
+V|y os la lleváis.
+V|JUGADOR 3.º ¡Buena fama
+V|lograréis entre las bellas
+V|cuando descubran altivas,
+V|que vos las hacéis cautivas,
+V|para en seguida vendellas!
+V|DON FÉLIX Eso a vos no importa nada.
+V|¿Queréis la dama? Os la vendo.
+V|JUGADOR 3.º Yo de pinturas no entiendo.
+V|DON FÉLIX (Con cólera.)
+V|Vos habláis con demasiada
+V|altivez e irreverencia
+V|de una mujer... ¡y si no!...
+V|JUGADOR 3.º De la pintura hablé yo.
+V|TODOS Vamos, paz; no haya pendencia.
+V|DON FÉLIX (Sosegado.)
+V|Sobre mi palabra os juego
+V|mil escudos.
+V|JUGADOR 3.º Van tirados.
+V|DON FÉLIX A otra suerte de esos dados;
+V|y al diablo les prenda fuego.
+H|Escena III
+V|Pálido el rostro, cejijunto el ceño,
+V|y torva la mirada, aunque afligida,
+V|y en ella un firme y decidido empeño
+V|de dar la muerte o de perder la vida,
+V|un hombre entró embozado hasta los ojos,
+V|sobre las juntas cejas el sombrero:
+V|Víbrale el rostro al corazón enojos,
+V|el paso firme, el ánimo altanero.
+V|Encubierta fatídica figura.-
+V|sed de sangre su espíritu secó,
+V|emponzoñó su alma la amargura,
+V|la venganza irritó su corazón.
+V|Junto a don Félix llega- y desatento
+V|no habla a ninguno, ni aun la frente inclina;
+V|y en pie delante de él y el ojo atento,
+V|con iracundo rostro le examina.
+V|Miró también don Félix al sombrío
+V|huésped que en él los ojos enclavó,
+V|y con sarcasmo desdeñoso y frío
+V|fijos en él los suyos, sonrió.
+V|DON FÉLIX Buen hombre, ¿de qué tapiz
+V|se ha escapado, -el que se tapa-
+V|que entre el sombrero y la capa
+V|se os ve apenas la nariz?
+V|DON DIEGO Bien, don Félix, cuadra en vos
+V|esa insolencia importuna.
+V|DON FÉLIX (Al JUGADOR 3.º sin hacer caso de DON DIEGO.)
+V|Perdisteis.
+V|JUGADOR 3.º Sí. La fortuna
+V|se trocó: tiro y van dos.
+V|(Vuelve a tirar.)
+V|DON FÉLIX Gané otra vez.
+V|(Al embozado.)
+V|No he entendido
+V|qué dijisteis, ni hice aprecio
+V|de si hablasteis blando o recio
+V|cuando me habéis respondido.
+V|DON DIEGO A solas hablar querría.
+V|DON FÉLIX Podéis, si os place, empezar,
+V|que por vos no he de dejar
+V|tan honrosa compañía.
+V|Y si Dios aquí os envía
+V|para hacer mi conversión,
+V|no despreciéis la ocasión
+V|de convertir tanta gente,
+V|mientras que yo humildemente
+V|aguardo mi absolución.
+V|DON DIEGO (Desembozándose con ira.)
+V|Don Félix, ¿no conocéis
+V|a don Diego de Pastrana?
+V|DON FÉLIX A vos no, mas sí a una hermana
+V|que imagino que tenéis.
+V|DON DIEGO ¿Y no sabéis que murió?
+V|DON FÉLIX Téngala Dios en su gloria.
+V|DON DIEGO Pienso que sabéis su historia,
+V|y quién fue quien la mató.
+V|DON FÉLIX (Con sarcasmo.)
+V|¡Quizá alguna calentura!
+V|DON DIEGO ¡Mentís vos!
+V|DON FÉLIX Calma, don Diego,
+V|que si vos os morís luego,
+V|es tanta mi desventura,
+V|que aún me lo habrán de achacar,
+V|y es en vano ese despecho,
+V|si se murió, a lo hecho, pecho,
+V|ya no ha de resucitar.
+V|DON DIEGO Os estoy mirando y dudo
+V|si habré de manchar mi espada
+V|con esa sangre malvada,
+V|o echaros al cuello un nudo
+V|con mis manos, y con mengua,
+V|en vez de desafiaros,
+V|el corazón arrancaros
+V|y patearos la lengua.
+V|Que un alma, una vida, es
+V|satisfacción muy ligera,
+V|y os diera mil si pudiera
+V|y os las quitara después.
+V|Juego a mi labio han de dar
+V|abiertas todas tus venas,
+V|que toda su sangre apenas
+V|basta mi sed a calmar.
+V|¡Villano!
+V|(Tira de la espada; TODOS los jugadores se interponen.)
+V|TODOS Fuera de aquí
+V|a armar quimera.
+V|DON FÉLIX (Con calma, levantándose.)
+V|Tened,
+V|don Diego, la espada, y ved
+V|que estoy yo muy sobre mí,
+V|y que me contengo mucho,
+V|no sé por qué, pues tan frío
+V|en mi colérico brío
+V|vuestras injurias escucho.
+V|DON DIEGO (Con furor reconcentrado y con la espada desnuda.)
+V|Salid de aquí; que a fe mía,
+V|que estoy resulto a mataros,
+V|y no alcanzara a libraros
+V|la misma virgen María.
+V|Y es tan cierta mi intención,
+V|tan resuelta está mi alma,
+V|que hasta mi cólera calma
+V|mi firme resolución.
+V|Venid conmigo.
+V|DON FÉLIX Allá voy;
+V|pero si os mato, don Diego,
+V|que no me venga otro luego
+V|a pedirme cuenta. Soy
+V|con vos al punto. Esperad
+V|cuente el dinero... uno... dos...
+V|(A DON DIEGO.)
+V|Son mis ganancias; por vos
+V|pierdo aquí una cantidad
+V|considerable de oro
+V|que iba a ganar... ¿y por qué?
+V|Diez... quince... por no sé qué
+V|cuento de amor...¡un tesoro
+V|perdido!... voy al momento.
+V|Es un puro disparate
+V|empeñarse en que yo os mate;
+V|lo digo, como lo siento.
+V|DON DIEGO Remiso andáis y cobarde
+V|y hablador en demasía.
+V|DON FÉLIX Don Diego, más sangre fría:
+V|para reñir nunca es tarde,
+V|y si aún fuera otro el asunto,
+V|yo os perdonara la prisa:
+V|pidierais vos una misa
+V|por la difunta, y al punto...
+V|DON DIEGO ¡Mal caballero!
+V|DON FÉLIX Don Diego,
+V|mi delito no es gran cosa.
+V|Era vuestra hermana hermosa:
+V|la vi, me amó, creció el fuego,
+V|se murió, no es culpa mía;
+V|y admiro vuestro candor,
+V|que no se mueren de amor
+V|las mujeres de hoy en día.
+V|DON DIEGO ¿Estáis pronto?
+V|DON FÉLIX Están contados.
+V|Vamos andando.
+V|DON DIEGO ¿Os reís?
+V|(Con voz solemne.)
+V|Pensad que a morir venís.
+V|(DON FÉLIX sale tras de él, embolsándose el dinero con indiferencia.)
+V|Son mil trescientos ducados.
+H|Escena IV
+V|Los jugadores.
+V|JUGADOR 1.º Este don Diego Pastrana
+V|es un hombre decidido.
+V|Desde Flandes ha venido
+V|sólo a vengar a su hermana.
+V|JUGADOR 2.º ¡Pues no ha hecho mal disparate!
+V|Me da el corazón su muerte.
+V|JUGADOR 3.º ¿Quién sabe? Acaso la suerte...
+V|JUGADOR 4.º Me alegraré que lo mate.
+H|Parte cuarta
+P|Salió en fin de aquel estado, para caer en el dolor más sombrío, en la más desalentada desesperación y en la mayor amargura y desconsuelo que pueden apoderarse de este pobre corazón humano, que tan positivamente choca y se quebranta con los males, como con vaguedad aspira en algunos momentos, casi siempre sin conseguirlo, a tocar los bienes ligeramente y de pasada.
+P|MIGUEL DE LOS SANTOS ÁLVAREZ. La protección de un sastre.
+P|Spiritus quidem promptus est; caro vero infirma.
+V|Vedle, don Félix es, espada en mano,
+V|sereno el rostro, firme el corazón;
+V|también de Elvira el vengativo hermano
+V|sin piedad a sus pies muerto cayó.
+V|Y con tranquila audacia se adelanta
+V|por la calle fatal del Ataúd;
+V|y ni medrosa aparición le espanta,
+V|ni le turba la imagen de Jesús.
+V|La moribunda lámpara que ardía
+V|trémula lanza su postrer fulgor,
+V|y en honda oscuridad, noche sombría
+V|la misteriosa calle encapotó.
+V|Mueve los pies el Montemar osado
+V|en las tinieblas con incierto giro,
+V|cuando ya un trecho de la calle andado,
+V|súbito junto a él oye un suspiro.
+V|Resbalar por su faz sintió el aliento,
+V|y a su pesar sus nervios se crisparon;
+V|mas pasado el primero movimiento,
+V|a su primera rigidez tornaron.
+V|«¿Quién va?», pregunta con la voz serena,
+V|que ni finge valor, ni muestra miedo,
+V|el alma de invencible vigor llena,
+V|fiado en su tajante de Toledo.
+V|Palpa en torno de sí, y el impío jura,
+V|y a mover vuelve la atrevida planta,
+V|cuando hacia él fatídica figura,
+V|envuelta en blancas ropas, se adelanta.
+V|Flotante y vaga, las espesas nieblas
+V|ya disipa y se anima y va creciendo
+V|con apagada luz, ya en las tinieblas
+V|su argentino blancor va apareciendo.
+V|Ya leve punto de luciente plata,
+V|astro de clara lumbre sin mancilla,
+V|el horizonte lóbrego dilata
+V|y allá en la sombra en lontananza brilla.
+V|Los ojos Montemar fijos en ella,
+V|con más asombro que temor la mira;
+V|tal vez la juzga vagarosa estrella
+V|que en el espacio de los cielos gira.
+V|Tal vez engaño de sus propios ojos,
+V|forma falaz que en su ilusión creó,
+V|o del vino ridículos antojos
+V|que al fin su juicio a alborotar subió.
+V|Mas el vapor del néctar jerezano
+V|nunca su mente a trastornar bastara,
+V|que ya mil veces embriagarse en vano
+V|en frenéticas órgias intentara.
+V|«Dios presume asustarme: ¡ojalá fuera,
+V|-dijo entre sí riendo- el diablo mismo!
+V|que entonces, vive Dios, quién soy supiera
+V|el cornudo monarca del abismo.»
+V|Al pronunciar tan insolente ultraje
+V|la lámpara del Cristo se encendió:
+V|y una mujer velada en blanco traje,
+V|ante la imagen de rodillas vio.
+V|«Bienvenida la luz» -dijo el impío-.
+V|«Gracias a Dios o al diablo»; y con osada,
+V|firme intención y temerario brío,
+V|el paso vuelve a la mujer tapada.
+V|Mientras él anda, al parecer se alejan
+V|la luz, la imagen, la devota dama,
+V|mas si él se para, de moverse dejan:
+V|y lágrima tras lágrima, derrama
+V|de sus ojos inmóviles la imagen.
+V|Mas sin que el miedo ni el dolor que inspira
+V|su planta audaz, ni su impiedad atajen,
+V|rostro a rostro a Jesús, Montemar mira.
+V|-La calle parece se mueve y camina,
+V|faltarle la tierra sintió bajo el pie;
+V|sus ojos la muerta mirada fascina
+V|del Cristo, que intensa clavada está en él.
+V|Y en medio el delirio que embarga su mente,
+V|y achaca él al vino que al fin le embriagó,
+V|la lámpara alcanza con mano insolente
+V|del ara do alumbra la imagen de Dios,
+V|y al rostro la acerca, que el cándido lino
+V|encubre, con ánimo asaz descortés;
+V|mas la luz apaga viento repentino,
+V|y la blanca dama se puso de pie.
+V|Empero un momento creyó que veía
+V|un rostro que vagos recuerdos quizá,
+V|y alegres memorias confusas, traía
+V|de tiempos mejores que pasaron ya.
+V|Un rostro de un ángel que vio en un ensueño,
+V|como un sentimiento que el alma halagó,
+V|que anubla la frente con rígido ceño,
+V|sin que lo comprenda jamás la razón.
+V|Su forma gallarda dibuja en las sombras
+V|el blanco ropaje que ondeante se ve,
+V|y cual si pisara mullidas alfombras,
+V|deslízase leve sin ruido su pie.
+V|Tal vimos al rayo de la luna llena
+V|fugitiva vela de lejos cruzar,
+V|que ya la hinche en popa la brisa serena,
+V|que ya la confunde la espuma del mar.
+V|También la esperanza blanca y vaporosa
+V|así ante nosotros pasa en ilusión,
+V|y el alma conmueve con ansia medrosa
+V|mientras la rechaza la adusta razón.
+V|DON FÉLIX «¡Qué! ¿sin respuesta me deja?
+V|¿No admitís mi compañía?
+V|¿Será quizá alguna vieja
+V|devota?... ¡Chasco sería!
+V|En vano, dueña, es callar,
+V|ni hacerme señas que no;
+V|he resuelto que sí yo,
+V|y os tengo que acompañar.
+V|Y he de saber dónde vais
+V|y si sois hermosa o fea,
+V|quién sois y cómo os llamáis.
+V|Y aun cuando imposible sea,
+V|y fuerais vos Satanás,
+V|con sus llamas y sus cuernos,
+V|hasta en los mismos infiernos,
+V|vos delante y yo detrás,
+V|hemos de entrar, ¡vive Dios!
+V|Y aunque lo estorbara el cielo,
+V|que yo he de cumplir mi anhelo
+V|aun a despecho de vos:
+V|y perdonadme, señora,
+V|si hay en mi empeño osadía,
+V|mas fuera descortesía
+V|dejaros sola a esta hora:
+V|y me va en ello mi fama,
+V|que juro a Dios no quisiera
+V|que por temor se creyera
+V|que no he seguido a una dama.»
+V|Del hondo del pecho profundo gemido,
+V|crujido del vaso que estalla al dolor,
+V|que apenas medroso lastima el oído,
+V|pero que punzante rasga el corazón;
+V|gemido de amargo recuerdo pasado,
+V|de pena presente, de incierto pesar,
+V|mortífero aliento, veneno exhalado
+V|del que encubre el alma ponzoñoso mar;
+V|Gemido de muerte lanzó y silenciosa
+V|la blanca figura su pie resbaló,
+V|cual mueve sus alas sílfide amorosa
+V|que apenas las aguas del lago rizó.
+V|¡Ay el que vio acaso perdida en un día
+V|la dicha que eterna creyó el corazón,
+V|y en noche de nieblas, y en honda agonía
+V|en un mar sin playas muriendo quedó!...
+V|Y solo y llevando consigo en su pecho,
+V|compañero eterno su dolor crüel,
+V|el mágico encanto del alma deshecho,
+V|su pena, su amigo y amante más fiel
+V|miró sus suspiros llevarlos el viento,
+V|sus lágrimas tristes perderse en el mar,
+V|sin nadie que acuda ni entienda su acento,
+V|el cielo y el mundo a su mal...
+V|Y ha visto la luna brillar en el cielo
+V|serena y en calma mientras él lloró,
+V|y ha visto los hombres pasar en el suelo
+V|y nadie a sus quejas los ojos volvió,
+V|y él mismo, la befa del mundo temblando,
+V|su pena en su pecho profunda escondió,
+V|y dentro en su alma su llanto tragando
+V|con falsa sonrisa su labio vistió!!!...
+V|¡Ay! quien ha contado las horas que fueron,
+V|horas otro tiempo que abrevió el placer,
+V|y hoy solo y llorando piensa cómo huyeron
+V|con ellas por siempre las dichas de ayer;
+V|y aquellos placeres, que el triste ha perdido,
+V|no huyeron del mundo, que en el mundo están,
+V|y él vive en el mundo do siempre ha vivido,
+V|y aquellos placeres para él no son ya!!
+V|¡Ay! del que descubre por fin la mentira,
+V|¡Ay! del que la triste realidad palpó,
+V|del que el esqueleto de este mundo mira,
+V|y sus falsas galas loco le arrancó...
+V|¡Ay! de aquel que vive solo en lo pasado...!
+V|¡Ay! del que su alma nutre en su pesar,
+V|las horas que huyeron llamara angustiado,
+V|las horas que huyeron jamás tornarán...
+V|Quien haya sufrido tan bárbaro duelo,
+V|quien noches enteras contó sin dormir
+V|en lecho de espinas, maldiciendo al cielo,
+V|horas sempiternas de ansiedad sin fin;
+V|quien haya sentido quererse del pecho
+V|saltar a pedazos roto el corazón;
+V|crecer su delirio, crecer su despecho;
+V|al cuello cien nudos echarle el dolor;
+V|ponzoñoso lago de punzante hielo,
+V|sus lágrimas tristes, que cuajó el pesar,
+V|reventando ahogarle, sin hallar consuelo,
+V|ni esperanza nunca, ni tregua en su afán.
+V|Aquel, de la blanca fantasma el gemido,
+V|única respuesta que a don Félix dio,
+V|hubiera, y su inmenso dolor, comprendido,
+V|hubiera pesado su inmenso valor.
+V|DON FÉLIX «Si buscáis algún ingrato,
+V|yo me ofrezco agradecido;
+V|pero o miente ese recato,
+V|o vos sufrís el mal trato
+V|de algún celoso marido.
+V|»¿Acerté? ¡Necia manía!
+V|Es para volverme loco,
+V|si insistís en tal porfía;
+V|con los mudos, reina mía,
+V|yo hago mucho y hablo poco.»
+V|Segunda vez importunada en tanto,
+V|una voz de süave melodía
+V|el estudiante oyó que parecía
+V|eco lejano de armonioso canto:
+V|De amante pecho lánguido latido,
+V|sentimiento inefable de ternura,
+V|suspiro fiel de amor correspondido,
+V|el primer sí de la mujer aún pura.
+V|«Para mí los amores acabaron:
+V|todo en el mundo para mí acabó:
+V|los lazos que a la tierra me ligaron,
+V|el cielo para siempre desató»,
+V|dijo su acento misterioso y tierno,
+V|que de otros mundos la ilusión traía,
+V|eco de los que ya reposo eterno
+V|gozan en paz bajo la tumba fría.
+V|Montemar, atento sólo a su aventura,
+V|que es bella la dama y aun fácil juzgó,
+V|y la hora, la calle y la noche oscura
+V|nuevos incentivos a su pecho son.
+V|-Hay riesgo en seguirme. -Mirad ¡qué reparo!
+V|-Quizá luego os pese. -Puede que por vos.
+V|-Ofendéis al cielo. -Del diablo me amparo.
+V|-Idos, caballero, ¡no tentéis a Dios!
+V|-Siento me enamora más vuestro despego,
+V|y si Dios se enoja, pardiez que hará mal:
+V|véame en vuestros brazos y máteme luego.
+V|-¡Vuestra última hora quizá esta será!...
+V|Dejad ya, don Félix, delirios mundanos.
+V|-¡Hola, me conoce! -¡Ay! ¡Temblad por vos!
+V|¡Temblad, no se truequen deleites livianos
+V|en penas eternas! -Basta de sermón,
+V|que yo para oírlos la cuaresma espero;
+V|y hablemos de amores, que es más dulce hablar;
+V|dejad ese tono solemne y severo,
+V|que os juro, señora, que os sienta muy mal;
+V|la vida es la vida: cuando ella se acaba,
+V|acaba con ella también el placer.
+V|¿De inciertos pesares por qué hacerla esclava?
+V|Para mí no hay nunca mañana ni ayer.
+V|Si mañana muero, que sea en mal hora
+V|o en buena, cual dicen, ¿qué me importa a mí?
+V|Goce yo el presente, disfrute yo ahora,
+V|y el diablo me lleve si quiere al morir.
+V|-¡Cúmplase en fin tu voluntad, Dios mío!-,
+V|la figura fatídica exclamó:
+V|Y en tanto al pecho redoblar su brío
+V|siente don Félix y camina en pos.
+V|Cruzan tristes calles,
+V|plazas solitarias,
+V|arruinados muros,
+V|donde sus plegarias
+V|y falsos conjuros,
+V|en la misteriosa
+V|noche borrascosa,
+V|maldecida bruja
+V|con ronca voz canta,
+V|y de los sepulcros
+V|los muertos levanta.
+V|Y suenan los ecos
+V|de sus pasos huecos
+V|en la soledad;
+V|mientras en silencio
+V|yace la ciudad,
+V|y en lúgubre son
+V|arrulla su sueño
+V|bramando Aquilón.
+V|Y una calle y otra cruzan,
+V|y más allá y más allá:
+V|ni tiene término el viaje,
+V|ni nunca dejan de andar,
+V|y atraviesan, pasan, vuelven,
+V|cien calles quedando atrás,
+V|y paso tras paso siguen,
+V|y siempre adelante van;
+V|y a confundirse ya empieza
+V|y a perderse Montemar,
+V|que ni sabe a dó camina,
+V|ni acierta ya dónde está;
+V|y otras calles, otras plazas
+V|recorre y otra ciudad,
+V|y ve fantásticas torres
+V|de su eterno pedestal
+V|arrancarse, y sus macizas
+V|negras masas caminar,
+V|apoyándose en sus ángulos
+V|que en la tierra, en desigual,
+V|perezoso tronco fijan;
+V|y a su monótono andar,
+V|las campanas sacudidas
+V|misteriosos dobles dan;
+V|mientras en danzas grotescas
+V|y al estruendo funeral
+V|en derredor cien espectros
+V|danzan con torpe compás:
+V|y las veletas sus frentes
+V|bajan ante él al pasar,
+V|los espectros le saludan,
+V|y en cien lenguas de metal,
+V|oye su nombre en los ecos
+V|de las campanas sonar.
+V|Mas luego cesa el estrépito,
+V|y en silencio, en muda paz
+V|todo queda, y desaparece
+V|de súbito la ciudad:
+V|palacios, templos, se cambian
+V|en campos de soledad,
+V|y en un yermo y silencioso
+V|melancólico arenal,
+V|sin luz, sin aire, sin cielo,
+V|perdido en la inmensidad,
+V|tal vez piensa que camina,
+V|sin poder parar jamás,
+V|de extraño empuje llevado
+V|con precipitado afán;
+V|entretanto que su guía
+V|delante de él sin hablar,
+V|sigue misterioso, y sigue
+V|con paso rápido, y ya
+V|se remonta ante sus ojos
+V|en alas del huracán,
+V|visión sublime, y su frente
+V|ve fosfórica brillar,
+V|entre lívidos relámpagos
+V|en la densa oscuridad,
+V|sierpes de luz, luminosos
+V|engendros del vendaval;
+V|y cuando duda si duerme,
+V|si tal vez sueña o está
+V|loco, si es tanto prodigio,
+V|tanto delirio verdad,
+V|otra vez en Salamanca
+V|súbito vuélvese a hallar,
+V|distingue los edificios,
+V|reconoce en dónde está,
+V|y en su delirante vértigo
+V|al vino vuelve a culpar,
+V|y jura, y siguen andando
+V|ella delante, él detrás.
+V|«¡Vive Dios!, dice entre sí,
+V|o Satanás se chancea,
+V|o no debo estar en mí
+V|o el málaga que bebí
+V|en mi cabeza aún humea.
+V|»Sombras, fantasmas, visiones...
+V|Dale con tocar a muerto
+V|y en revueltas confusiones,
+V|danzando estos torreones
+V|al compás de tal concierto.
+V|»Y el juicio voy a perder
+V|entre tantas maravillas,
+V|que estas torres llegué a ver,
+V|como mulas de alquiler,
+V|andando con campanillas.
+V|»¿Y esta mujer quién será?
+V|Mas si es el diablo en persona,
+V|¿a mí qué diantre me da?
+V|Y más que el traje en que va
+V|en esta ocasión, le abona.
+V|»Noble señora, imagino
+V|que sois nueva en el lugar:
+V|andar así es desatino;
+V|o habéis perdido el camino,
+V|o esto es andar por andar.
+V|»Ha dado en no responder,
+V|que es la más rara locura
+V|que puede hallarse en mujer,
+V|y en que yo la he de querer
+V|por su paso de andadura».
+V|En tanto don Félix a tientas seguía,
+V|delante camina la blanca visión,
+V|triplica su espanto la noche sombría,
+V|sus hórridos gritos redobla Aquilón.
+V|Rechinan girando las férreas veletas,
+V|crujir de cadenas se escucha sonar,
+V|las altas campanas, por el viento inquietas
+V|pausados sonidos en las torres dan.
+V|Rüido de pasos de gente que viene
+V|a compás marchando con sordo rumor,
+V|y de tiempo en tiempo su marcha detiene,
+V|y rezar parece en confuso son.
+V|Llegó de don Félix luego a los oídos,
+V|y luego cien luces a lo lejos vio,
+V|y luego en hileras largas divididos,
+V|vio que murmurando con lúgubre voz,
+V|enlutados bultos andando venían;
+V|y luego más cerca con asombro ve,
+V|que un féretro en medio y en hombros traían
+V|y dos cuerpos muertos tendidos en él.
+V|Las luces, la hora, la noche, profundo,
+V|infernal arcano parece encubrir.
+V|Cuando en hondo sueño yace muerto el mundo,
+V|cuando todo anuncia que habrá de morir
+V|al hombre, que loco la recia tormenta
+V|corrió de la vida, del viento a merced,
+V|cuando una voz triste las horas le cuenta,
+V|y en lodo sus pompas convertidas ve,
+V|forzoso es que tenga de diamante el alma
+V|quien no sienta el pecho de horror palpitar,
+V|quien como don Félix, con serena calma
+V|ni en Dios ni en el diablo se ponga a pensar.
+V|Así en tardos pasos, todos murmurando,
+V|el lúgubre entierro ya cerca llegó,
+V|y la blanca dama devota rezando,
+V|entrambas rodillas en tierra dobló.
+V|Calado el sombrero y en pie, indiferente
+V|el féretro mira don Félix pasar,
+V|y al paso pregunta con su aire insolente
+V|los nombres de aquellos que al sepulcro van.
+V|Mas ¡cuál su sorpresa, su asombro cuál fuera,
+V|cuando horrorizado con espanto ve
+V|que el uno don Diego de Pastrana era,
+V|y el otro, ¡Dios santo!, y el otro era él...!
+V|Él mismo, su imagen, su misma figura,
+V|su mismo semblante, que él mismo era en fin:
+V|y duda y se palpa y fría pavura
+V|un punto en sus venas sintió discurrir.
+V|Al fin era hombre, y un punto temblaron
+V|los nervios del hombre, y un punto temió;
+V|mas pronto su antigua vigor recobraron,
+V|pronto su fiereza volvió al corazón.
+V|-Lo que es, dijo, por Pastrana,
+V|bien pensado está el entierro;
+V|mas es diligencia vana
+V|enterrarme a mí, y mañana
+V|me he de quejar de este yerro.
+V|Diga, señor enlutado,
+V|¿a quién llevan a enterrar?
+V|-Al estudiante endiablado
+V|don Félix de Montemar»-,
+V|respondió el encapuchado.
+V|-Mientes, truhán. -No por cierto.
+V|-Pues decidme a mí quién soy,
+V|si gustáis, porque no acierto
+V|cómo a un mismo tiempo estoy
+V|aquí vivo y allí muerto.
+V|-Yo no os conozco. -Pardiez,
+V|que si me llego a enojar,
+V|tus burlas te haga llorar
+V|de tal modo, que otra vez
+V|conozcas ya a Montemar.
+V|¡Villano!... mas esto es
+V|ilusión de los sentidos,
+V|el mundo que anda al revés,
+V|los diablos entretenidos
+V|en hacerme dar traspiés.
+V|¡El fanfarrón de don Diego!
+V|De sus mentiras reniego,
+V|que cuando muerto cayó,
+V|al infierno se fue luego
+V|contando que me mató.
+V|Diciendo así, soltó una carcajada,
+V|y las espaldas con desdén volvió:
+V|se hizo el bigote, requirió la espada,
+V|y a la devota dama se acercó.
+V|Con que, en fin, ¿dónde vivís?,
+V|que se hace tarde, señora.
+V|-Tarde, aún no; de aquí a una hora
+V|lo será. -Verdad decís,
+V|será más tarde que ahora.
+V|Esa voz con que hacéis miedo,
+V|de vos me enamora más:
+V|yo me he echado el alma atrás;
+V|juzgad si me dará un bledo
+V|de Dios ni de Satanás.
+V|-Cada paso que avanzáis
+V|lo adelantáis a la muerte,
+V|don Félix. ¿Y no tembláis,
+V|y el corazón no os advierte
+V|que a la muerte camináis?
+V|Con eco melancólico y sombrío
+V|dijo así la mujer, y el sordo acento,
+V|sonando en torno del mancebo impío,
+V|rugió en la voz del proceloso viento.
+V|Las piedras con las piedras se golpearon,
+V|bajo sus pies la tierra retembló,
+V|las aves de la noche se juntaron,
+V|y sus alas crujir sobre él sintió:
+V|y en la sombra unos ojos fulgurantes
+V|vio en el aire vagar que espanto inspiran,
+V|siempre sobre él saltándose anhelantes:
+V|ojos de horror que sin cesar le miran.
+V|Y los vio y no tembló: mano a la espada
+V|puso y la sombra intrépido embistió,
+V|y ni sombra encontró ni encontró nada;
+V|sólo fijos en él los ojos vio.
+V|Y alzó los suyos impaciente al cielo,
+V|y rechinó los dientes y maldijo,
+V|y en él creciendo el infernal anhelo,
+V|con voz de enojo blasfemado dijo:
+V|«Seguid, señora, y adelante vamos:
+V|tanto mejor si sois el diablo mismo,
+V|y Dios y el diablo y yo nos conozcamos,
+V|y acábese por fin tanto embolismo.
+V|»Que de tanto sermón, de farsa tanta,
+V|juro, pardiez, que fatigado estoy:
+V|nada mi firme voluntad quebranta,
+V|sabed en fin que donde vayáis voy.
+V|»Un término no más tiene la vida:
+V|término fijo; un paradero el alma;
+V|ahora adelante.» Dijo, y en seguida
+V|camina en pos con decidida calma».
+V|Y la dama a una puerta se paró,
+V|y era una puerta altísima, y se abrieron
+V|sus hojas en el punto en que llamó,
+V|que a un misterioso impulso obedecieron;
+V|y tras la dama el estudiante entró;
+V|ni pajes ni doncellas acudieron;
+V|y cruzan a la luz de unas bujías
+V|fantásticas, desiertas galerías.
+V|Y la visión como engañoso encanto,
+V|por las losas deslizase sin ruido,
+V|toda encubierta bajo el blanco manto
+V|que barre el suelo en pliegues desprendido;
+V|y por el largo corredor en tanto
+V|sigue adelante y síguela atrevido,
+V|y su temeridad raya en locura,
+V|resuelto Montemar a su aventura.
+V|Las luces, como antorchas funerales,
+V|lánguida luz y cárdena esparcían,
+V|y en torno en movimientos desiguales
+V|las sombras se alejaban o venían:
+V|arcos aquí ruinosos, sepulcrales,
+V|urnas allí y estatuas se veían,
+V|rotas columnas, patios mal seguros,
+V|yerbosos, tristes, húmedos y oscuros.
+V|Todo vago, quimérico y sombrío,
+V|edificio sin base ni cimiento,
+V|ondula cual fantástico navío
+V|que anclado mueve borrascoso viento.
+V|En un silencio aterrador y frío
+V|yace allí todo: ni rumor, ni aliento
+V|humano nunca se escuchó; callado,
+V|corre allí el tiempo, en sueño sepultado.
+V|Las muertas horas a las muertas horas
+V|siguen en el reloj de aquella vida,
+V|sombras de horror girando aterradoras,
+V|que allá aparecen en medrosa huida;
+V|ellas solas y tristes moradoras
+V|de aquella negra, funeral guarida,
+V|cual soñada fantástica quimera,
+V|vienen a ver al que su paz altera.
+V|Y en él enclavan los hundidos ojos
+V|del fondo de la larga galería,
+V|que brillan lejos, cual carbones rojos,
+V|y espantaran la misma valentía:
+V|y muestran en su rostro sus enojos
+V|al ver hollada su mansión sombría,
+V|y ora en grupos delante se aparecen,
+V|ora en la sombra allá se desvanecen.
+V|Grandiosa, satánica figura,
+V|alta la frente, Montemar camina,
+V|espíritu sublime en su locura,
+V|provocando la cólera divina:
+V|fábrica frágil de materia impura,
+V|el alma que la alienta y la ilumina,
+V|con Dios le iguala, y con osado vuelo
+V|se alza a su trono y le provoca a duelo.
+V|Segundo Lucifer que se levanta
+V|del rayo vengador la frente herida,
+V|alma rebelde que el temor no espanta,
+V|hollada sí, pero jamás vencida:
+V|el hombre en fin que en su ansiedad quebranta
+V|su límite a la cárcel de la vida,
+V|y a Dios llama ante él a darle cuenta,
+V|y descubrir su inmensidad intenta.
+V|Y un báquico cantar tarareando,
+V|cruza aquella quimérica morada,
+V|con atrevida indiferencia andando,
+V|mofa en los labios, y la vista osada;
+V|y el rumor que sus pasos van formando,
+V|y el golpe que al andar le da la espada,
+V|tristes ecos, siguiéndole detrás,
+V|repiten con monótono compás.
+V|Y aquel extraño y único rüido
+V|que de aquella mansión los ecos llena,
+V|en el suelo y los techos repetido,
+V|en su profunda soledad resuena;
+V|y expira allá cual funeral gemido
+V|que lanza en su dolor la ánima en pena,
+V|que al fin del corredor largo y oscuro
+V|salir parece de entre el roto muro.
+V|Y en aquel otro mundo, y otra vida,
+V|mundo de sombras, vida que es un sueño,
+V|vida, que con la muerte confundida,
+V|ciñe sus sienes con letal beleño;
+V|mundo, vaga ilusión descolorida
+V|de nuestro mundo y vaporoso ensueño,
+V|son aquel ruido y su locura insana,
+V|la sola imagen de la vida humana.
+V|Que allá su blanca misteriosa guía
+V|de la alma dicha la ilusión parece,
+V|que ora acaricia la esperanza impía,
+V|ora al tocarla ya se desvanece:
+V|blanca, flotante nube, que en la umbría
+V|noche, en alas del céfiro se mece;
+V|su airosa ropa, desplegada al viento,
+V|semeja en su callado movimiento:
+V|humo süave de quemado aroma
+V|que al aire en ondas a perderse asciende,
+V|rayo de luna que en la parda loma,
+V|cual un broche su cima al éter prende;
+V|silfa que con el alba envuelta asoma
+V|y al nebuloso azul sus alas tiende,
+V|de negras sombras y de luz teñidas,
+V|entre el alba y la noche confundidas.
+V|Y ágil, veloz, aérea y vaporosa,
+V|que apenas toca con los pies el suelo,
+V|cruza aquella morada tenebrosa
+V|la mágica visión del blanco velo:
+V|imagen fiel de la ilusión dichosa
+V|que acaso el hombre encontrará en el cielo.
+V|Pensamiento sin fórmula y sin nombre,
+V|que hace rezar y blasfemar al hombre.
+V|Y al fin del largo corredor llegando,
+V|Montemar sigue su callada guía,
+V|y una de mármol negro va bajando
+V|de caracol torcida gradería,
+V|larga, estrecha y revuelta, y que girando
+V|en torno de él y sin cesar veía
+V|suspendida en el aire y con violento,
+V|veloz, vertiginoso movimiento.
+V|Y en eterna espiral y en remolino
+V|infinito prolóngase y se extiende,
+V|y el juicio pone en loco desatino
+V|a Montemar que en tumbos mil desciende.
+V|Y, envuelto en el violento torbellino,
+V|al aire se imagina, y se desprende,
+V|y sin que el raudo movimiento ceda,
+V|mil vueltas dando, a los abismos rueda:
+V|y de escalón en escalón cayendo,
+V|blasfema y jura con lenguaje inmundo,
+V|y su furioso vértigo creciendo,
+V|y despeñado rápido al profundo,
+V|los silbos ya del huracán oyendo,
+V|ya ante él pasando en confusión el mundo,
+V|ya oyendo gritos, voces y palmadas,
+V|y aplausos y brutales carcajadas;
+V|llantos y ayes, quejas y gemidos,
+V|mofas, sarcasmos, risas y denuestos,
+V|y en mil grupos acá y allá reunidos,
+V|viendo debajo de él, sobre él enhiestos,
+V|hombres, mujeres, todos confundidos,
+V|con sandia pena, con alegres gestos,
+V|que con asombro estúpido le miran
+V|y en el perpetuo remolino giran.
+V|Siente, por fin, que de repente para,
+V|y un punto sin sentido se quedó;
+V|mas luego valeroso se repara,
+V|abrió los ojos y de pie se alzó;
+V|y fue el primer objeto en que pensara
+V|la blanca dama, y alrededor miró,
+V|y al pie de un triste monumento hallóla,
+V|sentada en medio de la estancia, sola.
+V|Era un negro solemne monumento
+V|que en medio de la estancia se elevaba,
+V|y a un tiempo a Montemar, ¡raro portento!,
+V|una tumba y un lecho semejaba:
+V|ya imaginó su loco pensamiento
+V|que abierta aquella tumba le aguardaba;
+V|ya imaginó también que el lecho era
+V|tálamo blando que al esposo espera.
+V|Y pronto, recobrada su osadía,
+V|y a terminar resuelto su aventura,
+V|al cielo y al infierno desafía
+V|con firme pecho y decisión segura:
+V|a la blanca visión su planta guía,
+V|y a descubrirse el rostro la conjura,
+V|y a sus pies Montemar tomando asiento,
+V|así la habló con animoso acento:
+V|«Diablo, mujer o visión,
+V|que, a juzgar por el camino
+V|que conduce a esta mansión,
+V|eres puro desatino
+V|o diabólica invención:
+V|»Siquier de parte de Dios,
+V|siquier de parte del diablo,
+V|¿quién nos trajo aquí a los dos?
+V|Decidme, en fin, ¿quién sois vos?
+V|y sepa yo con quién hablo:
+V|»Que más que nunca palpita
+V|resuelto mi corazón,
+V|cuando en tanta confusión,
+V|y en tanto arcano que irrita,
+V|me descubre mi razón.
+V|»Que un poder aquí supremo,
+V|invisible se ha mezclado,
+V|poder que siento y no temo,
+V|a llevar determinado
+V|esta aventura al extremo.»
+V|Fúnebre
+V|llanto
+V|de amor,
+V|óyese
+V|en tanto
+V|en son
+V|flébil, blando,
+V|cual quejido
+V|dolorido
+V|que del alma
+V|se arrancó;
+V|cual profundo
+V|¡ay! que exhala
+V|moribundo
+V|corazón.
+V|Música triste,
+V|lánguida y vaga,
+V|que a par lastima
+V|y el alma halaga;
+V|dulce armonía
+V|que inspira al pecho
+V|melancolía,
+V|como el murmullo
+V|de algún recuerdo
+V|de antiguo amor,
+V|a un tiempo arrullo
+V|y amarga pena
+V|del corazón.
+V|Mágico embeleso,
+V|cántico ideal,
+V|que en los aires vaga
+V|y en sonoras ráfagas
+V|aumentando va:
+V|sublime y oscuro,
+V|rumor prodigioso,
+V|sordo acento lúgubre,
+V|eco sepulcral,
+V|músicas lejanas,
+V|de enlutado parche
+V|redoble monótono,
+V|cercano huracán,
+V|que apenas la copa
+V|del árbol menea
+V|y bramando está:
+V|olas alteradas
+V|de la mar bravía,
+V|en noche sombría
+V|los vientos en paz,
+V|y cuyo rugido
+V|se mezcla al gemido
+V|del muro que trémulo
+V|las siente llegar:
+V|pavoroso estrépito,
+V|infalible présago
+V|de la tempestad.
+V|Y en rápido crescendo,
+V|los lúgubres sonidos
+V|más cerca vanse oyendo
+V|y en ronco rebramar;
+V|cual trueno en las montañas
+V|que retumbando va,
+V|cual rujen las entrañas
+V|de horrísono volcán.
+V|Y algazara y gritería,
+V|crujir de afilados huesos,
+V|rechinamiento de dientes
+V|y retemblar los cimientos,
+V|y en pavoroso estallido
+V|las losas del pavimento
+V|separando sus junturas
+V|irse poco a poco abriendo,
+V|siente Montemar, y el ruido
+V|más cerca crece, y a un tiempo
+V|escucha chocarse cráneos,
+V|ya descarnados y secos,
+V|temblar en torno la tierra,
+V|bramar combatidos vientos,
+V|rugir las airadas olas,
+V|estallar el ronco trueno,
+V|exhalar tristes quejidos
+V|y prorrumpir en lamentos:
+V|todo en furiosa armonía,
+V|todo en frenético estruendo,
+V|todo en confuso trastorno,
+V|todo mezclado y diverso.
+V|Y luego el estrépito crece
+V|confuso y mezclado en un son,
+V|que ronco en las bóvedas hondas
+V|tronando furioso zumbó;
+V|y un eco que agudo parece
+V|del ángel del juicio la voz,
+V|en triple, punzante alarido,
+V|medroso y sonoro se alzó;
+V|sintió, removidas las tumbas,
+V|crujir a sus pies con fragor
+V|chocar en las piedras los cráneos
+V|con rabia y ahínco feroz,
+V|romper intentando la losa,
+V|y huir de su eterna mansión,
+V|los muertos, de súbito oyendo
+V|el alto mandato de Dios.
+V|Y de pronto en horrendo estampido
+V|desquiciarse la estancia sintió,
+V|y al tremendo tartáreo rüido
+V|cien espectros alzarse miró:
+V|de sus ojos los huecos fijaron
+V|y sus dedos enjutos en él;
+V|y después entre sí se miraron,
+V|y a mostrarle tornaron después;
+V|y enlazadas las manos siniestras,
+V|con dudoso, espantado ademán
+V|contemplando, y tendidas sus diestras
+V|con asombro al osado mortal,
+V|se acercaron despacio y la seca
+V|calavera, mostrando temor,
+V|con inmóvil, irónica mueca
+V|inclinaron, formando enredor.
+V|Y entonces la visión del blanco velo
+V|al fiero Montemar tendió una mano,
+V|y era su tacto de crispante hielo,
+V|y resistirlo audaz intentó en vano:
+V|galvánica, cruel, nerviosa y fría,
+V|histérica y horrible sensación,
+V|toda la sangre coagulada envía
+V|agolpada y helada al corazón...
+V|Y a su despecho y maldiciendo al cielo,
+V|de ella apartó su mano Montemar,
+V|y temerario alzándola a su velo,
+V|tirando de él la descubrió la faz.
+V|¡Es su esposo!, los ecos retumbaron,
+V|¡La esposa al fin que su consorte halló!
+V|Los espectros con júbilo gritaron:
+V|¡Es el esposo de su eterno amor!
+V|Y ella entonces gritó: ¡Mi esposo! Y era
+V|(¡desengaño fatal!, ¡triste verdad!)
+V|una sórdida, horrible calavera,
+V|la blanca dama del gallardo andar...
+V|Luego un caballero de espuela dorada,
+V|airoso, aunque el rostro con mortal color,
+V|traspasado el pecho de fiera estocada,
+V|aún brotando sangre de su corazón,
+V|se acerca y le dice, su diestra tendida,
+V|que impávido estrecha también Montemar:
+V|-Al fin la palabra que disteis, cumplida;
+V|doña Elvira, vedla, vuestra esposa es ya.
+V|-Mi muerte os perdono. Por cierto, don Diego,
+V|repuso don Félix tranquilo a su vez,
+V|me alegro de veros con tanto sosiego,
+V|que a fe no esperaba volveros a ver.
+V|En cuanto a ese espectro que decís mi esposa,
+V|raro casamiento venísme a ofrecer:
+V|su faz no es por cierto ni amable ni hermosa,
+V|mas no se os figure que os quiera ofender.
+V|Por mujer la tomo, porque es cosa cierta,
+V|y espero no salga fallido mi plan,
+V|que en caso tan raro y mi esposa muerta,
+V|tanto como viva no me cansará.
+V|Mas antes decidme si Dios o el demonio
+V|me trajo a este sitio, que quisiera ver
+V|al uno o al otro, y en mi matrimonio
+V|tener por padrino siquiera a Luzbel:
+V|Cualquiera o entrambos con su corte toda,
+V|estando estos nobles espectros aquí,
+V|no perdiera mucho viniendo a mi boda...
+V|Hermano don Diego, ¿no pensáis así?
+V|Tal dijo don Félix con fruncido ceño,
+V|en torno arrojando con fiero ademán
+V|miradas audaces de altivo desdeño,
+V|al Dios por quien jura capaz de arrostrar.
+V|El carïado, lívido esqueleto,
+V|los fríos, largos y asquerosos brazos,
+V|le enreda en tanto en apretados lazos,
+V|y ávido le acaricia en su ansiedad:
+V|y con su boca cavernosa busca
+V|la boca a Montemar, y a su mejilla
+V|la árida, descarnada y amarilla
+V|junta y refriega repugnante faz.
+V|Y él, envuelto en sus secas coyunturas,
+V|aún más sus nudos que se aprieta siente,
+V|baña un mar de sudor su ardida frente
+V|y crece en su impotencia su furor;
+V|pugna con ansia a desasirse en vano,
+V|y cuanto más airado forcejea,
+V|tanto más se le junta y le desea
+V|el rudo espectro que le inspira horror.
+V|Y en furioso, veloz remolino,
+V|y en aérea fantástica danza,
+V|que la mente del hombre no alcanza
+V|en su rápido curso a seguir,
+V|los espectros su ronda empezaron,
+V|cual en círculos raudos el viento
+V|remolinos de polvo violento
+V|y hojas secas agita sin fin.
+V|Y elevando sus áridas manos,
+V|resonando cual lúgubre eco,
+V|levantóse con su cóncavo hueco
+V|semejante a un aullido una voz:
+V|pavorosa, monótona, informe,
+V|que pronuncia sin lengua su boca,
+V|cual la voz que del áspera roca
+V|en los senos el viento formó.
+V|«Cantemos, dijeron sus gritos,
+V|la gloria, el amor de la esposa,
+V|que enlaza en sus brazos dichosa,
+V|por siempre al esposo que amó:
+V|su boca a su boca se junte,
+V|y selle su eterna delicia,
+V|suave, amorosa caricia
+V|y lánguido beso de amor.
+V|»Y en mutuos abrazos unidos,
+V|y en blando y eterno reposo,
+V|la esposa enlazada al esposo
+V|por siempre descansen en paz:
+V|y en fúnebre luz ilumine
+V|sus bodas fatídica tea,
+V|es brinde deleites y sea
+V|a tumba su lecho nupcial.»
+V|Mientras, la ronda frenética
+V|que en raudo giro se agita,
+V|más cada vez precipita
+V|su vértigo sin ceder;
+V|más cada vez se atropella,
+V|más cada vez se arrebata,
+V|y en círculos se desata
+V|violentos más cada vez:
+V|y escapa en rueda quimérica,
+V|y negro punto parece
+V|que en torno se desvanece
+V|a la fantástica luz,
+V|y sus lúgubres aullidos
+V|que pavorosos se extienden,
+V|los aires rápidos hienden
+V|más prolongados aún.
+V|Y a tan continuo vértigo,
+V|a tan funesto encanto,
+V|a tan horrible canto,
+V|a tan tremenda lid;
+V|entre los brazos lúbricos
+V|que aprémianle sujeto,
+V|del hórrido esqueleto,
+V|entre caricias mil:
+V|Jamás vencido el ánimo,
+V|su cuerpo ya rendido,
+V|sintió desfallecido
+V|faltarle, Montemar;
+V|y a par que más su espíritu
+V|desmiente su miseria
+V|la flaca, vil materia
+V|comienza a desmayar.
+V|Y siente un confuso,
+V|loco devaneo,
+V|languidez, mareo
+V|y angustioso afán:
+V|y sombras y luces
+V|la estancia que gira,
+V|y espíritus mira
+V|que vienen y van.
+V|Y luego a lo lejos,
+V|flébil en su oído,
+V|eco dolorido
+V|lánguido sonó,
+V|cual la melodía
+V|que el aura amorosa,
+V|y el aura armoniosa
+V|de noche formó:
+V|y siente luego
+V|su pecho ahogado
+V|y desmayado,
+V|turbios sus ojos,
+V|sus graves párpados
+V|flojos caer:
+V|la frente inclina
+V|sobre su pecho,
+V|y a su despecho,
+V|siente sus brazos
+V|lánguidos, débiles,
+V|desfallecer.
+V|Y vio luego
+V|una llama
+V|que se inflama
+V|y murió;
+V|y perdido,
+V|oyó el eco
+V|de un gemido
+V|que expiró.
+V|Tal, dulce
+V|suspira
+V|la lira
+V|que hirió,
+V|en blando
+V|concepto,
+V|del viento
+V|la voz,
+V|leve,
+V|breve
+V|son.
+V|En tanto en nubes de carmín y grana
+V|su luz el alba arrebolada envía,
+V|y alegre regocija y engalana
+V|las altas torres al naciente día;
+V|sereno el cielo, calma la mañana,
+V|blanda la brisa, trasparente y fría,
+V|vierte a la tierra el sol con su hermosura
+V|rayos de paz y celestial ventura.
+V|Y huyó la noche y con la noche huían
+V|sus sombras y quiméricas mujeres,
+V|y a su silencio y calma sucedían
+V|el bullicio y rumor de los talleres;
+V|y a su trabajo y a su afán volvían
+V|los hombres y a sus frívolos placeres,
+V|algunos hoy volviendo a su faena
+V|de zozobra y temor el alma llena:
+V|¡Que era pública voz, que llanto arranca
+V|del pecho pecador y empedernido,
+V|que en forma de mujer y en una blanca
+V|túnica misteriosa revestido,
+V|aquella noche el diablo a Salamanca
+V|había en fin por Montemar venido!...
+V|Y si, lector, dijerdes ser comento,
+V|como me lo contaron, te lo cuento.

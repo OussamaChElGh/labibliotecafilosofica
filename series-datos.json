@@ -1,0 +1,911 @@
+[
+ {
+  "id": "libros-cortos",
+  "route": "/rutas/libros-cortos-para-leer-en-una-tarde/",
+  "published": "2026-11-29",
+  "title": "+18 libros cortos para leer en una tarde (PDF y EPUB gratis)",
+  "description": "18 libros cortos clásicos que se leen en menos de una hora: Platón, Séneca, Epicteto, Lorca, Machado y Voltaire. Plan de 6 semanas, resúmenes y PDF gratis.",
+  "keywords": [
+   "libros cortos para leer",
+   "libros cortos para leer en una tarde",
+   "libros cortos clásicos",
+   "libros cortos de filosofía",
+   "libros cortos gratis en PDF",
+   "libros cortos para leer en un día",
+   "libros cortos para empezar a leer"
+  ],
+  "eyebrow": "Serie de lectura · 6 semanas",
+  "h1": "18 libros cortos para leer en una tarde",
+  "lead": "Los mejores libros cortos y clásicos que se leen en menos de una hora, ordenados en un plan de seis semanas: tres lecturas breves por semana, cada una con resumen, lectura online y descarga gratis en PDF y EPUB.",
+  "quick": "Los <strong>libros cortos para leer en una tarde</strong> más recomendables de esta lista son <a href=\"#libro-5\"><strong><em>Critón</em> de Platón</strong></a> (unos 25 minutos), el <a href=\"#libro-12\"><strong><em>Romancero gitano</em> de Lorca</strong></a> (poco más de 20) y el <a href=\"#libro-1\"><strong><em>Enquiridión</em> de Epicteto</strong></a> (unos 35). Si quieres crear el hábito, sigue el plan: <strong>tres libros cortos por semana durante seis semanas</strong>, marcando cada uno como leído. Tu progreso se guarda en este navegador.",
+  "intro": [
+   "Un libro corto no es un libro menor. Muchos de los textos que han cambiado la historia del pensamiento y de la literatura caben en una tarde: el diálogo en el que Sócrates decide no huir de la cárcel, el manual de bolsillo con el que Epicteto enseñaba a no sufrir por lo que no depende de nosotros o la última obra de teatro de Federico García Lorca, terminada dos meses antes de su muerte.",
+   "Esta serie reúne <strong>18 libros cortos clásicos</strong>, todos completos y de dominio público o en traducción propia, para leer online o descargar gratis en PDF y EPUB. No es una lista hecha a ojo: calculamos el tiempo de lectura de cada uno con el número real de palabras de nuestra edición, a unas 230 palabras por minuto, que es la velocidad media de un lector adulto en español. Ninguno pasa de una hora.",
+   "Los hemos agrupado por temas en un <strong>plan de seis semanas</strong>: filosofía para vivir mejor, el Sócrates de los últimos días, las virtudes según Platón, poesía, cuentos con preguntas incómodas y teatro trágico. Cada semana tiene sentido por sí misma, así que también puedes saltar directamente a la que más te llame. Si buscas <strong>libros cortos para empezar a leer</strong> o para recuperar el hábito, este es un buen punto de partida: terminar un libro en una tarde da una satisfacción que anima a abrir el siguiente."
+  ],
+  "weeks": [
+   {
+    "title": "Libros cortos para vivir mejor",
+    "intro": "Tres textos prácticos, escritos para usarse más que para estudiarse. Epicteto enseña a separar lo que depende de ti de lo que no; Séneca, a no malgastar el tiempo, y Emerson, a confiar en tu propio criterio. Son los libros cortos de filosofía más citados en las listas de autoayuda, pero aquí los lees en su versión original, sin intermediarios.",
+    "books": [
+     "/el-arte-de-vivir-epicteto/",
+     "/de-la-brevedad-de-la-vida-seneca/",
+     "/confianza-en-uno-mismo-emerson/"
+    ]
+   },
+   {
+    "title": "Sócrates ante la ley y los dioses",
+    "intro": "Los últimos días de Sócrates y una provocación. En estos tres diálogos breves de Platón conoces al filósofo que prefirió morir antes que dejar de preguntar: camino del tribunal, encerrado en la cárcel y criticado por uno de sus propios oyentes. Son la mejor puerta de entrada a Platón para quien nunca lo ha leído.",
+    "books": [
+     "/eutifron-platon/",
+     "/criticon-platon/",
+     "/clitofon-platon/"
+    ]
+   },
+   {
+    "title": "Las virtudes según Platón",
+    "intro": "¿Qué es el valor? ¿Y la templanza? ¿Qué hace que alguien sea tu amigo? Tres diálogos de juventud que terminan sin una respuesta cerrada, lo que los especialistas llaman aporía. Es lo que los hace tan actuales: no te dan una definición, te enseñan a desconfiar de las definiciones fáciles.",
+    "books": [
+     "/laques-platon/",
+     "/carmides-platon/",
+     "/lisis-platon/"
+    ]
+   },
+   {
+    "title": "Poesía y palabra inspirada",
+    "intro": "Platón se pregunta de dónde viene la poesía; Antonio Machado y Federico García Lorca la escriben. Una semana para leer en voz alta y despacio: aunque estos libros se leen en veinte minutos, sus mejores versos piden volver a ellos muchas veces.",
+    "books": [
+     "/ion-platon/",
+     "/soledades-antonio-machado/",
+     "/romancero-gitano-lorca/"
+    ]
+   },
+   {
+    "title": "Cuentos y preguntas incómodas",
+    "intro": "Un viajero enviado a juzgar si Persépolis merece ser destruida, un hombre que sueña con un paraíso y lo echa a perder, y un diálogo sobre el peligro de pedir lo que deseamos. Tres relatos breves que se leen como cuentos y se quedan dando vueltas como ensayos.",
+    "books": [
+     "/voltaire-asi-va-el-mundo/",
+     "/el-sueno-de-un-hombre-ridiculo-dostoyevski/",
+     "/segundo-alcibiades-platon/"
+    ]
+   },
+   {
+    "title": "Tragedia en tres actos",
+    "intro": "El titán que desafió a Zeus y las dos grandes tragedias rurales de Lorca. El teatro es el género ideal para los libros cortos: está pensado para durar lo que dura una función, así que estas tres obras se leen de un tirón y con la tensión de un final que no se puede detener.",
+    "books": [
+     "/prometeo-encadenado-esquilo/",
+     "/bodas-de-sangre-lorca/",
+     "/la-casa-de-bernarda-alba-lorca/"
+    ]
+   }
+  ],
+  "books": {
+   "/el-arte-de-vivir-epicteto/": {
+    "why": "Epicteto fue esclavo antes que filósofo, y su alumno Arriano recogió sus enseñanzas en este manual de bolsillo de 53 capítulos breves. La primera frase ya contiene todo el estoicismo: unas cosas dependen de nosotros y otras no. Es el libro corto de filosofía práctica por excelencia y el mejor primer paso si te interesa el estoicismo.",
+    "ideal": "buscas un libro breve para leer y releer en momentos de estrés o ansiedad.",
+    "query": "Enquiridión Epicteto"
+   },
+   "/de-la-brevedad-de-la-vida-seneca/": {
+    "why": "Séneca escribe a su amigo Paulino una idea que hoy suena a diagnóstico de la vida moderna: la vida no es corta, la hacemos corta al regalar nuestro tiempo a todo el mundo menos a nosotros mismos. Es un ensayo breve, directo y lleno de frases memorables sobre las ocupaciones, la ambición y el ocio bien entendido.",
+    "ideal": "sientes que los días se te escapan entre obligaciones y quieres replantearte en qué gastas tu tiempo.",
+    "query": "De la brevedad de la vida Séneca"
+   },
+   "/confianza-en-uno-mismo-emerson/": {
+    "why": "Publicado en 1841, el ensayo más famoso de Ralph Waldo Emerson es un alegato contra el conformismo: confiar en tu propio pensamiento, aunque contradiga lo que dijiste ayer y lo que piensa la mayoría. Lo ofrecemos en traducción propia. Ha inspirado a escritores, emprendedores y filósofos durante casi dos siglos.",
+    "ideal": "estás ante una decisión importante y necesitas un empujón para seguir tu propio criterio.",
+    "query": "Confianza en uno mismo Emerson"
+   },
+   "/eutifron-platon/": {
+    "why": "Sócrates va camino del juicio que acabará con su condena y se encuentra con Eutifrón, que va a denunciar a su propio padre. De ahí sale una de las preguntas más famosas de la filosofía: ¿algo es bueno porque los dioses lo aman, o los dioses lo aman porque es bueno? Un diálogo corto, ágil y con mucho humor socrático.",
+    "ideal": "quieres empezar a leer a Platón por un diálogo breve y fácil de seguir.",
+    "query": "Eutifrón Platón diálogos"
+   },
+   "/criticon-platon/": {
+    "why": "Sócrates espera en la cárcel su ejecución y su amigo Critón llega al amanecer con la fuga preparada. La respuesta de Sócrates, que imagina a las Leyes de Atenas hablándole, es uno de los textos más influyentes sobre la obediencia a la ley y la coherencia personal. Se lee en media hora y forma secuencia con la <em>Apología</em> y el <em>Fedón</em>.",
+    "ideal": "te interesa la ética, la justicia o necesitas un texto de Platón para clase o para la EBAU.",
+    "query": "Critón Platón"
+   },
+   "/clitofon-platon/": {
+    "why": "El más corto de toda la lista: menos de diez minutos. Clitofón, un antiguo oyente de Sócrates, le reprocha que es magnífico animando a ser justo pero nunca explica qué es la justicia. Sócrates no contesta, y la autoría del diálogo se discute desde la Antigüedad. Una rareza que se lee como una crítica desde dentro.",
+    "ideal": "tienes solo unos minutos y quieres un texto clásico que te deje pensando.",
+    "query": "Clitofón Platón diálogos"
+   },
+   "/laques-platon/": {
+    "why": "Dos padres preguntan a los generales Laques y Nicias si sus hijos deben aprender a combatir con armas. La conversación acaba en otra pregunta mucho más difícil: ¿qué es el valor? Ninguna definición resiste las preguntas de Sócrates, y por el camino aparece una idea muy actual: para enseñar algo, primero hay que saber qué es.",
+    "ideal": "te interesa la educación o el liderazgo y quieres pensar qué significa ser valiente.",
+    "query": "Laques Platón diálogos"
+   },
+   "/carmides-platon/": {
+    "why": "Sócrates vuelve de la batalla de Potidea y conoce al joven Cármides, al que todos admiran. Con él y con Critias, ambos parientes de Platón, discute qué es la templanza: la moderación y el conocimiento de uno mismo. Incluye una imagen inolvidable: no se puede curar la cabeza sin cuidar del alma.",
+    "ideal": "buscas un diálogo sobre el autocontrol y el autoconocimiento con un fondo histórico intrigante.",
+    "query": "Cármides Platón diálogos"
+   },
+   "/lisis-platon/": {
+    "why": "En una palestra de Atenas, Sócrates conversa con dos amigos adolescentes, Lisis y Menéxeno, sobre qué es la amistad. ¿Queremos a quien se nos parece o a quien es distinto? ¿Al bueno, al útil? Es uno de los textos más cálidos de Platón y uno de los primeros tratados sobre la amistad de la historia.",
+    "ideal": "te interesan las relaciones personales y quieres un libro corto para leer y comentar con alguien.",
+    "query": "Lisis Platón diálogos"
+   },
+   "/ion-platon/": {
+    "why": "Ion es un rapsoda, un recitador profesional de Homero, muy orgulloso de su oficio. Sócrates le demuestra que no domina ninguna técnica: los poetas y quienes los recitan hablan por inspiración divina, como anillos de hierro colgados de un imán. Es el primer gran texto sobre la creatividad y el origen de la poesía.",
+    "ideal": "escribes, recitas o te interesa saber de dónde viene la inspiración artística.",
+    "query": "Ion Platón diálogos"
+   },
+   "/soledades-antonio-machado/": {
+    "why": "El primer libro de Antonio Machado, publicado en 1903, reúne poemas sobre la tarde, las fuentes, los jardines y la memoria de la infancia. Es poesía de tono íntimo y musical, en la que el paisaje se convierte en paisaje del alma. Se lee en menos de veinte minutos, pero sus poemas acompañan toda la vida.",
+    "ideal": "quieres empezar a leer poesía en español con un libro breve y accesible.",
+    "query": "Soledades Antonio Machado"
+   },
+   "/romancero-gitano-lorca/": {
+    "why": "Publicado en 1928, el <em>Romancero gitano</em> convirtió a Lorca en el poeta más famoso de su generación. Sus 18 romances mezclan la tradición popular con imágenes de vanguardia: la luna que se lleva a un niño, el «Romance sonámbulo» del verde que te quiero verde, la Guardia Civil como amenaza. Pura música para leer en voz alta.",
+    "ideal": "te gusta la poesía con ritmo, que se recita, y quieres conocer a Lorca más allá del teatro.",
+    "query": "Romancero gitano Lorca"
+   },
+   "/voltaire-asi-va-el-mundo/": {
+    "why": "El ángel Ituriel envía a Babuc a Persépolis para decidir si la ciudad merece ser destruida por sus vicios. Babuc encuentra corrupción y vanidad, pero también generosidad y talento, todo mezclado. Este cuento filosófico de Voltaire, de 1748, es una sátira breve e ingeniosa sobre cómo juzgar el mundo sin caer en el cinismo.",
+    "ideal": "buscas un cuento corto con humor e ironía que te haga pensar sobre la sociedad.",
+    "query": "Cuentos filosóficos Voltaire"
+   },
+   "/el-sueno-de-un-hombre-ridiculo-dostoyevski/": {
+    "why": "Un hombre que ha decidido quitarse la vida se duerme y sueña con un planeta habitado por seres inocentes, sin mentira ni dolor, que él acaba corrompiendo. Es el relato más breve y luminoso de Dostoyevski, publicado en 1877, y una buena forma de conocer al autor de <em>Crimen y castigo</em> sin enfrentarte a sus novelas largas.",
+    "ideal": "quieres leer a Dostoyevski por primera vez con un relato corto e intenso.",
+    "query": "El sueño de un hombre ridículo Dostoyevski"
+   },
+   "/segundo-alcibiades-platon/": {
+    "why": "Sócrates encuentra a Alcibíades camino del templo y le pregunta qué va a pedir a los dioses. ¿Y si lo que deseamos nos perjudica? Con ejemplos como el de Edipo, el diálogo invita a la prudencia antes de pedir nada. Su autoría se discute, pero su pregunta sigue siendo muy actual.",
+    "ideal": "te interesan los deseos, la ambición y la sabiduría práctica.",
+    "query": "Alcibíades Platón diálogos"
+   },
+   "/prometeo-encadenado-esquilo/": {
+    "why": "Por orden de Zeus, Hefesto encadena a Prometeo a una roca en los confines del mundo como castigo por haber dado el fuego a los hombres. Inmóvil durante toda la obra, el titán recibe visitas y se niega a someterse. Esta tragedia griega atribuida a Esquilo es el gran mito de la rebeldía frente al poder.",
+    "ideal": "quieres leer una tragedia griega corta y conocer el mito de Prometeo en su fuente original.",
+    "query": "Prometeo encadenado Esquilo"
+   },
+   "/bodas-de-sangre-lorca/": {
+    "why": "Inspirada en un crimen real ocurrido en Níjar (Almería) en 1928, la tragedia de Lorca de 1933 cuenta cómo una novia huye con Leonardo el mismo día de su boda. La Luna y la Muerte aparecen como personajes en un tercer acto de pura poesía. Uno de los libros cortos más leídos de la literatura española.",
+    "ideal": "te gustan las historias de pasión y destino trágico, o tienes que leerlo para clase.",
+    "query": "Bodas de sangre Lorca"
+   },
+   "/la-casa-de-bernarda-alba-lorca/": {
+    "why": "Tras la muerte de su segundo marido, Bernarda impone a sus cinco hijas ocho años de luto encerradas en casa. El deseo de libertad, encarnado en Adela y en Pepe el Romano, choca contra la autoridad de la madre hasta un final devastador. Lorca la terminó en junio de 1936, dos meses antes de su asesinato.",
+    "ideal": "buscas una obra de teatro corta, intensa y fundamental, muy leída en el instituto y en la EBAU.",
+    "query": "La casa de Bernarda Alba Lorca"
+   }
+  },
+  "sections": [
+   {
+    "id": "por-tiempo",
+    "title": "Libros cortos según el tiempo que tienes",
+    "intro": "Ordenamos los 18 libros por tiempo de lectura estimado. Si solo tienes un trayecto de metro o una pausa para el café, empieza por arriba; si tienes la tarde libre, cualquiera de la parte baja de la tabla te cabe entera.",
+    "auto": "tiempo"
+   },
+   {
+    "id": "por-objetivo",
+    "title": "Qué libro corto elegir según lo que buscas",
+    "html": "<ul class=\"series-goals\"><li><strong>Para empezar a leer filosofía:</strong> <a href=\"/criticon-platon/\"><em>Critón</em></a> y <a href=\"/eutifron-platon/\"><em>Eutifrón</em></a>, de Platón. Diálogos breves, con personajes vivos y una pregunta clara.</li><li><strong>Para gestionar la ansiedad y el estrés:</strong> el <a href=\"/el-arte-de-vivir-epicteto/\"><em>Enquiridión</em></a> de Epicteto y <a href=\"/de-la-brevedad-de-la-vida-seneca/\"><em>De la brevedad de la vida</em></a> de Séneca, los dos grandes clásicos del estoicismo.</li><li><strong>Para recuperar el hábito de lectura:</strong> el <a href=\"/romancero-gitano-lorca/\"><em>Romancero gitano</em></a> o <a href=\"/voltaire-asi-va-el-mundo/\"><em>Así va el mundo</em></a>: se terminan en veinte minutos y dejan con ganas de más.</li><li><strong>Para la EBAU, Selectividad o el instituto:</strong> <a href=\"/la-casa-de-bernarda-alba-lorca/\"><em>La casa de Bernarda Alba</em></a>, <a href=\"/bodas-de-sangre-lorca/\"><em>Bodas de sangre</em></a> y <a href=\"/criticon-platon/\"><em>Critón</em></a>, con su <a href=\"/rutas/lecturas-ebau-selectividad/\">guía de lecturas obligatorias</a>.</li><li><strong>Para leer en grupo o en un club de lectura:</strong> <a href=\"/lisis-platon/\"><em>Lisis</em></a>, sobre la amistad, y <a href=\"/el-sueno-de-un-hombre-ridiculo-dostoyevski/\"><em>El sueño de un hombre ridículo</em></a>: cortos, discutibles y con mucho que comentar.</li><li><strong>Para tomar decisiones con más criterio propio:</strong> <a href=\"/confianza-en-uno-mismo-emerson/\"><em>Confianza en uno mismo</em></a>, de Emerson.</li></ul>"
+   },
+   {
+    "id": "como-leer",
+    "title": "Cómo leer un libro corto y sacarle todo el partido",
+    "html": "<p>Que un libro se lea en una tarde no significa que haya que leerlo deprisa. Estos son los consejos que mejor funcionan con los clásicos breves:</p><ol class=\"series-tips\"><li><strong>Lee primero el resumen, no después.</strong> En los diálogos de Platón y en las tragedias, saber de antemano quiénes son los personajes y cuál es la pregunta te permite disfrutar del camino en lugar de perderte. Cada libro de la lista tiene su resumen y su guía de lectura.</li><li><strong>Elige el formato según el momento.</strong> La lectura online es cómoda en el móvil; el EPUB es perfecto para Kindle, Kobo o cualquier lector electrónico, y el PDF, para imprimir y subrayar.</li><li><strong>Subraya una sola frase.</strong> Al terminar, quédate con la idea que más te haya llamado la atención y escríbela. En los libros cortos, una frase bien elegida resume la lectura mejor que cualquier esquema.</li><li><strong>Relee la poesía en voz alta.</strong> <em>Soledades</em> y el <em>Romancero gitano</em> se leen en veinte minutos, pero se disfrutan de verdad al leerlos en voz alta, despacio, una segunda vez.</li><li><strong>Convierte la lectura en hábito.</strong> Tres libros cortos por semana son unos noventa minutos de lectura: menos de lo que dura una película. Marca cada uno como leído en esta página y vuelve la semana siguiente.</li></ol>"
+   }
+  ],
+  "faq": [
+   [
+    "¿Cuáles son los mejores libros cortos para leer en una tarde?",
+    "Entre los clásicos, <em>Critón</em> de Platón, el <em>Enquiridión</em> de Epicteto, <em>De la brevedad de la vida</em> de Séneca, el <em>Romancero gitano</em> y <em>La casa de Bernarda Alba</em> de Lorca y <em>El sueño de un hombre ridículo</em> de Dostoyevski. Todos se leen en menos de una hora y están completos en esta lista."
+   ],
+   [
+    "¿Cuál es el libro más corto de la lista?",
+    "<em>Clitofón</em>, de Platón: menos de 2.000 palabras, menos de 10 minutos de lectura. Le siguen <em>Soledades</em> de Machado y <em>Así va el mundo</em> de Voltaire, de unos 20 minutos cada uno."
+   ],
+   [
+    "¿Qué libros cortos de filosofía recomendáis para empezar?",
+    "Para empezar a leer filosofía, lo mejor son los diálogos breves de Platón, como <em>Critón</em> o <em>Eutifrón</em>, y los clásicos estoicos: el <em>Enquiridión</em> de Epicteto y <em>De la brevedad de la vida</em> de Séneca. Son textos claros, que no exigen conocimientos previos."
+   ],
+   [
+    "¿Los libros están completos?",
+    "Sí. Todas las obras de la serie están completas, tanto en la lectura online como en el PDF y el EPUB. No son resúmenes ni fragmentos."
+   ],
+   [
+    "¿Puedo descargar estos libros cortos gratis en PDF y EPUB?",
+    "Sí, gratis y sin registro. Cada libro tiene su enlace de descarga en PDF (para imprimir o leer en el ordenador) y en EPUB (para Kindle, Kobo y lectores electrónicos). Son obras de dominio público o traducciones propias de La Biblioteca Filosófica."
+   ],
+   [
+    "¿Cómo se calcula el tiempo de lectura?",
+    "Contamos las palabras de cada edición y las dividimos entre 230, la velocidad media de lectura en español, redondeando a 5 minutos. Es una orientación: la poesía y los diálogos filosóficos piden ir más despacio."
+   ],
+   [
+    "¿Qué libros cortos sirven para la EBAU o Selectividad?",
+    "<em>La casa de Bernarda Alba</em> y <em>Bodas de sangre</em> de Lorca y los diálogos de Platón aparecen con frecuencia en los programas de Bachillerato. Consulta nuestra guía de lecturas obligatorias para la EBAU para ver el temario actualizado."
+   ],
+   [
+    "¿Hay libros cortos que se puedan leer en un día?",
+    "Todos los de esta lista se leen en un día, y la mayoría en una sola sentada. Si quieres leer varios el mismo día, la semana de poesía (<em>Ion</em>, <em>Soledades</em> y el <em>Romancero gitano</em>) suma poco más de una hora."
+   ],
+   [
+    "¿Se guarda mi progreso?",
+    "Sí, en este navegador. Al marcar un libro como leído, la serie recuerda en qué semana vas cuando vuelvas. No hace falta cuenta ni registro."
+   ],
+   [
+    "¿Puedo comprar estos libros en papel?",
+    "Sí. Junto a cada libro tienes un enlace para ver ediciones en papel en Amazon. Son enlaces de afiliado: si compras, la biblioteca recibe una pequeña comisión sin coste extra para ti, y nos ayuda a mantener los libros gratis."
+   ]
+  ],
+  "paper": {
+   "title": "¿Prefieres leer los diálogos de Platón en papel?",
+   "query": "Diálogos Platón Gredos",
+   "cover": "/leer/criton-platon/portada-ficha.jpg",
+   "bullets": [
+    "Ocho de los dieciocho libros de esta lista son diálogos de Platón",
+    "Las ediciones de diálogos completos incluyen notas e introducciones",
+    "Ideales para subrayar y releer"
+   ]
+  },
+  "related": [
+   [
+    "Estoicismo para principiantes: qué leer y en qué orden",
+    "/rutas/estoicismo-para-empezar/"
+   ],
+   [
+    "Una primera entrada a la filosofía",
+    "/rutas/introduccion-a-la-filosofia/"
+   ],
+   [
+    "Lecturas obligatorias para la EBAU",
+    "/rutas/lecturas-ebau-selectividad/"
+   ],
+   [
+    "Novela filosófica para empezar",
+    "/rutas/novela-filosofica-para-empezar/"
+   ],
+   [
+    "Todos los resúmenes y guías de lectura",
+    "/resumenes/"
+   ],
+   [
+    "Catálogo completo de libros PDF gratis",
+    "/libros-pdf-gratis/"
+   ]
+  ],
+  "updated": "2026-11-30"
+ },
+ {
+  "id": "novelas-clasicas-imprescindibles",
+  "route": "/rutas/novelas-clasicas-imprescindibles/",
+  "published": "2026-11-29",
+  "title": "15 novelas clásicas imprescindibles gratis (PDF y EPUB)",
+  "description": "15 novelas clásicas imprescindibles para leer gratis: Kafka, Tolstói, Dostoyevski, Wilde, Shelley y Galdós. Plan de 5 semanas, resúmenes y PDF y EPUB.",
+  "keywords": [
+   "novelas clásicas imprescindibles",
+   "mejores novelas clásicas para leer",
+   "novelas clásicas gratis en PDF",
+   "novelas clásicas cortas",
+   "qué novela clásica leer primero",
+   "libros clásicos que hay que leer",
+   "novelas clásicas en EPUB"
+  ],
+  "eyebrow": "Serie de lectura · 5 semanas",
+  "h1": "15 novelas clásicas imprescindibles para leer gratis",
+  "lead": "Un recorrido en cinco semanas por quince novelas universales completas: desde relatos breves de Kafka y Tolstói hasta grandes clásicos de Dostoyevski, Oscar Wilde, Mary Shelley, Stevenson y Unamuno, con lectura online, resumen y descarga en PDF y EPUB.",
+  "quick": "Si no sabes por dónde empezar, arranca por la <strong>semana 1</strong>: <a href=\"#libro-1\"><strong><em>El principito</em></strong></a>, <a href=\"#libro-2\"><strong><em>La metamorfosis</em></strong></a> y <a href=\"#libro-3\"><strong><em>La muerte de Iván Ilich</em></strong></a> son novelas breves, intensas y fáciles de terminar en pocos días. A partir de ahí, el plan sube de escala hasta <a href=\"#libro-9\"><strong><em>Crimen y castigo</em></strong></a>, la gran novela psicológica del siglo XIX.",
+  "intro": [
+   "Leer novelas clásicas no tiene por qué empezar por un tomo de mil páginas. La mejor forma de entrar en la gran narrativa universal es combinar obras breves de enorme impacto con novelas de misterio, aventura y realismo psicológico, e ir subiendo poco a poco la extensión y la exigencia.",
+   "Esta serie reúne <strong>15 novelas clásicas imprescindibles</strong> completas en español, todas gratis para leer online o descargar en PDF y EPUB. Cada ficha incluye el tiempo de lectura calculado con las palabras reales de nuestra edición, un comentario propio sobre por qué merece la pena, sus ideas clave, su resumen y un enlace por si prefieres tenerla en papel.",
+   "El plan está organizado en <strong>cinco semanas</strong> de tres novelas. Las primeras se leen en una tarde; las últimas piden varias sesiones. Puedes seguir el orden o saltar al bloque que más te apetezca: tu progreso se guarda automáticamente en este navegador."
+  ],
+  "weeks": [
+   {
+    "title": "Novelas cortas para empezar con fuerza",
+    "intro": "Tres obras breves que se leen rápido pero dejan huella durante años: una fábula sobre lo esencial, una pesadilla cotidiana sobre la alienación y un ajuste de cuentas frente a la muerte.",
+    "books": [
+     "/el-principito-saint-exupery/",
+     "/la-metamorfosis-kafka/",
+     "/la-muerte-de-ivan-ilich-tolstoi/"
+    ]
+   },
+   {
+    "title": "Misterio, doble vida y terror gótico",
+    "intro": "Tres mitos modernos nacidos en el siglo XIX sobre la dualidad humana, la vanidad y los límites de la ciencia. Novelas ágiles, atmosféricas y llenas de tensión moral.",
+    "books": [
+     "/el-extrano-caso-del-dr-jekyll-stevenson/",
+     "/el-retrato-de-dorian-gray-oscar-wilde/",
+     "/frankenstein-mary-shelley/"
+    ]
+   },
+   {
+    "title": "Dostoyevski, del sueño a la culpa",
+    "intro": "Un viaje ascendente por el universo de Fiódor Dostoyevski: de la melancolía romántica de cuatro noches en San Petersburgo a la obsesión del juego y el gran dilema moral de Raskólnikov.",
+    "books": [
+     "/noches-blancas-dostoyevski/",
+     "/el-jugador-dostoyevski/",
+     "/crimen-y-castigo-dostoyevski/"
+    ]
+   },
+   {
+    "title": "Aventura, ingenio y picaresca",
+    "intro": "Tres clásicos de ritmo imparable donde el ingenio, el viaje y la supervivencia marcan cada capítulo: del nacimiento de la novela picaresca española a los mares del sur y la vuelta al mundo.",
+    "books": [
+     "/lazarillo-de-tormes/",
+     "/la-isla-del-tesoro-stevenson/",
+     "/la-vuelta-al-mundo-en-ochenta-dias-julio-verne/"
+    ]
+   },
+   {
+    "title": "Realismo, introspección y grandes pasiones",
+    "intro": "Cerramos la serie con tres cumbres sobre el conflicto entre individuo, sociedad y deseo: la nivola filosófica de Unamuno, la crítica social de Galdós y el drama romántico de Dumas.",
+    "books": [
+     "/niebla-miguel-de-unamuno/",
+     "/dona-perfecta-benito-perez-galdos/",
+     "/la-dama-de-las-camelias-dumas/"
+    ]
+   }
+  ],
+  "books": {
+   "/el-principito-saint-exupery/": {
+    "why": "Un aviador perdido en el Sáhara conoce a un niño llegado del asteroide B 612, que le habla de su rosa, de un zorro y de los adultos que solo se fijan en las cifras. Publicado en 1943, es mucho más que un libro infantil: una fábula sobre la amistad y la pérdida que se lee en una tarde y se relee toda la vida.",
+    "ideal": "quieres una lectura breve, luminosa y llena de frases memorables.",
+    "query": "El principito Saint-Exupéry"
+   },
+   "/la-metamorfosis-kafka/": {
+    "why": "Gregorio Samsa, viajante de comercio que mantiene a toda su familia, despierta convertido en un insecto. Lo más inquietante no es la transformación, sino la reacción de los suyos, que pasan de la compasión al fastidio. Publicada en 1915, es el relato que mejor explica qué significa «kafkiano».",
+    "ideal": "buscas una novela corta, inquietante y directa que se termina en una sentada.",
+    "query": "La metamorfosis Kafka"
+   },
+   "/la-muerte-de-ivan-ilich-tolstoi/": {
+    "why": "Un juez de San Petersburgo, satisfecho con su carrera y su casa, se golpea al colgar unas cortinas y empieza a morir. Ante la enfermedad descubre que ha vivido para las apariencias, y solo su criado Guerásim le ofrece compasión sincera. Tolstói la publicó en 1886 y sigue siendo una de las novelas cortas más lúcidas sobre el sentido de la vida.",
+    "ideal": "te atraen las historias profundas sobre qué importa de verdad cuando se acaba el tiempo.",
+    "query": "La muerte de Iván Ilich Tolstói"
+   },
+   "/el-extrano-caso-del-dr-jekyll-stevenson/": {
+    "why": "El abogado Utterson investiga la extraña relación entre su amigo, el respetable doctor Jekyll, y el brutal señor Hyde. Stevenson publicó en 1886 esta novela breve que dio nombre a la doble personalidad: un experimento para separar el bien y el mal dentro de un mismo hombre, con la niebla de Londres como escenario.",
+    "ideal": "disfrutas del misterio victoriano con trasfondo psicológico y ritmo rápido.",
+    "query": "El extraño caso del Dr. Jekyll y Mr. Hyde Stevenson"
+   },
+   "/el-retrato-de-dorian-gray-oscar-wilde/": {
+    "why": "El pintor Basil Hallward retrata a un joven de belleza deslumbrante, y lord Henry Wotton le convence de que la juventud es lo único que importa. Dorian desea que el cuadro envejezca por él, y el deseo se cumple. La única novela de Oscar Wilde (1890) es brillante, cínica y está llena de aforismos memorables.",
+    "ideal": "quieres una novela gótica elegante con diálogos afilados.",
+    "query": "El retrato de Dorian Gray Oscar Wilde"
+   },
+   "/frankenstein-mary-shelley/": {
+    "why": "Mary Shelley empezó a escribirla con dieciocho años, en el famoso verano de 1816 junto a Byron en Villa Diodati. Lejos del monstruo del cine, la novela (1818) es una tragedia filosófica sobre la responsabilidad del creador: Victor Frankenstein da vida a una criatura y la abandona, y la criatura aprende sola el lenguaje y el rencor.",
+    "ideal": "te interesa el origen de la ciencia ficción y el terror gótico.",
+    "query": "Frankenstein Mary Shelley"
+   },
+   "/noches-blancas-dostoyevski/": {
+    "why": "Durante cuatro noches del verano de San Petersburgo, cuando casi no oscurece, un joven soñador y solitario conversa con Nástenka, que espera el regreso de otro hombre. Publicada en 1848, es la obra más tierna de Dostoyevski y la puerta más amable para empezar a leerlo antes de sus grandes novelas.",
+    "ideal": "quieres empezar con Dostoyevski por una obra breve, emotiva y nocturna.",
+    "query": "Noches blancas Dostoyevski"
+   },
+   "/el-jugador-dostoyevski/": {
+    "why": "Dostoyevski la dictó en 26 días de 1866 para cumplir un contrato que le habría hecho perder los derechos de sus obras, y la taquígrafa, Anna Snítkina, acabó siendo su mujer. Ambientada en un balneario alemán, retrata desde dentro la obsesión por la ruleta, que el autor conocía bien, y un amor tan humillante como el juego.",
+    "ideal": "buscas una novela intensa y psicológica que se lee casi sin respirar.",
+    "query": "El jugador Dostoyevski"
+   },
+   "/crimen-y-castigo-dostoyevski/": {
+    "why": "Raskólnikov, un estudiante pobre de San Petersburgo, se convence de que algunos hombres extraordinarios tienen derecho a saltarse la moral, y mata a una vieja prestamista. El resto de la novela (1866) es la persecución de la culpa, entre la compasión de Sonia y el interrogatorio paciente del juez Porfiri. La cumbre de la novela psicológica.",
+    "ideal": "estás listo para una gran novela clásica de suspense moral.",
+    "query": "Crimen y castigo Dostoyevski"
+   },
+   "/lazarillo-de-tormes/": {
+    "why": "Lázaro cuenta en primera persona cómo sobrevivió de niño sirviendo a un ciego, a un clérigo avaro y a un escudero hidalgo que no tiene qué comer. Publicado en 1554 sin nombre de autor, inventó la novela picaresca y sigue siendo fresco, irónico y sorprendentemente moderno. Se lee en un par de tardes.",
+    "ideal": "quieres un clásico español breve, divertido y mordaz.",
+    "query": "Lazarillo de Tormes"
+   },
+   "/la-isla-del-tesoro-stevenson/": {
+    "why": "Jim Hawkins encuentra el mapa del tesoro del capitán Flint en la posada de su madre y se embarca en la Hispaniola, donde el cocinero de una sola pierna, Long John Silver, resulta ser mucho más que un cocinero. Publicada en 1883, fijó para siempre el imaginario de los piratas: mapas con una cruz, motines y loros que gritan.",
+    "ideal": "buscas pura aventura clásica bien narrada de principio a fin.",
+    "query": "La isla del tesoro Stevenson"
+   },
+   "/la-vuelta-al-mundo-en-ochenta-dias-julio-verne/": {
+    "why": "Phileas Fogg, un caballero inglés de costumbres exactas, apuesta 20.000 libras en el Reform Club a que puede dar la vuelta al mundo en 80 días. Con su criado Passepartout y perseguido por el inspector Fix, cruza trenes, barcos y hasta un elefante. Julio Verne la publicó en 1872 y su final depende de un genial detalle de los husos horarios.",
+    "ideal": "te apetece una lectura entretenida, optimista y llena de viajes.",
+    "query": "La vuelta al mundo en ochenta días Julio Verne"
+   },
+   "/niebla-miguel-de-unamuno/": {
+    "why": "Augusto Pérez, un joven rico y sin rumbo, se enamora de Eugenia y empieza a dudar de su propia existencia, hasta que viaja a Salamanca para enfrentarse a su autor, el propio Unamuno. Publicada en 1914, Unamuno la llamó «nivola» para dejar claro que rompía las reglas de la novela tradicional.",
+    "ideal": "te gustan las novelas que juegan con la filosofía y la metaficción.",
+    "query": "Niebla Miguel de Unamuno"
+   },
+   "/dona-perfecta-benito-perez-galdos/": {
+    "why": "Pepe Rey, un ingeniero joven y de ideas modernas, llega a la ciudad imaginaria de Orbajosa para casarse con su prima Rosario. Su tía, doña Perfecta, le recibe con sonrisas mientras la intolerancia del pueblo se cierra sobre él. Galdós la publicó en 1876: un choque entre progreso y fanatismo que sigue doliendo.",
+    "ideal": "quieres leer realismo español con un conflicto dramático muy claro.",
+    "query": "Doña Perfecta Benito Pérez Galdós"
+   },
+   "/la-dama-de-las-camelias-dumas/": {
+    "why": "En el París de mediados del siglo XIX, el joven Armando Duval se enamora de Margarita Gautier, la cortesana más admirada de la ciudad. Alejandro Dumas hijo la publicó en 1848 a partir de su propia historia con Marie Duplessis, y Verdi la convirtió en ópera en <em>La traviata</em>.",
+    "ideal": "buscas un drama romántico clásico elegante y conmovedor.",
+    "query": "La dama de las camelias Alejandro Dumas"
+   }
+  },
+  "sections": [
+   {
+    "id": "por-tiempo",
+    "title": "Novelas clásicas según el tiempo que tienes",
+    "auto": "tiempo"
+   },
+   {
+    "id": "por-objetivo",
+    "title": "Qué novela clásica elegir según lo que buscas",
+    "html": "<ul class=\"series-goals\"><li><strong>Para empezar a leer clásicos:</strong> <a href=\"/el-principito-saint-exupery/\"><em>El principito</em></a> y <a href=\"/la-metamorfosis-kafka/\"><em>La metamorfosis</em></a>: breves, conocidas y con muchísimo que comentar.</li><li><strong>Para engancharte desde la primera página:</strong> <a href=\"/el-extrano-caso-del-dr-jekyll-stevenson/\"><em>Dr. Jekyll y Mr. Hyde</em></a> y <a href=\"/la-isla-del-tesoro-stevenson/\"><em>La isla del tesoro</em></a>, de Stevenson.</li><li><strong>Para leer a Dostoyevski por primera vez:</strong> empieza por <a href=\"/noches-blancas-dostoyevski/\"><em>Noches blancas</em></a>, sigue con <a href=\"/el-jugador-dostoyevski/\"><em>El jugador</em></a> y termina con <a href=\"/crimen-y-castigo-dostoyevski/\"><em>Crimen y castigo</em></a>.</li><li><strong>Para el instituto o la EBAU:</strong> el <a href=\"/lazarillo-de-tormes/\"><em>Lazarillo</em></a>, <a href=\"/niebla-miguel-de-unamuno/\"><em>Niebla</em></a> y <a href=\"/dona-perfecta-benito-perez-galdos/\"><em>Doña Perfecta</em></a>, tres clásicos españoles muy presentes en Bachillerato.</li><li><strong>Para pensar sobre la vida y la muerte:</strong> <a href=\"/la-muerte-de-ivan-ilich-tolstoi/\"><em>La muerte de Iván Ilich</em></a> y <a href=\"/frankenstein-mary-shelley/\"><em>Frankenstein</em></a>.</li><li><strong>Para una historia de amor clásica:</strong> <a href=\"/la-dama-de-las-camelias-dumas/\"><em>La dama de las camelias</em></a> y <a href=\"/noches-blancas-dostoyevski/\"><em>Noches blancas</em></a>.</li></ul>"
+   },
+   {
+    "id": "como-leer",
+    "title": "Cómo leer una novela clásica sin abandonarla",
+    "html": "<ol class=\"series-tips\"><li><strong>Empieza por las cortas.</strong> Terminar <em>La metamorfosis</em> o <em>Iván Ilich</em> en una tarde da la confianza necesaria para afrontar después una novela larga.</li><li><strong>Lee el resumen del primer capítulo.</strong> En las novelas rusas, conocer de antemano a los personajes y sus apodos evita perderse en las primeras páginas.</li><li><strong>Fija una rutina realista.</strong> Veinte minutos al día bastan para terminar <em>Crimen y castigo</em> en un mes.</li><li><strong>Elige el formato según el momento.</strong> La lectura online es cómoda en el móvil; el EPUB funciona en Kindle, Kobo y cualquier lector electrónico, y el PDF es ideal para imprimir y subrayar.</li><li><strong>Marca cada libro como leído.</strong> La serie recuerda en qué semana vas y te propone la siguiente lectura cuando vuelvas.</li></ol>"
+   }
+  ],
+  "faq": [
+   [
+    "¿Cuáles son las mejores novelas clásicas para empezar?",
+    "Si buscas empezar con novelas cortas e intensas, El principito, La metamorfosis de Kafka, El extraño caso del Dr. Jekyll y Mr. Hyde y La muerte de Iván Ilich son ideales: se leen rápido y enganchan desde la primera página."
+   ],
+   [
+    "¿Están completas todas las novelas de la lista?",
+    "Sí. Todas las obras están completas en nuestra web, tanto para leer online como para descargar gratis en PDF y EPUB."
+   ],
+   [
+    "¿En qué formato puedo descargarlas?",
+    "Cada novela tiene descarga directa y gratuita en PDF (ideal para ordenador o imprimir) y en EPUB (ideal para Kindle, Kobo, tablet o móvil), sin registro."
+   ],
+   [
+    "¿Cuál es la novela clásica más fácil de leer?",
+    "<em>El principito</em>, <em>La metamorfosis</em> y <em>Noches blancas</em> son de las más accesibles: son breves, tienen pocos personajes y un lenguaje claro. Se pueden terminar en una o dos tardes."
+   ],
+   [
+    "¿Cuál es la novela más larga de la lista?",
+    "<em>Crimen y castigo</em>, de Dostoyevski. Por eso está al final de la tercera semana, después de dos novelas cortas del mismo autor que preparan el camino."
+   ],
+   [
+    "¿En qué orden leer a Dostoyevski?",
+    "Recomendamos empezar por <em>Noches blancas</em>, seguir con <em>El jugador</em> y terminar con <em>Crimen y castigo</em>: de la novela breve y lírica a la gran novela psicológica."
+   ],
+   [
+    "¿Qué novelas clásicas sirven para la EBAU o Selectividad?",
+    "El <em>Lazarillo de Tormes</em>, <em>Niebla</em> de Unamuno y <em>Doña Perfecta</em> de Galdós aparecen con frecuencia en los programas de Bachillerato. Consulta también nuestra guía de lecturas obligatorias para la EBAU."
+   ],
+   [
+    "¿Puedo comprar estas novelas en papel?",
+    "Sí. Cada novela tiene un enlace para ver ediciones y precios en Amazon. Son enlaces de afiliado: si compras, la biblioteca recibe una pequeña comisión sin coste extra para ti."
+   ]
+  ],
+  "paper": {
+   "title": "¿Prefieres leer Crimen y castigo en papel?",
+   "query": "Crimen y castigo Dostoyevski",
+   "cover": "/leer/crimen-y-castigo-dostoyevski/portada-ficha.jpg",
+   "bullets": [
+    "Ediciones para subrayar, anotar y releer",
+    "Un buen regalo para quien empieza con los clásicos",
+    "Compara ediciones y precios antes de elegir"
+   ]
+  },
+  "related": [
+   [
+    "18 libros cortos para leer en una tarde",
+    "/rutas/libros-cortos-para-leer-en-una-tarde/"
+   ],
+   [
+    "Novela filosófica para empezar",
+    "/rutas/novela-filosofica-para-empezar/"
+   ],
+   [
+    "Lecturas obligatorias para la EBAU",
+    "/rutas/lecturas-ebau-selectividad/"
+   ],
+   [
+    "Catálogo completo de libros PDF gratis",
+    "/libros-pdf-gratis/"
+   ]
+  ],
+  "updated": "2026-11-30"
+ },
+ {
+  "id": "terror-y-misterio",
+  "route": "/rutas/libros-de-terror-y-misterio-pdf/",
+  "published": "2026-11-29",
+  "title": "12 libros de terror y misterio clásicos gratis en PDF",
+  "description": "12 clásicos de terror y misterio para leer gratis: Poe, Bécquer, Quiroga, Stevenson, Conan Doyle, Wilde, Shelley y Bram Stoker. Plan de 4 semanas y PDF gratis.",
+  "keywords": [
+   "libros de terror clásicos",
+   "libros de terror gratis en PDF",
+   "cuentos de terror cortos",
+   "libros de misterio clásicos",
+   "literatura gótica PDF",
+   "cuentos de Edgar Allan Poe",
+   "Drácula y Frankenstein PDF gratis"
+  ],
+  "eyebrow": "Serie de lectura · 4 semanas",
+  "h1": "12 libros de terror y misterio clásicos",
+  "lead": "Un recorrido en cuatro semanas por doce clásicos del terror, el misterio y la literatura gótica: de los cuentos de Edgar Allan Poe, Bécquer y Quiroga a Drácula y Frankenstein, completos para leer online o descargar gratis.",
+  "quick": "Si buscas <strong>terror corto para leer esta noche</strong>, empieza por <a href=\"#libro-1\"><strong><em>El corazón delator</em> de Poe</strong></a> (unos 10 minutos) o por las <a href=\"#libro-4\"><strong><em>Leyendas</em> de Bécquer</strong></a>. Si prefieres una novela corta de misterio, ve directo a <a href=\"#libro-7\"><strong><em>El extraño caso del Dr. Jekyll y Mr. Hyde</em></strong></a>. Las dos grandes novelas góticas, <em>Frankenstein</em> y <em>Drácula</em>, cierran el plan.",
+  "intro": [
+   "El mejor terror clásico no depende de sobresaltos, sino de la atmósfera, la duda y el lado oscuro de la mente humana. Un narrador que insiste en que no está loco, una casa que se agrieta a la vez que su dueño, un retrato que envejece en un desván: la literatura inventó casi todos los miedos que hoy vemos en el cine.",
+   "En esta serie reunimos <strong>12 libros de terror y misterio clásicos</strong>, completos en español y gratis para leer online o descargar. Empezamos por los cuentos de Edgar Allan Poe, el padre del relato de terror moderno, seguimos con leyendas y fantasmas, pasamos por el misterio victoriano de Stevenson y Conan Doyle y terminamos con los grandes mitos góticos.",
+   "El plan dura <strong>cuatro semanas</strong>. Las dos primeras son de relatos que se leen en una sentada, ideales para leer de noche; las dos últimas, de novelas que piden varias sesiones. Marca cada libro como leído y la serie recordará por dónde vas."
+  ],
+  "weeks": [
+   {
+    "title": "Edgar Allan Poe: cuentos de terror para leer esta noche",
+    "intro": "Tres cuentos breves del maestro del terror psicológico. Poe no necesita monstruos: le basta un narrador que miente, un latido bajo las tablas o una casa que se agrieta al mismo ritmo que la mente de su dueño.",
+    "books": [
+     "/el-corazon-delator-poe/",
+     "/el-gato-negro-poe/",
+     "/la-caida-de-la-casa-usher-poe/"
+    ]
+   },
+   {
+    "title": "Fantasmas, leyendas y locura",
+    "intro": "Espectros románticos en las ruinas de Soria, la muerte acechando en la selva de Misiones y un fantasma inglés al que unos americanos prácticos no consiguen asustar. Terror, folclore y humor negro.",
+    "books": [
+     "/leyendas-gustavo-adolfo-becquer/",
+     "/cuentos-de-amor-de-locura-y-de-muerte-horacio-quiroga/",
+     "/el-fantasma-de-canterville-wilde/"
+    ]
+   },
+   {
+    "title": "Misterio victoriano y doble vida",
+    "intro": "Niebla londinense, experimentos prohibidos, una maldición familiar y un retrato escondido. Tres novelas ágiles donde el abogado, el detective y el esteta descubren el precio de cruzar la línea.",
+    "books": [
+     "/el-extrano-caso-del-dr-jekyll-stevenson/",
+     "/el-sabueso-de-los-baskerville-conan-doyle/",
+     "/el-retrato-de-dorian-gray-oscar-wilde/"
+    ]
+   },
+   {
+    "title": "Los grandes mitos del terror gótico",
+    "intro": "Las dos cumbres de la novela gótica y una pesadilla del siglo XX. Criaturas, vampiros y un hombre convertido en insecto: tres formas de mirar al monstruo, y de descubrir que a veces el monstruo somos nosotros.",
+    "books": [
+     "/frankenstein-mary-shelley/",
+     "/dracula-bram-stoker/",
+     "/la-metamorfosis-kafka/"
+    ]
+   }
+  ],
+  "books": {
+   "/leyendas-gustavo-adolfo-becquer/": {
+    "why": "Ánimas que salen del monte en la noche de difuntos, unos ojos verdes que llaman desde el fondo de una fuente, un rayo de luna que un caballero confunde con una mujer. Bécquer escribió sus leyendas entre 1858 y 1864, y con ellas trajo el romanticismo oscuro a los paisajes de Soria y Toledo. La cima del relato fantástico en español.",
+    "ideal": "te gustan las historias de fantasmas, folclore y atmósfera gótica.",
+    "query": "Leyendas Gustavo Adolfo Bécquer"
+   },
+   "/cuentos-de-amor-de-locura-y-de-muerte-horacio-quiroga/": {
+    "why": "Horacio Quiroga vivió en la selva de Misiones y la convirtió en el escenario de un terror seco, sin adornos, donde la muerte llega por un descuido o por la naturaleza. El libro (1917) incluye «El almohadón de plumas» y «La gallina degollada», dos de los cuentos más estremecedores de la literatura hispanoamericana.",
+    "ideal": "buscas cuentos cortos de terror psicológico que se quedan en la cabeza.",
+    "query": "Cuentos de amor de locura y de muerte Horacio Quiroga"
+   },
+   "/la-metamorfosis-kafka/": {
+    "why": "Gregorio Samsa despierta convertido en un insecto monstruoso, encerrado en su cuarto mientras su familia pasa de la lástima al asco. No hay nada sobrenatural que explicar ni nadie que lo salve: es terror existencial en estado puro. Kafka la publicó en 1915, y su escena final es de las más crueles de la literatura moderna.",
+    "ideal": "prefieres el terror existencial y opresivo frente al sobrenatural.",
+    "query": "La metamorfosis Kafka"
+   },
+   "/el-extrano-caso-del-dr-jekyll-stevenson/": {
+    "why": "El abogado Utterson investiga por qué su amigo, el respetado doctor Jekyll, ha nombrado heredero a un hombre brutal llamado Hyde. La respuesta, revelada en las últimas páginas, convirtió esta novela breve de 1886 en un mito. Misterio victoriano con niebla, callejones y una pregunta incómoda sobre la doble naturaleza humana.",
+    "ideal": "quieres una novela corta de suspense que se lee en una tarde.",
+    "query": "El extraño caso del Dr. Jekyll y Mr. Hyde Stevenson"
+   },
+   "/el-sabueso-de-los-baskerville-conan-doyle/": {
+    "why": "Una leyenda familiar habla de un perro infernal que persigue a los Baskerville desde hace siglos, y el último heredero aparece muerto en los páramos de Dartmoor con huellas gigantes a su lado. Sherlock Holmes envía a Watson a investigar. Publicada en 1902, es la novela de Holmes más gótica y probablemente la mejor.",
+    "ideal": "disfrutas del misterio clásico con atmósfera gótica y deducción.",
+    "query": "El sabueso de los Baskerville Arthur Conan Doyle"
+   },
+   "/el-retrato-de-dorian-gray-oscar-wilde/": {
+    "why": "Dorian Gray conserva intacta su juventud mientras un retrato escondido en el desván envejece y se deforma con cada crimen que comete. Oscar Wilde convirtió en 1890 una premisa de cuento fantástico en una novela elegante y oscura sobre la vanidad y la culpa, con algunos de los diálogos más ingeniosos de la literatura inglesa.",
+    "ideal": "buscas terror psicológico con diálogos brillantes.",
+    "query": "El retrato de Dorian Gray Oscar Wilde"
+   },
+   "/frankenstein-mary-shelley/": {
+    "why": "Victor Frankenstein da vida a una criatura hecha de restos humanos y huye horrorizado de lo que ha creado. Abandonada, la criatura aprende sola a hablar y a leer, y reclama a su creador lo que le debe. Mary Shelley la escribió con dieciocho años y la publicó en 1818: el origen del terror moderno y de la ciencia ficción.",
+    "ideal": "quieres leer la obra original más allá de los tópicos del cine.",
+    "query": "Frankenstein Mary Shelley"
+   },
+   "/dracula-bram-stoker/": {
+    "why": "El joven abogado Jonathan Harker viaja a Transilvania para cerrar la venta de una casa en Londres a un conde misterioso. Contada a través de diarios, cartas y recortes de prensa, la novela de Bram Stoker (1897) construye al vampiro más famoso de la historia y a su gran enemigo, el profesor Van Helsing.",
+    "ideal": "te apetece sumergirte en una gran novela gótica epistolar.",
+    "query": "Drácula Bram Stoker"
+   },
+   "/el-corazon-delator-poe/": {
+    "why": "Un narrador anónimo jura que no está loco mientras cuenta, con una calma escalofriante, cómo mató a un anciano por culpa de su «ojo de buitre» y escondió el cuerpo bajo el suelo. Cuando llega la policía, empieza a oír un latido. Publicado en 1843, es el cuento de terror psicológico más famoso de Poe y se lee en unos diez minutos.",
+    "ideal": "quieres un cuento de terror muy corto, perfecto para leer en voz alta.",
+    "query": "El corazón delator Edgar Allan Poe"
+   },
+   "/el-gato-negro-poe/": {
+    "why": "Un hombre que amaba a los animales se hunde en el alcohol y empieza a maltratar a su gato, Plutón, hasta cometer un acto irreparable. Un segundo gato, idéntico salvo por una mancha blanca, se convierte en su obsesión. Poe lo publicó en 1843: un estudio sobre la «perversidad», el impulso de hacer el mal precisamente porque está mal.",
+    "ideal": "te atrae el terror que nace de la culpa y la mente del criminal.",
+    "query": "El gato negro Edgar Allan Poe"
+   },
+   "/la-caida-de-la-casa-usher-poe/": {
+    "why": "El narrador acude a la mansión de su amigo de la infancia, Roderick Usher, que sufre una sensibilidad enfermiza mientras su hermana Madeline se consume. La casa, con una grieta que la recorre de arriba abajo, parece tan enferma como sus dueños. Publicado en 1839, es el gran cuento gótico de Poe y un modelo de atmósfera.",
+    "ideal": "buscas un relato gótico de atmósfera opresiva, casas malditas y finales inolvidables.",
+    "query": "La caída de la casa Usher Poe"
+   },
+   "/el-fantasma-de-canterville-wilde/": {
+    "why": "La familia de un diplomático estadounidense compra un castillo inglés con fantasma incluido, y responde a cada aparición con quitamanchas y lubricante para cadenas. El fantasma de sir Simon acaba deprimido, hasta que la joven Virginia descubre su tristeza. Oscar Wilde lo publicó en 1887: una parodia del cuento gótico, divertida y con un final emotivo.",
+    "ideal": "quieres una historia de fantasmas con humor, apta también para lectores jóvenes.",
+    "query": "El fantasma de Canterville Oscar Wilde"
+   }
+  },
+  "sections": [
+   {
+    "id": "por-tiempo",
+    "title": "Libros de terror y misterio según el tiempo que tienes",
+    "auto": "tiempo"
+   },
+   {
+    "id": "por-objetivo",
+    "title": "Qué libro de terror elegir según lo que buscas",
+    "html": "<ul class=\"series-goals\"><li><strong>Terror corto para leer esta noche:</strong> <a href=\"/el-corazon-delator-poe/\"><em>El corazón delator</em></a> y <a href=\"/el-gato-negro-poe/\"><em>El gato negro</em></a>, de Poe.</li><li><strong>Terror en español:</strong> las <a href=\"/leyendas-gustavo-adolfo-becquer/\"><em>Leyendas</em> de Bécquer</a> y los <a href=\"/cuentos-de-amor-de-locura-y-de-muerte-horacio-quiroga/\"><em>Cuentos de amor de locura y de muerte</em></a> de Quiroga.</li><li><strong>Para lectores jóvenes o para empezar sin pasarlo mal:</strong> <a href=\"/el-fantasma-de-canterville-wilde/\"><em>El fantasma de Canterville</em></a>, una historia de fantasmas con humor.</li><li><strong>Misterio con detective:</strong> <a href=\"/el-sabueso-de-los-baskerville-conan-doyle/\"><em>El sabueso de los Baskerville</em></a>, con Sherlock Holmes.</li><li><strong>Las grandes novelas góticas:</strong> <a href=\"/frankenstein-mary-shelley/\"><em>Frankenstein</em></a> y <a href=\"/dracula-bram-stoker/\"><em>Drácula</em></a>, en sus versiones completas.</li><li><strong>Terror psicológico:</strong> <a href=\"/el-extrano-caso-del-dr-jekyll-stevenson/\"><em>Dr. Jekyll y Mr. Hyde</em></a> y <a href=\"/el-retrato-de-dorian-gray-oscar-wilde/\"><em>El retrato de Dorian Gray</em></a>.</li></ul>"
+   },
+   {
+    "id": "como-leer",
+    "title": "Cómo disfrutar del terror clásico",
+    "html": "<ol class=\"series-tips\"><li><strong>Lee los cuentos de noche y de un tirón.</strong> Poe defendía que un cuento debe leerse en una sola sentada para que el efecto funcione; los suyos duran menos de media hora.</li><li><strong>Desconfía del narrador.</strong> En <em>El corazón delator</em> y <em>El gato negro</em>, la clave está en lo que el narrador no quiere admitir.</li><li><strong>Olvida las películas.</strong> El Frankenstein de Mary Shelley habla y razona, y Drácula se va descubriendo poco a poco a través de diarios y cartas.</li><li><strong>Elige el formato según el momento.</strong> La lectura online es cómoda en el móvil; el EPUB funciona en Kindle, Kobo y cualquier lector electrónico, y el PDF es ideal para imprimir y subrayar.</li><li><strong>Marca cada libro como leído.</strong> La serie recuerda en qué semana vas y te propone la siguiente lectura cuando vuelvas.</li></ol>"
+   }
+  ],
+  "faq": [
+   [
+    "¿Qué libro de terror clásico recomendáis para empezar?",
+    "Los cuentos de Edgar Allan Poe, como <em>El corazón delator</em> o <em>El gato negro</em>: son muy cortos, se leen en una sentada y crean tensión desde la primera línea. Si prefieres una novela breve, <em>Dr. Jekyll y Mr. Hyde</em>."
+   ],
+   [
+    "¿Cuál es el cuento de terror más corto de la lista?",
+    "<em>El corazón delator</em>, de Poe: menos de 2.000 palabras, unos 10 minutos de lectura."
+   ],
+   [
+    "¿Están completos Drácula y Frankenstein?",
+    "Sí. Todas las obras de esta serie están completas para leer online y descargar gratis en PDF; la mayoría también tiene versión EPUB."
+   ],
+   [
+    "¿Hay libros de terror clásicos en español?",
+    "Sí: las <em>Leyendas</em> de Gustavo Adolfo Bécquer y los <em>Cuentos de amor de locura y de muerte</em> del uruguayo Horacio Quiroga, dos clásicos del relato fantástico y de terror en nuestra lengua."
+   ],
+   [
+    "¿Qué libro de terror es apto para adolescentes?",
+    "<em>El fantasma de Canterville</em>, de Oscar Wilde, combina fantasmas y humor. Las <em>Leyendas</em> de Bécquer y <em>El sabueso de los Baskerville</em> también son lecturas habituales en el instituto."
+   ],
+   [
+    "¿Cuál es la diferencia entre terror y literatura gótica?",
+    "La literatura gótica es una corriente nacida en el siglo XVIII con castillos, ruinas, secretos familiares y lo sobrenatural. El terror es un efecto: muchas obras góticas lo buscan, pero también lo hacen relatos psicológicos sin nada sobrenatural, como los de Poe."
+   ],
+   [
+    "¿Puedo comprar estos libros en papel?",
+    "Sí. Cada libro tiene un enlace para ver ediciones y precios en Amazon. Son enlaces de afiliado: si compras, la biblioteca recibe una pequeña comisión sin coste extra para ti."
+   ]
+  ],
+  "paper": {
+   "title": "¿Prefieres los cuentos de Poe en papel?",
+   "query": "Cuentos Edgar Allan Poe",
+   "cover": "/leer/el-gato-negro-poe/portada-ficha.jpg",
+   "bullets": [
+    "Las antologías de Poe reúnen decenas de cuentos",
+    "Ideales para leer de noche y sin pantallas",
+    "Compara ediciones y precios antes de elegir"
+   ]
+  },
+  "related": [
+   [
+    "15 novelas clásicas imprescindibles",
+    "/rutas/novelas-clasicas-imprescindibles/"
+   ],
+   [
+    "18 libros cortos para leer en una tarde",
+    "/rutas/libros-cortos-para-leer-en-una-tarde/"
+   ],
+   [
+    "12 obras de teatro clásico para leer gratis",
+    "/rutas/teatro-clasico-para-leer-en-pdf/"
+   ],
+   [
+    "Fantasía y gótico en PDF",
+    "/libros-pdf-gratis/fantasia/"
+   ],
+   [
+    "Catálogo completo de libros PDF gratis",
+    "/libros-pdf-gratis/"
+   ]
+  ],
+  "updated": "2026-11-30"
+ },
+ {
+  "id": "teatro-clasico",
+  "route": "/rutas/teatro-clasico-para-leer-en-pdf/",
+  "published": "2026-11-29",
+  "title": "12 obras de teatro clásico para leer gratis (PDF y EPUB)",
+  "description": "12 obras de teatro clásico para leer gratis: Sófocles, Shakespeare, Calderón, Lope de Vega, Zorrilla, Valle-Inclán y Lorca. Plan de 4 semanas y PDF y EPUB.",
+  "keywords": [
+   "obras de teatro clásico",
+   "teatro clásico para leer gratis",
+   "obras de teatro en PDF",
+   "teatro del Siglo de Oro PDF",
+   "obras de teatro para la EBAU",
+   "Shakespeare en PDF gratis",
+   "teatro de Lorca PDF"
+  ],
+  "eyebrow": "Serie de lectura · 4 semanas",
+  "h1": "12 obras de teatro clásico para leer gratis",
+  "lead": "Un recorrido en cuatro semanas por doce cumbres del teatro universal y español: desde la tragedia griega y el Siglo de Oro hasta Shakespeare, Valle-Inclán y Federico García Lorca, completas en PDF y EPUB gratis.",
+  "quick": "Si quieres empezar por una obra que se lee hoy mismo, arranca por <a href=\"#libro-12\"><strong><em>La casa de Bernarda Alba</em></strong></a> de Lorca (unos 50 minutos) o por <a href=\"#libro-2\"><strong><em>Antígona</em></strong></a> de Sófocles. Si preparas la EBAU, la cuarta semana reúne <em>Luces de bohemia</em>, <em>Bodas de sangre</em> y <em>Bernarda Alba</em>.",
+  "intro": [
+   "Leer teatro es una de las experiencias más rápidas e intensas de la literatura: no hay descripciones interminables, solo personajes enfrentados a decisiones límite. Una obra está pensada para durar lo que dura una función, así que casi todas se leen en una o dos tardes.",
+   "Esta serie reúne <strong>12 obras de teatro clásico</strong> completas en español, para leer online o descargar gratis en PDF y EPUB, ordenadas por épocas: de la tragedia griega y <em>La Celestina</em> al Siglo de Oro, Shakespeare, el drama romántico y el teatro español del siglo XX.",
+   "El plan dura <strong>cuatro semanas</strong>, con tres obras cada una. Leer en orden permite ver cómo cambian los grandes temas, del destino y el honor a la duda, los celos y la libertad. Tu progreso se guarda en este navegador."
+  ],
+  "weeks": [
+   {
+    "title": "Tragedia griega y nacimiento del drama",
+    "intro": "Tres textos fundacionales sobre el poder, la rebeldía frente al destino y la pasión humana.",
+    "books": [
+     "/prometeo-encadenado-esquilo/",
+     "/antigona-sofocles/",
+     "/la-celestina-fernando-de-rojas/"
+    ]
+   },
+   {
+    "title": "El Siglo de Oro español",
+    "intro": "Honor colectivo, justicia, libre albedrío y el nacimiento del mito de Don Juan en la escena barroca.",
+    "books": [
+     "/fuenteovejuna-lope-de-vega/",
+     "/el-burlador-de-sevilla-tirso-de-molina/",
+     "/la-vida-es-sueno-calderon/"
+    ]
+   },
+   {
+    "title": "Shakespeare y el drama romántico",
+    "intro": "La duda, los celos y la pasión llevados al límite en tres obras inmortales.",
+    "books": [
+     "/hamlet-shakespeare/",
+     "/otelo-shakespeare/",
+     "/don-juan-tenorio-zorrilla/"
+    ]
+   },
+   {
+    "title": "Teatro moderno español: esperpento y tragedia",
+    "intro": "Cerramos con tres obras imprescindibles del siglo XX en español, habituales además en Bachillerato y Selectividad.",
+    "books": [
+     "/luces-de-bohemia-valle-inclan/",
+     "/bodas-de-sangre-lorca/",
+     "/la-casa-de-bernarda-alba-lorca/"
+    ]
+   }
+  ],
+  "books": {
+   "/prometeo-encadenado-esquilo/": {
+    "why": "Por orden de Zeus, Hefesto encadena a Prometeo a una roca en los confines del mundo como castigo por haber dado el fuego a los hombres. Inmóvil durante toda la obra, el titán recibe visitas y se niega a someterse. Atribuida a Esquilo, es el gran mito de la rebeldía frente al poder y se lee en menos de media hora.",
+    "ideal": "quieres empezar por el origen mismo de la tragedia griega.",
+    "query": "Prometeo encadenado Esquilo"
+   },
+   "/antigona-sofocles/": {
+    "why": "Creonte, rey de Tebas, prohíbe enterrar a Polinices por traidor. Su hermana Antígona desobedece porque cree que hay leyes de los dioses por encima de las del Estado. Sófocles la estrenó hacia el 442 a. C., y el choque entre la ley y la conciencia que plantea sigue presente en cualquier debate político.",
+    "ideal": "te interesan los dilemas éticos y la tragedia clásica.",
+    "query": "Antígona Sófocles"
+   },
+   "/la-celestina-fernando-de-rojas/": {
+    "why": "Calisto se enamora de Melibea y recurre a Celestina, una vieja alcahueta que maneja a todos con la palabra, la codicia y el deseo. Publicada en 1499 y escrita entera en diálogo, más para leer que para representar, marca el paso de la Edad Media al Renacimiento y tiene uno de los personajes más vivos de la literatura española.",
+    "ideal": "buscas un clásico español mordaz y lleno de humanidad.",
+    "query": "La Celestina Fernando de Rojas"
+   },
+   "/fuenteovejuna-lope-de-vega/": {
+    "why": "Los abusos del comendador Fernán Gómez contra los vecinos de Fuenteovejuna llevan a todo el pueblo a rebelarse. Cuando el juez pregunta quién lo mató, todos responden lo mismo: «Fuenteovejuna, señor». Lope de Vega la publicó en 1619 a partir de un hecho histórico de 1476, y es la gran obra del Siglo de Oro sobre la justicia colectiva.",
+    "ideal": "disfrutas del teatro ágil con justicia colectiva.",
+    "query": "Fuenteovejuna Lope de Vega"
+   },
+   "/el-burlador-de-sevilla-tirso-de-molina/": {
+    "why": "Don Juan Tenorio seduce a duquesas y pescadoras con engaños y se ríe del castigo divino con su famoso «¡Tan largo me lo fiáis!», hasta que la estatua de un hombre al que mató acepta su invitación a cenar. Atribuida a Tirso de Molina, es la primera gran versión del mito de Don Juan.",
+    "ideal": "quieres conocer el origen teatral de Don Juan.",
+    "query": "El burlador de Sevilla Tirso de Molina"
+   },
+   "/la-vida-es-sueno-calderon/": {
+    "why": "El rey Basilio encierra a su hijo Segismundo en una torre desde que nace para burlar una profecía, y un día lo despierta en palacio para probarle. Calderón estrenó en 1635 esta obra que es teatro y filosofía a la vez: el libre albedrío, el destino y la duda de si lo que vivimos es real. Su monólogo final es de los más citados del español.",
+    "ideal": "te atraen las obras que mezclan drama y reflexión filosófica.",
+    "query": "La vida es sueño Calderón de la Barca"
+   },
+   "/hamlet-shakespeare/": {
+    "why": "El fantasma del rey de Dinamarca revela a su hijo que fue asesinado por su hermano Claudio, que ahora ocupa el trono y se ha casado con la reina. Hamlet duda, finge locura y organiza una obra de teatro para desenmascararlo. Escrita hacia 1600, es la tragedia más citada de la historia, con su «Ser o no ser».",
+    "ideal": "quieres leer la obra cumbre de Shakespeare.",
+    "query": "Hamlet William Shakespeare"
+   },
+   "/otelo-shakespeare/": {
+    "why": "Otelo, un general moro al servicio de Venecia, se casa en secreto con Desdémona. Su alférez Yago, resentido, le hace creer que ella le engaña usando solo insinuaciones y un pañuelo. Shakespeare la escribió hacia 1603: el estudio más implacable que existe sobre los celos y la manipulación.",
+    "ideal": "buscas una tragedia tensa y psicológica.",
+    "query": "Otelo William Shakespeare"
+   },
+   "/don-juan-tenorio-zorrilla/": {
+    "why": "Don Juan y don Luis apuestan quién ha hecho más maldades en un año, y don Juan añade un último reto: seducir a doña Inés, una novicia. Pero, a diferencia del Burlador, el Don Juan romántico de Zorrilla (1844) se enamora y se salva por amor. Escrito en versos que todo el mundo reconoce, aún se representa en noviembre.",
+    "ideal": "te apetece comparar al Don Juan barroco con el romántico.",
+    "query": "Don Juan Tenorio José Zorrilla"
+   },
+   "/luces-de-bohemia-valle-inclan/": {
+    "why": "Max Estrella, un poeta ciego y arruinado, recorre con su lazarillo don Latino la última noche de su vida por el Madrid de los cafés, las comisarías y las tabernas. Valle-Inclán la publicó en 1920 y la revisó en 1924: aquí nace el esperpento, una forma de retratar la sociedad española deformada como en un espejo cóncavo.",
+    "ideal": "quieres entender el teatro moderno español y su sátira.",
+    "query": "Luces de bohemia Valle-Inclán"
+   },
+   "/bodas-de-sangre-lorca/": {
+    "why": "Inspirada en un crimen real ocurrido en Níjar (Almería) en 1928, la tragedia de Lorca de 1933 cuenta cómo una novia huye con Leonardo el mismo día de su boda. La Luna y la Muerte aparecen como personajes en un tercer acto de pura poesía. Una de las obras más representadas del teatro español.",
+    "ideal": "buscas una tragedia breve, intensa y poética.",
+    "query": "Bodas de sangre Federico García Lorca"
+   },
+   "/la-casa-de-bernarda-alba-lorca/": {
+    "why": "Tras la muerte de su segundo marido, Bernarda impone a sus cinco hijas ocho años de luto encerradas en casa. El deseo de libertad, encarnado en Adela y en Pepe el Romano, choca contra la autoridad de la madre hasta un final devastador. Lorca la terminó en junio de 1936, dos meses antes de su asesinato.",
+    "ideal": "quieres una obra maestra que se lee en menos de una hora.",
+    "query": "La casa de Bernarda Alba Federico García Lorca"
+   }
+  },
+  "sections": [
+   {
+    "id": "por-tiempo",
+    "title": "Obras de teatro según el tiempo que tienes",
+    "auto": "tiempo"
+   },
+   {
+    "id": "por-objetivo",
+    "title": "Qué obra de teatro elegir según lo que buscas",
+    "html": "<ul class=\"series-goals\"><li><strong>Para la EBAU o Bachillerato:</strong> <a href=\"/la-casa-de-bernarda-alba-lorca/\"><em>La casa de Bernarda Alba</em></a>, <a href=\"/bodas-de-sangre-lorca/\"><em>Bodas de sangre</em></a>, <a href=\"/luces-de-bohemia-valle-inclan/\"><em>Luces de bohemia</em></a> y <a href=\"/la-vida-es-sueno-calderon/\"><em>La vida es sueño</em></a>. Consulta también la <a href=\"/rutas/lecturas-ebau-selectividad/\">guía de lecturas obligatorias</a>.</li><li><strong>Para empezar con Shakespeare:</strong> <a href=\"/otelo-shakespeare/\"><em>Otelo</em></a>, más directa, y después <a href=\"/hamlet-shakespeare/\"><em>Hamlet</em></a>.</li><li><strong>Para comparar los dos Don Juan:</strong> <a href=\"/el-burlador-de-sevilla-tirso-de-molina/\"><em>El burlador de Sevilla</em></a> y <a href=\"/don-juan-tenorio-zorrilla/\"><em>Don Juan Tenorio</em></a>, uno detrás de otro.</li><li><strong>Para pensar sobre el poder y la justicia:</strong> <a href=\"/antigona-sofocles/\"><em>Antígona</em></a>, <a href=\"/fuenteovejuna-lope-de-vega/\"><em>Fuenteovejuna</em></a> y <a href=\"/prometeo-encadenado-esquilo/\"><em>Prometeo encadenado</em></a>.</li><li><strong>Para leer en voz alta o en grupo:</strong> <a href=\"/don-juan-tenorio-zorrilla/\"><em>Don Juan Tenorio</em></a> y <a href=\"/la-vida-es-sueno-calderon/\"><em>La vida es sueño</em></a>, en verso.</li></ul>"
+   },
+   {
+    "id": "como-leer",
+    "title": "Cómo leer teatro y disfrutarlo",
+    "html": "<ol class=\"series-tips\"><li><strong>Lee primero el reparto.</strong> La lista de personajes del principio es tu mapa: vuelve a ella si te pierdes.</li><li><strong>No te saltes las acotaciones.</strong> En Lorca y Valle-Inclán son pura literatura y dicen tanto como los diálogos.</li><li><strong>Lee el verso en voz alta.</strong> Calderón, Lope y Zorrilla se entienden mejor al oído que en silencio.</li><li><strong>Elige el formato según el momento.</strong> La lectura online es cómoda en el móvil; el EPUB funciona en Kindle, Kobo y cualquier lector electrónico, y el PDF es ideal para imprimir y subrayar.</li><li><strong>Marca cada libro como leído.</strong> La serie recuerda en qué semana vas y te propone la siguiente lectura cuando vuelvas.</li></ol>"
+   }
+  ],
+  "faq": [
+   [
+    "¿Qué obra de teatro clásico es mejor para empezar?",
+    "La casa de Bernarda Alba de Lorca y Antígona de Sófocles son breves, directas y tienen una tensión dramática que engancha desde la primera escena."
+   ],
+   [
+    "¿Sirven estas obras para Bachillerato y la EBAU?",
+    "Sí. La casa de Bernarda Alba, Bodas de sangre, Luces de bohemia, La vida es sueño y Fuenteovejuna aparecen con frecuencia en los temarios de Lengua y Literatura."
+   ],
+   [
+    "¿Cuál es la obra de teatro más corta de la lista?",
+    "<em>Prometeo encadenado</em>, de Esquilo, se lee en menos de media hora. <em>Antígona</em> y las tragedias de Lorca rondan la hora."
+   ],
+   [
+    "¿Qué diferencia hay entre El burlador de Sevilla y Don Juan Tenorio?",
+    "En <em>El burlador de Sevilla</em>, el Don Juan barroco es castigado y condenado. En <em>Don Juan Tenorio</em>, de Zorrilla, el Don Juan romántico se enamora de doña Inés y se salva gracias a su amor."
+   ],
+   [
+    "¿Qué es el esperpento?",
+    "Es la estética que Valle-Inclán define en <em>Luces de bohemia</em>: deformar la realidad como en un espejo cóncavo para mostrar lo grotesco de la sociedad española de su época."
+   ],
+   [
+    "¿Están completas todas las obras?",
+    "Sí. Las doce obras están completas para leer online y descargar gratis en PDF y EPUB, sin registro."
+   ],
+   [
+    "¿Puedo comprar estas obras en papel?",
+    "Sí. Cada obra tiene un enlace para ver ediciones y precios en Amazon, incluidas ediciones anotadas para estudiantes. Son enlaces de afiliado: si compras, la biblioteca recibe una pequeña comisión sin coste extra para ti."
+   ]
+  ],
+  "paper": {
+   "title": "¿Prefieres leer La casa de Bernarda Alba en papel?",
+   "query": "La casa de Bernarda Alba Lorca",
+   "cover": "/leer/la-casa-de-bernarda-alba-lorca/portada-ficha.jpg",
+   "bullets": [
+    "Las ediciones anotadas ayudan a estudiar las obras de clase",
+    "Ideales para subrayar y leer en voz alta",
+    "Compara ediciones y precios antes de elegir"
+   ]
+  },
+  "related": [
+   [
+    "18 libros cortos para leer en una tarde",
+    "/rutas/libros-cortos-para-leer-en-una-tarde/"
+   ],
+   [
+    "Lecturas obligatorias para la EBAU",
+    "/rutas/lecturas-ebau-selectividad/"
+   ],
+   [
+    "Catálogo de teatro en PDF gratis",
+    "/libros-pdf-gratis/teatro/"
+   ],
+   [
+    "12 libros de terror y misterio clásicos",
+    "/rutas/libros-de-terror-y-misterio-pdf/"
+   ],
+   [
+    "15 novelas clásicas imprescindibles",
+    "/rutas/novelas-clasicas-imprescindibles/"
+   ]
+  ],
+  "updated": "2026-11-30"
+ }
+]

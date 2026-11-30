@@ -222,6 +222,51 @@ for (const listing of document.querySelectorAll("[data-shelf-listing]")) {
   renderShelf();
 }
 
+// Series de lectura (/rutas/…): marcar libros como leídos y recordar la semana en curso.
+for (const serie of document.querySelectorAll("[data-series]")) {
+  const id = serie.dataset.series;
+  const key = `biblioteca.serie.${id}.v1`;
+  const steps = [...serie.querySelectorAll("[data-series-step]")];
+  const weeks = [...serie.querySelectorAll("[data-series-week]")];
+  const progress = serie.querySelector("[data-series-progress]");
+  const next = serie.querySelector("[data-series-next]");
+  let done = [];
+  try { done = JSON.parse(localStorage.getItem(key) || "[]"); } catch {}
+  const save = () => { try { localStorage.setItem(key, JSON.stringify(done)); } catch {} };
+  const render = () => {
+    for (const step of steps) {
+      const read = done.includes(step.dataset.seriesStep);
+      step.classList.toggle("is-read", read);
+      const button = step.querySelector("[data-series-toggle]");
+      if (button) {
+        button.setAttribute("aria-pressed", String(read));
+        button.textContent = read ? "Leído ✓" : "Marcar como leído";
+      }
+    }
+    const current = weeks.findIndex((week) => [...week.querySelectorAll("[data-series-step]")].some((s) => !done.includes(s.dataset.seriesStep)));
+    weeks.forEach((week, index) => {
+      week.classList.toggle("is-current", index === current && done.length > 0);
+      week.classList.toggle("is-done", current === -1 || index < current);
+    });
+    const count = steps.filter((s) => done.includes(s.dataset.seriesStep)).length;
+    if (progress) progress.textContent = `${count} de ${steps.length} libros leídos`;
+    if (next) {
+      if (current === -1) { next.textContent = "Serie completada ✓"; next.href = "#preguntas"; }
+      else { next.textContent = count ? `Seguir con la semana ${current + 1} ↓` : "Empezar la semana 1 ↓"; next.href = `#semana-${current + 1}`; }
+    }
+  };
+  for (const step of steps) {
+    step.querySelector("[data-series-toggle]")?.addEventListener("click", () => {
+      const route = step.dataset.seriesStep;
+      done = done.includes(route) ? done.filter((r) => r !== route) : [...done, route];
+      save();
+      track("series_book_toggle", { series: id, book: route, read: done.includes(route), total: done.length });
+      render();
+    });
+  }
+  render();
+}
+
 const menus = [...document.querySelectorAll(".nav-disclosure")];
 for (const menu of menus) {
   menu.addEventListener("toggle", () => {

@@ -63,3 +63,25 @@ Obras divididas en subpáginas en Wikisource (novelas, por ejemplo): `python wik
 `teatro.py` descarga obras de teatro de Wikisource con un acto por subpágina (las traducciones en prosa de Menéndez y Pelayo: Macbeth, Romeo y Julieta): cada intervención queda como P| con su personaje en `speakers` y las escenas y acotaciones como S|. Después se registra en `textos/fichas/lectura_antiguas.py` con `unidad="actos"`.
 
 Los libros con `ficha` en su JSON tienen una sola página principal, la ficha (`book_route`): `/leer/<slug>/` redirige a ella (lo escribe `lectura_completa.py` en vercel.json) y «Leer online» lleva a la primera parte. `wikisource.py` descarga una obra de Wikisource al formato de `textos/`; los textos editoriales de cada lote están en `textos/fichas/`.
+
+## Catálogo, géneros, idiomas y autores (catalogo.py)
+
+`python catalogo.py` se ejecuta al final y genera `/biblioteca/` (buscador con pestañas, género, idioma y orden), `/libros-pdf-gratis/`, las páginas de cada género, idioma y autor, `public/catalogo.json` y las URL nuevas de `public/sitemap-core.xml`. La fuente es `catalogo-datos.json`: una ficha por publicación (tipo, ruta, título, autor, géneros, idioma, origen, portada, lectura online, PDF y EPUB). Las obras nuevas de `textos/*.json` se añaden solas, con el género y el origen deducidos de las ya clasificadas; el script avisa de lo que conviene revisar. Las fichas sin lectura online se añaden a mano. Conserva la cabecera, el menú y el pie de cada página y solo sustituye título, descripción, canonical, metadatos sociales y `<main>`. Es idempotente.
+
+Ver el sitio en local tal como lo sirve Vercel (redirecciones, cabeceras, 404): desde la carpeta superior, `node dev-server.mjs 4321`.
+
+## Series de lectura (series.py)
+
+`python series.py && python catalogo.py` genera las series definidas en `series-datos.json`: listas numeradas con un plan por semanas (por ejemplo `/rutas/libros-cortos-para-leer-en-una-tarde/`). Cada serie solo necesita datos: título, textos editoriales, semanas con las rutas de sus libros, preguntas frecuentes y lecturas relacionadas. Las tarjetas se montan con el catálogo y `textos/<slug>.json` (autor, portada, minutos de lectura a 230 palabras por minuto, tema, idea principal y enlaces a resumen, lectura online, PDF y EPUB). El lector marca cada libro como leído y `biblioteca.js` guarda el progreso en el navegador y destaca la semana en curso. La serie se añade al sitemap y, como ruta guiada, a `catalogo-datos.json` y al buscador.
+
+## Completar obras nuevas (completar.py)
+
+`lectura_completa.py` genera las páginas de una obra nueva sin el consentimiento de cookies, Google Analytics, el script de AdSense, los iconos ni las verificaciones de Search Console y Pinterest, y con el lector en modo oscuro. `pulir.py` lo añade, pero ejecutado entero reescribe miles de páginas publicadas. Por eso, tras `lectura_completa.py`, ejecuta `python completar.py --todas-las-nuevas` (o `python completar.py <slug> …`): aplica las mismas funciones de `pulir.py` solo a la ficha, la lectura y el resumen de esas obras, deja el lector en sepia, añade los bloques de AdSense de fichas y resúmenes y el recuadro «Resumen ampliado». Es idempotente. No genera el EPUB: ningún script del repo lo hace todavía.
+
+## Añadir una obra sin tocar el resto (flujo actual)
+
+1. `python lectura_completa.py --solo <slug>`: genera solo esa obra (lectura, ficha y resumen) y añade sus URL al sitemap dividido que les toca (`sitemap-lectura.xml`, `sitemap-resumenes.xml` o `sitemap-fichas.xml`). Sin `--solo` regenera todas las obras y estropea las publicadas.
+2. `PORTADAS=<slug> node portadas.mjs`: portada, imagen social y PDF.
+3. `python epub_libro.py <slug>`: EPUB con el mismo formato que los publicados.
+4. `python completar.py <slug>`: consentimiento, Analytics, AdSense, afiliado, botón EPUB y, si la obra ya tenía resumen publicado, lo conserva y actualiza su lista de capítulos.
+5. `python series.py && python catalogo.py`.

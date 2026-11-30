@@ -20,81 +20,179 @@
       "end": 83
     },
     {
+      "slug": "the-selfish-giant",
+      "title": "The Selfish Giant (Oscar Wilde)",
+      "summary": "Nivel A2-B1 · Oscar Wilde, 1888. Un gigante prohíbe a los niños jugar en su jardín y el invierno se instala allí para siempre, hasta que un niño pequeño le enseña a compartir.",
+      "start": 84,
+      "end": 116
+    },
+    {
+      "slug": "after-twenty-years",
+      "title": "After Twenty Years (O. Henry)",
+      "summary": "Nivel B1 · O. Henry, 1906. Dos amigos se citaron hace veinte años en una esquina de Nueva York. Uno acude puntual a la cita; el policía que le da conversación guarda una sorpresa.",
+      "start": 117,
+      "end": 151
+    },
+    {
       "slug": "the-story-of-an-hour",
       "title": "The Story of an Hour (Kate Chopin)",
       "summary": "Nivel B1 · Kate Chopin, 1894. Louise Mallard, enferma del corazón, recibe la noticia de que su marido ha muerto en un accidente de tren. Encerrada en su cuarto, descubre algo inesperado: la libertad.",
-      "start": 84,
-      "end": 102
+      "start": 152,
+      "end": 170
+    },
+    {
+      "slug": "the-model-millionaire",
+      "title": "The Model Millionaire (Oscar Wilde)",
+      "summary": "Nivel B1 · Oscar Wilde, 1887. Hugh Erskine, simpático y sin dinero, regala una libra a un viejo mendigo que posa para un pintor amigo. No sabe quién es en realidad el mendigo.",
+      "start": 171,
+      "end": 222
     },
     {
       "slug": "the-gift-of-the-magi",
       "title": "The Gift of the Magi (O. Henry)",
       "summary": "Nivel B1 · O. Henry, 1905. Della y Jim, un matrimonio pobre de Nueva York, quieren hacerse un regalo de Navidad. Cada uno sacrifica lo que más valora, con un final irónico y tierno.",
-      "start": 103,
-      "end": 148
+      "start": 223,
+      "end": 268
     },
     {
       "slug": "the-last-leaf",
       "title": "The Last Leaf (O. Henry)",
       "summary": "Nivel B1 · O. Henry, 1907. Johnsy, una joven pintora con neumonía, está convencida de que morirá cuando caiga la última hoja de la hiedra que ve por la ventana. Un viejo pintor vecino decide intervenir.",
-      "start": 149,
-      "end": 204
+      "start": 269,
+      "end": 324
+    },
+    {
+      "slug": "the-cop-and-the-anthem",
+      "title": "The Cop and the Anthem (O. Henry)",
+      "summary": "Nivel B1 · O. Henry, 1904. Soapy, un vagabundo de Nueva York, quiere que lo detengan para pasar el invierno en la cárcel, pero nada le sale como espera, ni siquiera cuando decide cambiar de vida.",
+      "start": 325,
+      "end": 373
+    },
+    {
+      "slug": "a-pair-of-silk-stockings",
+      "title": "A Pair of Silk Stockings (Kate Chopin)",
+      "summary": "Nivel B1 · Kate Chopin, 1897. La señora Sommers recibe quince dólares inesperados y planea gastarlos en sus hijos, pero un par de medias de seda le cambia la tarde.",
+      "start": 374,
+      "end": 399
     },
     {
       "slug": "the-open-window",
       "title": "The Open Window (Saki)",
       "summary": "Nivel B1 · Saki, 1914. Framton Nuttel, un hombre nervioso, visita a una familia en el campo para descansar. La sobrina de la casa, de quince años, le cuenta una historia trágica sobre una ventana abierta.",
-      "start": 205,
-      "end": 234
+      "start": 400,
+      "end": 429
+    },
+    {
+      "slug": "the-nightingale-and-the-rose",
+      "title": "The Nightingale and the Rose (Oscar Wilde)",
+      "summary": "Nivel B1 · Oscar Wilde, 1888. Un estudiante necesita una rosa roja para bailar con la chica de la que está enamorado. Un ruiseñor decide conseguírsela, cueste lo que cueste.",
+      "start": 430,
+      "end": 492
+    },
+    {
+      "slug": "a-retrieved-reformation",
+      "title": "A Retrieved Reformation (O. Henry)",
+      "summary": "Nivel B1-B2 · O. Henry, 1903. Jimmy Valentine, experto en abrir cajas fuertes, sale de la cárcel y se enamora en un pueblo donde nadie le conoce. Un detective sigue su pista.",
+      "start": 493,
+      "end": 559
+    },
+    {
+      "slug": "the-ransom-of-red-chief",
+      "title": "The Ransom of Red Chief (O. Henry)",
+      "summary": "Nivel B2 · O. Henry, 1907. Dos estafadores secuestran al hijo de un hombre rico de Alabama, pero el niño es tan insoportable que acaban pagando para devolverlo.",
+      "start": 560,
+      "end": 659
+    },
+    {
+      "slug": "the-lady-or-the-tiger",
+      "title": "The Lady, or the Tiger? (Frank R. Stockton)",
+      "summary": "Nivel B2 · Frank R. Stockton, 1882. Un rey semibárbaro juzga a los acusados en un anfiteatro: tras una puerta espera una dama y tras la otra un tigre. La princesa sabe qué hay detrás de cada una.",
+      "start": 660,
+      "end": 686
+    },
+    {
+      "slug": "sredni-vashtar",
+      "title": "Sredni Vashtar (Saki)",
+      "summary": "Nivel B2 · Saki, 1911. Conradin, un niño enfermo, vive con una tutora que le amarga la vida. En un cobertizo del jardín esconde un hurón al que adora como a un dios.",
+      "start": 687,
+      "end": 710
+    },
+    {
+      "slug": "the-interlopers",
+      "title": "The Interlopers (Saki)",
+      "summary": "Nivel B2 · Saki, 1919. Dos enemigos que se disputan un bosque de los Cárpatos quedan atrapados bajo un árbol caído en plena noche. Deciden reconciliarse, pero el bosque tiene la última palabra.",
+      "start": 711,
+      "end": 751
+    },
+    {
+      "slug": "the-oval-portrait",
+      "title": "The Oval Portrait (Edgar Allan Poe)",
+      "summary": "Nivel B2 · Edgar Allan Poe, 1842. Un viajero herido pasa la noche en un castillo abandonado y descubre el retrato de una joven de aspecto inquietantemente vivo.",
+      "start": 752,
+      "end": 758
     },
     {
       "slug": "the-tell-tale-heart",
       "title": "The Tell-Tale Heart (Edgar Allan Poe)",
       "summary": "Nivel B2 · Edgar Allan Poe, 1843. Un narrador que insiste en que no está loco cuenta cómo mató a un anciano por culpa de su ojo de buitre, y cómo el latido de un corazón lo delató.",
-      "start": 235,
-      "end": 252
+      "start": 759,
+      "end": 776
     },
     {
       "slug": "the-cask-of-amontillado",
       "title": "The Cask of Amontillado (Edgar Allan Poe)",
       "summary": "Nivel B2 · Edgar Allan Poe, 1846. Durante el carnaval, Montresor atrae a Fortunato a sus bodegas con la excusa de probar un vino amontillado. Es una venganza planeada con todo detalle.",
-      "start": 253,
-      "end": 339
+      "start": 777,
+      "end": 863
+    },
+    {
+      "slug": "the-masque-of-the-red-death",
+      "title": "The Masque of the Red Death (Edgar Allan Poe)",
+      "summary": "Nivel B2-C1 · Edgar Allan Poe, 1842. Mientras la peste arrasa su reino, el príncipe Próspero se encierra con mil cortesanos en una abadía fortificada y organiza un baile de máscaras.",
+      "start": 864,
+      "end": 878
     },
     {
       "slug": "the-monkeys-paw",
       "title": "The Monkey's Paw (W. W. Jacobs)",
       "summary": "Nivel B2 · W. W. Jacobs, 1902. Un sargento trae de la India una pata de mono que concede tres deseos. La familia White pide doscientas libras, y descubre el precio de cada deseo.",
-      "start": 340,
-      "end": 484
+      "start": 879,
+      "end": 1023
     },
     {
       "slug": "the-celebrated-jumping-frog",
       "title": "The Celebrated Jumping Frog of Calaveras County (Mark Twain)",
       "summary": "Nivel C1 · Mark Twain, 1865. Simon Wheeler cuenta, sin pausa y con humor, la historia de Jim Smiley, un apostador que entrenó a una rana saltarina. Su inglés coloquial del Oeste lo hace difícil y divertido.",
-      "start": 485,
-      "end": 510
+      "start": 1024,
+      "end": 1049
     },
     {
       "slug": "to-build-a-fire",
       "title": "To Build a Fire (Jack London)",
       "summary": "Nivel B2 · Jack London, 1908. Un hombre camina solo por el Yukón a más de cincuenta grados bajo cero, acompañado solo por un perro. Encender un fuego se convierte en una cuestión de vida o muerte.",
-      "start": 511,
-      "end": 551
+      "start": 1050,
+      "end": 1090
+    },
+    {
+      "slug": "the-pit-and-the-pendulum",
+      "title": "The Pit and the Pendulum (Edgar Allan Poe)",
+      "summary": "Nivel C1 · Edgar Allan Poe, 1842. Un prisionero de la Inquisición en Toledo despierta en una celda a oscuras, con un pozo en el centro y una cuchilla en forma de péndulo que desciende sobre él.",
+      "start": 1091,
+      "end": 1129
     },
     {
       "slug": "an-occurrence-at-owl-creek-bridge",
       "title": "An Occurrence at Owl Creek Bridge (Ambrose Bierce)",
       "summary": "Nivel C1 · Ambrose Bierce, 1890. Durante la guerra de Secesión, Peyton Farquhar va a ser ahorcado en un puente. Cuando la cuerda se rompe, empieza una huida desesperada hacia su casa.",
-      "start": 552,
-      "end": 591
+      "start": 1130,
+      "end": 1169
     },
     {
       "slug": "the-yellow-wallpaper",
       "title": "The Yellow Wallpaper (Charlotte Perkins Gilman)",
       "summary": "Nivel C1 · Charlotte Perkins Gilman, 1892. Una mujer a la que su marido, médico, obliga a descansar escribe un diario en una habitación con un papel pintado amarillo. Poco a poco cree ver a alguien atrapado detrás.",
-      "start": 592,
-      "end": 849
+      "start": 1170,
+      "end": 1427
     }
   ],
   "sources": [
@@ -104,9 +202,24 @@
       "url": "https://en.wikisource.org/wiki/The_Happy_Prince_and_Other_Tales/The_Happy_Prince"
     },
     {
+      "title": "The Selfish Giant",
+      "author": "Oscar Wilde",
+      "url": "https://en.wikisource.org/wiki/The_Happy_Prince_and_Other_Tales/The_Selfish_Giant"
+    },
+    {
+      "title": "After Twenty Years",
+      "author": "O. Henry",
+      "url": "https://en.wikisource.org/wiki/The_Four_Million/After_Twenty_Years"
+    },
+    {
       "title": "The Story of an Hour",
       "author": "Kate Chopin",
       "url": "https://en.wikisource.org/wiki/The_Story_of_an_Hour"
+    },
+    {
+      "title": "The Model Millionaire",
+      "author": "Oscar Wilde",
+      "url": "https://en.wikisource.org/wiki/Lord_Arthur_Savile's_Crime_and_Other_Stories/The_Model_Millionaire"
     },
     {
       "title": "The Gift of the Magi",
@@ -119,9 +232,54 @@
       "url": "https://en.wikisource.org/wiki/The_Last_Leaf_(Henry)"
     },
     {
+      "title": "The Cop and the Anthem",
+      "author": "O. Henry",
+      "url": "https://en.wikisource.org/wiki/The_Four_Million/The_Cop_and_the_Anthem"
+    },
+    {
+      "title": "A Pair of Silk Stockings",
+      "author": "Kate Chopin",
+      "url": "https://en.wikisource.org/wiki/A_Pair_of_Silk_Stockings_(Chopin)"
+    },
+    {
       "title": "The Open Window",
       "author": "Saki",
       "url": "https://en.wikisource.org/wiki/The_Open_Window_(Saki)"
+    },
+    {
+      "title": "The Nightingale and the Rose",
+      "author": "Oscar Wilde",
+      "url": "https://en.wikisource.org/wiki/The_Happy_Prince_and_Other_Tales/The_Nightingale_and_the_Rose"
+    },
+    {
+      "title": "A Retrieved Reformation",
+      "author": "O. Henry",
+      "url": "https://en.wikisource.org/wiki/A_Retrieved_Reformation"
+    },
+    {
+      "title": "The Ransom of Red Chief",
+      "author": "O. Henry",
+      "url": "https://en.wikisource.org/wiki/The_Ransom_of_Red_Chief"
+    },
+    {
+      "title": "The Lady, or the Tiger?",
+      "author": "Frank R. Stockton",
+      "url": "https://en.wikisource.org/wiki/The_Lady,_or_the_Tiger?"
+    },
+    {
+      "title": "Sredni Vashtar",
+      "author": "Saki",
+      "url": "https://en.wikisource.org/wiki/The_Chronicles_of_Clovis/Sredni_Vashtar"
+    },
+    {
+      "title": "The Interlopers",
+      "author": "Saki",
+      "url": "https://en.wikisource.org/wiki/The_Toys_of_Peace_and_Other_Papers/The_Interlopers"
+    },
+    {
+      "title": "The Oval Portrait",
+      "author": "Edgar Allan Poe",
+      "url": "https://en.wikisource.org/wiki/The_Works_of_the_Late_Edgar_Allan_Poe_(1850)/Volume_1/The_Oval_Portrait"
     },
     {
       "title": "The Tell-Tale Heart",
@@ -132,6 +290,11 @@
       "title": "The Cask of Amontillado",
       "author": "Edgar Allan Poe",
       "url": "https://en.wikisource.org/wiki/Poe's_Tales_of_Mystery_and_Imagination/The_Cask_of_Amontillado"
+    },
+    {
+      "title": "The Masque of the Red Death",
+      "author": "Edgar Allan Poe",
+      "url": "https://en.wikisource.org/wiki/The_Works_of_the_Late_Edgar_Allan_Poe_(1850)/Volume_1/The_Masque_of_the_Red_Death"
     },
     {
       "title": "The Monkey's Paw",
@@ -149,6 +312,11 @@
       "url": "https://en.wikisource.org/wiki/Century_Magazine/Volume_76/Issue_4/To_Build_a_Fire"
     },
     {
+      "title": "The Pit and the Pendulum",
+      "author": "Edgar Allan Poe",
+      "url": "https://en.wikisource.org/wiki/The_Works_of_the_Late_Edgar_Allan_Poe_(1850)/Volume_1/The_Pit_and_the_Pendulum"
+    },
+    {
       "title": "An Occurrence at Owl Creek Bridge",
       "author": "Ambrose Bierce",
       "url": "https://en.wikisource.org/wiki/The_Collected_Works_of_Ambrose_Bierce/Volume_2/An_Occurrence_at_Owl_Creek_Bridge"
@@ -159,8 +327,8 @@
       "url": "https://en.wikisource.org/wiki/The_Yellow_Wall_Paper"
     }
   ],
-  "description": "Cuentos cortos en inglés para leer online gratis: 12 clásicos completos de Wilde, O. Henry, Poe, Jack London y otros, con nivel de A2 a C1 y resumen en español. También en PDF.",
-  "intro": "<p>Doce cuentos clásicos en su inglés original, para leer online gratis y practicar el idioma. Todos son de dominio público y están completos. Van ordenados de más fácil a más difícil, con un nivel orientativo del Marco Común Europeo (de A2 a C1) y un resumen en español al principio de cada uno.</p><p>Aquí puedes leer Cuentos cortos en inglés completo, dividido en cuentos. Se respeta la ortografía de la edición original.</p>",
+  "description": "Cuentos cortos en inglés para leer online gratis: 26 clásicos completos de Wilde, O. Henry, Poe, Saki, Jack London y otros, con nivel de A2 a C1 y resumen en español.",
+  "intro": "<p>Veintiséis cuentos clásicos en su inglés original, para leer online gratis y practicar el idioma. Todos son de dominio público y están completos. Van ordenados de más fácil a más difícil, con un nivel orientativo del Marco Común Europeo (de A2 a C1) y un resumen en español al principio de cada uno.</p><p>Aquí puedes leer Cuentos cortos en inglés completo, dividido en cuentos. Se respeta la ortografía de la edición original.</p>",
   "cover": {
     "color": "azul",
     "number": 60
@@ -170,7 +338,7 @@
     "unidad": "cuentos",
     "tema": "el amor, el miedo, la ironía y la supervivencia, en su inglés original",
     "resumen": [
-      "Doce cuentos clásicos en su inglés original, para leer online gratis y practicar el idioma. Todos son de dominio público y están completos. Van ordenados de más fácil a más difícil, con un nivel orientativo del Marco Común Europeo (de A2 a C1) y un resumen en español al principio de cada uno.",
+      "Veintiséis cuentos clásicos en su inglés original, para leer online gratis y practicar el idioma. Todos son de dominio público y están completos. Van ordenados de más fácil a más difícil, con un nivel orientativo del Marco Común Europeo (de A2 a C1) y un resumen en español al principio de cada uno.",
       "Hay cuentos de Navidad y de amor (The Gift of the Magi, The Last Leaf), de humor (The Open Window, The Celebrated Jumping Frog), de terror (The Tell-Tale Heart, The Cask of Amontillado, The Monkey's Paw) y de supervivencia (To Build a Fire). Los más exigentes, An Occurrence at Owl Creek Bridge y The Yellow Wallpaper, son también dos de los relatos más estudiados de la literatura en inglés."
     ],
     "personajes": [],
@@ -202,20 +370,34 @@
   "language": "en",
   "guide": {
     "seo_title": "Cuentos cortos en inglés de Wilde, Poe, O. Henry y otros: resumen por capítulos, ideas y análisis",
-    "description": "Resumen de Cuentos cortos en inglés de Wilde, Poe, O. Henry y otros (12 partes): contexto, recorrido capítulo a capítulo, ideas clave, citas destacadas y lectur",
-    "short": "Doce cuentos clásicos en su inglés original, para leer online gratis y practicar el idioma. Todos son de dominio público y están completos. Van ordenados de más fácil a más difícil, con un nivel orientativo del Marco Común Europeo (de A2 a C1) y un resumen en español al principio de cada uno.",
-    "intro": "<p>Doce cuentos clásicos en su inglés original, para leer online gratis y practicar el idioma. Todos son de dominio público y están completos. Van ordenados de más fácil a más difícil, con un nivel orientativo del Marco Común Europeo (de A2 a C1) y un resumen en español al principio de cada uno.</p><p>Hay cuentos de Navidad y de amor (The Gift of the Magi, The Last Leaf), de humor (The Open Window, The Celebrated Jumping Frog), de terror (The Tell-Tale Heart, The Cask of Amontillado, The Monkey&amp;#x27;s Paw) y de supervivencia (To Build a Fire). Los más exigentes, An Occurrence at Owl Creek Bridge y The Yellow Wallpaper, son también dos de los relatos más estudiados de la literatura en inglés.</p><p>Nivel A2-B1 · Oscar Wilde, 1888. La estatua de un príncipe, cubierta de oro y piedras preciosas, ve desde lo alto la miseria de su ciudad. Pide a una golondrina que se queda con él en invierno que reparta sus riquezas entre los pobres.</p>",
+    "description": "Resumen de Cuentos cortos en inglés de Wilde, Poe, O. Henry y otros (26 partes): contexto, recorrido capítulo a capítulo, ideas clave, citas destacadas y lectur",
+    "short": "Veintiséis cuentos clásicos en su inglés original, para leer online gratis y practicar el idioma. Todos son de dominio público y están completos. Van ordenados de más fácil a más difícil, con un nivel orientativo del Marco Común Europeo (de A2 a C1) y un resumen en español al principio de cada uno.",
+    "intro": "<p>Veintiséis cuentos clásicos en su inglés original, para leer online gratis y practicar el idioma. Todos son de dominio público y están completos. Van ordenados de más fácil a más difícil, con un nivel orientativo del Marco Común Europeo (de A2 a C1) y un resumen en español al principio de cada uno.</p><p>Hay cuentos de Navidad y de amor (The Gift of the Magi, The Last Leaf), de humor (The Open Window, The Celebrated Jumping Frog), de terror (The Tell-Tale Heart, The Cask of Amontillado, The Monkey&amp;#x27;s Paw) y de supervivencia (To Build a Fire). Los más exigentes, An Occurrence at Owl Creek Bridge y The Yellow Wallpaper, son también dos de los relatos más estudiados de la literatura en inglés.</p><p>Nivel A2-B1 · Oscar Wilde, 1888. La estatua de un príncipe, cubierta de oro y piedras preciosas, ve desde lo alto la miseria de su ciudad. Pide a una golondrina que se queda con él en invierno que reparta sus riquezas entre los pobres.</p>",
     "chapters": {
       "the-happy-prince": "Nivel A2-B1 · Oscar Wilde, 1888. La estatua de un príncipe, cubierta de oro y piedras preciosas, ve desde lo alto la miseria de su ciudad. Pide a una golondrina que se queda con él en invierno que reparta sus riquezas entre los pobres.",
+      "the-selfish-giant": "Nivel A2-B1 · Oscar Wilde, 1888. Un gigante prohíbe a los niños jugar en su jardín y el invierno se instala allí para siempre, hasta que un niño pequeño le enseña a compartir.",
+      "after-twenty-years": "Nivel B1 · O. Henry, 1906. Dos amigos se citaron hace veinte años en una esquina de Nueva York. Uno acude puntual a la cita; el policía que le da conversación guarda una sorpresa.",
       "the-story-of-an-hour": "Nivel B1 · Kate Chopin, 1894. Louise Mallard, enferma del corazón, recibe la noticia de que su marido ha muerto en un accidente de tren. Encerrada en su cuarto, descubre algo inesperado: la libertad.",
+      "the-model-millionaire": "Nivel B1 · Oscar Wilde, 1887. Hugh Erskine, simpático y sin dinero, regala una libra a un viejo mendigo que posa para un pintor amigo. No sabe quién es en realidad el mendigo.",
       "the-gift-of-the-magi": "Nivel B1 · O. Henry, 1905. Della y Jim, un matrimonio pobre de Nueva York, quieren hacerse un regalo de Navidad. Cada uno sacrifica lo que más valora, con un final irónico y tierno.",
       "the-last-leaf": "Nivel B1 · O. Henry, 1907. Johnsy, una joven pintora con neumonía, está convencida de que morirá cuando caiga la última hoja de la hiedra que ve por la ventana. Un viejo pintor vecino decide intervenir.",
+      "the-cop-and-the-anthem": "Nivel B1 · O. Henry, 1904. Soapy, un vagabundo de Nueva York, quiere que lo detengan para pasar el invierno en la cárcel, pero nada le sale como espera, ni siquiera cuando decide cambiar de vida.",
+      "a-pair-of-silk-stockings": "Nivel B1 · Kate Chopin, 1897. La señora Sommers recibe quince dólares inesperados y planea gastarlos en sus hijos, pero un par de medias de seda le cambia la tarde.",
       "the-open-window": "Nivel B1 · Saki, 1914. Framton Nuttel, un hombre nervioso, visita a una familia en el campo para descansar. La sobrina de la casa, de quince años, le cuenta una historia trágica sobre una ventana abierta.",
+      "the-nightingale-and-the-rose": "Nivel B1 · Oscar Wilde, 1888. Un estudiante necesita una rosa roja para bailar con la chica de la que está enamorado. Un ruiseñor decide conseguírsela, cueste lo que cueste.",
+      "a-retrieved-reformation": "Nivel B1-B2 · O. Henry, 1903. Jimmy Valentine, experto en abrir cajas fuertes, sale de la cárcel y se enamora en un pueblo donde nadie le conoce. Un detective sigue su pista.",
+      "the-ransom-of-red-chief": "Nivel B2 · O. Henry, 1907. Dos estafadores secuestran al hijo de un hombre rico de Alabama, pero el niño es tan insoportable que acaban pagando para devolverlo.",
+      "the-lady-or-the-tiger": "Nivel B2 · Frank R. Stockton, 1882. Un rey semibárbaro juzga a los acusados en un anfiteatro: tras una puerta espera una dama y tras la otra un tigre. La princesa sabe qué hay detrás de cada una.",
+      "sredni-vashtar": "Nivel B2 · Saki, 1911. Conradin, un niño enfermo, vive con una tutora que le amarga la vida. En un cobertizo del jardín esconde un hurón al que adora como a un dios.",
+      "the-interlopers": "Nivel B2 · Saki, 1919. Dos enemigos que se disputan un bosque de los Cárpatos quedan atrapados bajo un árbol caído en plena noche. Deciden reconciliarse, pero el bosque tiene la última palabra.",
+      "the-oval-portrait": "Nivel B2 · Edgar Allan Poe, 1842. Un viajero herido pasa la noche en un castillo abandonado y descubre el retrato de una joven de aspecto inquietantemente vivo.",
       "the-tell-tale-heart": "Nivel B2 · Edgar Allan Poe, 1843. Un narrador que insiste en que no está loco cuenta cómo mató a un anciano por culpa de su ojo de buitre, y cómo el latido de un corazón lo delató.",
       "the-cask-of-amontillado": "Nivel B2 · Edgar Allan Poe, 1846. Durante el carnaval, Montresor atrae a Fortunato a sus bodegas con la excusa de probar un vino amontillado. Es una venganza planeada con todo detalle.",
+      "the-masque-of-the-red-death": "Nivel B2-C1 · Edgar Allan Poe, 1842. Mientras la peste arrasa su reino, el príncipe Próspero se encierra con mil cortesanos en una abadía fortificada y organiza un baile de máscaras.",
       "the-monkeys-paw": "Nivel B2 · W. W. Jacobs, 1902. Un sargento trae de la India una pata de mono que concede tres deseos. La familia White pide doscientas libras, y descubre el precio de cada deseo.",
       "the-celebrated-jumping-frog": "Nivel C1 · Mark Twain, 1865. Simon Wheeler cuenta, sin pausa y con humor, la historia de Jim Smiley, un apostador que entrenó a una rana saltarina. Su inglés coloquial del Oeste lo hace difícil y divertido.",
       "to-build-a-fire": "Nivel B2 · Jack London, 1908. Un hombre camina solo por el Yukón a más de cincuenta grados bajo cero, acompañado solo por un perro. Encender un fuego se convierte en una cuestión de vida o muerte.",
+      "the-pit-and-the-pendulum": "Nivel C1 · Edgar Allan Poe, 1842. Un prisionero de la Inquisición en Toledo despierta en una celda a oscuras, con un pozo en el centro y una cuchilla en forma de péndulo que desciende sobre él.",
       "an-occurrence-at-owl-creek-bridge": "Nivel C1 · Ambrose Bierce, 1890. Durante la guerra de Secesión, Peyton Farquhar va a ser ahorcado en un puente. Cuando la cuerda se rompe, empieza una huida desesperada hacia su casa.",
       "the-yellow-wallpaper": "Nivel C1 · Charlotte Perkins Gilman, 1892. Una mujer a la que su marido, médico, obliga a descansar escribe un diario en una habitación con un papel pintado amarillo. Poco a poco cree ver a alguien atrapado detrás."
     },
@@ -228,18 +410,18 @@
     "ideas": [
       {
         "title": "Claves de lectura de Cuentos cortos en inglés",
-        "text": "Doce cuentos clásicos en su inglés original, para leer online gratis y practicar el idioma. Todos son de dominio público y están completos. Van ordenados de más fácil a más difícil, con un nivel orientativo del Marco Común Europeo (de A2 a C1) y un resumen en español al principio de cada uno."
+        "text": "Veintiséis cuentos clásicos en su inglés original, para leer online gratis y practicar el idioma. Todos son de dominio público y están completos. Van ordenados de más fácil a más difícil, con un nivel orientativo del Marco Común Europeo (de A2 a C1) y un resumen en español al principio de cada uno."
       }
     ],
     "quotes": [],
     "faq": [
       {
         "q": "¿De qué trata Cuentos cortos en inglés, de Wilde, Poe, O. Henry y otros?",
-        "a": "Doce cuentos clásicos en su inglés original, para leer online gratis y practicar el idioma. Todos son de dominio público y están completos. Van ordenados de más fácil a más difícil, con un nivel orientativo del Marco Común Europeo (de A2 a C1) y un resumen en español al principio de cada uno."
+        "a": "Veintiséis cuentos clásicos en su inglés original, para leer online gratis y practicar el idioma. Todos son de dominio público y están completos. Van ordenados de más fácil a más difícil, con un nivel orientativo del Marco Común Europeo (de A2 a C1) y un resumen en español al principio de cada uno."
       },
       {
         "q": "¿Cuántos capítulos o partes tiene Cuentos cortos en inglés?",
-        "a": "Nuestra edición digital de Cuentos cortos en inglés está organizada en 12 partes que puedes leer online capítulo a capítulo o descargar en PDF sin registro."
+        "a": "Nuestra edición digital de Cuentos cortos en inglés está organizada en 26 partes que puedes leer online capítulo a capítulo o descargar en PDF sin registro."
       },
       {
         "q": "¿Dónde leer Cuentos cortos en inglés completo gratis en español?",

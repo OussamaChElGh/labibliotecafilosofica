@@ -1,0 +1,2588 @@
+H|Acto primero
+S|Escena primera
+S|(Sale DON DIEGO de su cuarto. SIMÓN, que está sentado en una silla, se levanta.)
+V|¿No han venido todavía?
+V|No, señor.
+V|Despacio la han tomado, por cierto.
+V|Como su tía la quiere tanto, según parece, y no
+V|la ha visto desde que la llevaron a Guadalajara...
+V|Sí. Yo no digo que no la viese, pero con media
+V|hora de visita y cuatro lágrimas, estaba concluido.
+V|Ello también ha sido extraña determinación la
+V|de estarse usted dos días enteros sin salir de la
+V|posada. Cansa el leer, cansa el dormir... Y sobre
+V|todo, cansa la mugre del cuarto, las sillas
+V|desvencijadas, las estampas del hijo pródigo, el
+V|ruido de campanillas y cascabeles y la
+V|conversación ronca de carromateros y patanes,
+V|que no permiten un instante de quietud.
+V|Ha sido conveniente el hacerlo así. Aquí me
+V|conocen todos el Corregidor, el señor Abad, el
+V|Visitador, el Rector de Málaga... ¡Qué sé yo!
+V|Todos... Y ha sido preciso sentarme quieto y no
+V|exponerme a que me hallasen por ahí, y no he
+V|querido que nadie me vea.
+V|Yo no alcanzo la causa de tanto retiro. Pues
+V|¿hay más en esto que haber acompañado usted a
+V|doña Irene hasta Guadalajara, para sacar del
+V|convento a la niña y volvernos con ellas a
+V|Madrid?
+V|Sí, hombre, algo más hay de lo que has visto.
+V|Adelante.
+V|Algo, algo... Ello tú al cabo lo has de saber, y
+V|no puede tardarse mucho... Mira, Simón, por
+V|Dios te encargo que no lo digas... Tú eres
+V|hombre de bien, y me has servido muchos años
+V|con fidelidad... Ya ves que hemos sacado a esa
+V|niña del convento y nos la llevamos a Madrid.
+V|Sí, señor.
+V|Pues bien... Pero te vuelvo a encargar que a
+V|nadie lo descubras.
+V|Bien está, señor. Jamás he gustado de chismes.
+V|Ya lo sé, por eso quiero fiarme de ti. Yo, la
+V|verdad, nunca había visto a la tal doña Paquita;
+V|pero mediante la amistad con su madre he
+V|tenido frecuentes noticias de ella; he leído
+V|muchas de las cartas que escribía; he visto
+V|algunas de su tía la monja, con quien ha vivido
+V|en Guadalajara; en suma, he tenido cuantos
+V|informes pudiera desear acerca de sus
+V|inclinaciones y su conducta. Ya he logrado
+V|verla; he procurado observarla en estos pocos
+V|días, y a decir verdad, cuantos elogios hicieron
+V|de ella me parecen escasos.
+V|Sí, por cierto... Es muy linda y...
+V|Es muy linda, muy graciosa, muy humilde... Y
+V|sobre todo ¡aquel candor, aquella inocencia!
+V|Vamos, es de lo que no se encuentra por ahí... Y
+V|talento... Sí señor, mucho talento... Con que,
+V|para acabar de informarte, lo que yo he pensado
+V|es…
+S|Escena primera 2
+S|(Sale DON DIEGO de su cuarto. SIMÓN, que está sentado en una silla, se levanta.)
+V|. Porque ya lo adivino. Y me parece excelente
+V|idea.
+V|. ¿Qué dices?
+V|. Excelente.
+V|. ¿Con que al instante has conocido?...
+V|. ¿Pues no es claro?... ¡Vaya!... Dígole a usted
+V|que me parece muy buena boda. Buena, buena.
+V|. Sí señor... Yo lo he mirado bien, y lo tengo por
+V|cosa muy acertada.
+V|. Seguro que sí.
+V|. Pero quiero absolutamente que no se sepa hasta
+V|que esté hecho.
+V|. Y en eso hace usted bien.
+V|. Porque no todos ven las cosas de una manera, y
+V|no faltaría quien murmurase y dijese que era
+V|una locura, y me...
+V|. ¿Locura? ¡Buena locura!... ¿Con una chica
+V|como ésa, eh?
+V|. Pues ya ves tú. Ella es una pobre... Eso sí.
+V|Porque, aquí entre los dos, la buena de doña
+V|Irene se ha dado tal prisa a gastar desde que
+V|murió su marido que, si no fuera por estas
+V|benditas religiosas y el canónigo de Castrojeriz,
+V|que es también su cuñado, no tendría para poner
+V|un puchero a la lumbre... Y muy vanidosa y
+V|muy remilgada, y hablando siempre de su
+V|parentela y de sus difuntos, y sacando unos
+V|cuentos allá que... Pero esto no es del caso...
+V|Pero yo no he buscado dinero, que dineros
+V|tengo; he buscado modestia, recogimiento,
+V|virtud.
+V|. Eso es lo principal... Y, sobre todo, lo que usted
+V|tiene ¿para quién ha de ser?
+V|. Dices bien... ¿Y sabes tú lo que es una mujer
+V|aprovechada, hacendosa, que sepa cuidar de la
+V|casa, economizar, estar en todo?... Siempre
+V|lidiando con amas, que si una es mala, otra es
+V|peor: regalonas, entremetidas, habladoras, llenas
+V|de histérico, viejas, feas como demonios... No
+V|señor: vida nueva. Tendré quien me asista con
+V|amor y fidelidad, y viviremos como unos
+V|santos... Y deja que hablen y murmuren, y...
+V|. Pero siendo a gusto de entrambos, ¿qué pueden
+V|decir?
+V|. No, yo ya sé lo que dirán; pero... Dirán que la
+V|boda es desigual, que no hay proporción en la
+V|edad, que...
+V|. Vamos, que no me parece tan notable la
+V|diferencia. Siete u ocho años, a lo más.
+V|. ¿Qué, hombre? ¿Qué hablas de siete u ocho
+V|años? Si ella ha cumplido diez y seis pocos
+V|meses ha.
+V|. Y bien, ¿qué?
+V|. Y yo, aunque gracias a Dios estoy robusto y...
+V|Con todo eso, mis cincuenta y nueve años no
+V|hay quien me los quite.
+V|. Pero si yo no hablo de eso.
+V|. Pues ¿de qué hablas?
+V|. Decía que... Vamos, o usted no acaba de
+V|explicarse, o yo lo entiendo al revés... En suma,
+V|esta doña Paquita ¿con quién se casa?
+V|. ¿Ahora estamos ahí? Conmigo.
+V|. ¿Con usted?
+V|. Conmigo.
+V|. ¡Medrados quedamos!
+V|. ¿Qué dices...? Vamos, ¿qué?
+V|. ¡Y pensaba yo haber adivinado!
+V|. Pues ¿qué creías? ¿Para quién juzgaste que la
+V|destinaba yo?
+V|. Para don Carlos, su sobrino de usted, mozo de
+V|talento, instruido, excelente soldado,
+V|amabilísimo por todas sus circunstancias... Para
+V|ése juzgué que se guardaba la tal niña.
+V|. Pues no señor.
+V|. Pues bien está.
+V|. ¡Mire usted qué idea! ¡Con el otro la había de ir
+V|a casar!... No señor, que estudie sus
+V|matemáticas.
+V|. Ya las estudia; o por mejor decir, ya las enseña.
+V|. Que se haga hombre de valor y...
+V|. ¡Valor! ¿Todavía pide usted más valor a un
+V|oficial que en la última guerra, con muy pocos
+V|que se atrevieron a seguirle, tomó dos baterías,
+V|clavó los cañones, hizo algunos prisioneros y
+V|volvió al campo lleno de heridas y cubierto de
+V|sangre?... Pues bien satisfecho quedó usted
+V|entonces del valor de su sobrino, y yo le vi a
+V|usted más de cuatro veces llorar de alegría,
+V|cuando el rey le premió con el grado de teniente
+V|coronel y una cruz de Alcántara.
+V|. Sí, señor; todo es verdad; pero no viene a
+V|cuento. Yo soy el que me caso.
+V|. Si está usted bien seguro de que ella le quiere, si
+V|no la asusta la diferencia de la edad, si su
+V|elección es libre...
+S|Escena primera 3
+S|(Sale DON DIEGO de su cuarto. SIMÓN, que está sentado en una silla, se levanta.)
+V|. Pues ¿no ha de serlo...? Doña Irene la escribió
+V|con anticipación sobre el particular. Hemos ido
+V|allá, me ha visto, la han informado de cuanto ha
+V|querido saber, y ha respondido que está bien,
+V|que admite gustosa el partido que se le
+V|propone... Y ya ves tú con qué agrado me trata,
+V|y qué expresiones me hace tan cariñosas y tan
+V|sencillas... Mira, Simón, si los matrimonios muy
+V|desiguales tienen por lo común desgraciada
+V|resulta, consiste en que alguna de las partes
+V|procede sin libertad, en que hay violencia,
+V|seducción, engaño, amenazas, tiranía
+V|doméstica... Pero aquí no hay nada de eso. ¿Y
+V|qué sacarían con engañarme? Ya ves tú la
+V|religiosa de Guadalajara si es mujer de juicio;
+V|ésta de Alcalá, aunque no la conozco, sé que es
+V|una señora de excelentes prendas; mira tú si
+V|doña Irene querrá el bien de su hija; pues todas
+V|ellas me han dado cuantas seguridades puedo
+V|apetecer. La criada, que la ha servido en Madrid
+V|y más de cuatro años en el convento, se hace
+V|lenguas de ella; y, sobre todo, me ha informado
+V|de que jamás observó en esta criatura la más
+V|remota inclinación a ninguno de los pocos
+V|hombres que ha podido ver en aquel encierro.
+V|Bordar, coser, leer libros devotos, oír misa y
+V|correr por la huerta detrás de las mariposas, y
+V|echar agua en los agujeros de las hormigas,
+V|éstas han sido su ocupación y sus diversiones...
+V|¿Qué dices?
+V|. Yo nada, señor.
+V|. Y no pienses tú que, a pesar de tantas
+V|seguridades, no aprovecho las ocasiones que se
+V|presentan para ir ganando su amistad y su
+V|confianza, y lograr que se explique conmigo en
+V|absoluta libertad... Bien que aún hay tiempo...
+V|Sólo que aquella doña Irene siempre la
+V|interrumpe, todo se lo habla... Y es muy buena
+V|mujer, buena...
+V|. En fin, señor, yo desearé que salga como usted
+V|apetece.
+V|. Sí, yo espero en Dios que no ha de salir mal.
+V|Aunque el novio no es muy de tu gusto... ¡Y qué
+V|fuera de tiempo me recomendabas al tal
+V|sobrinito! ¿Sabes tú lo enfadado que estoy con
+V|él?
+V|. Pues ¿qué ha hecho?
+V|. Una de las suyas... Y hasta pocos días ha no lo
+V|he sabido. El año pasado, ya lo viste, estuvo dos
+V|meses en Madrid... Y me costó buen dinero la
+V|tal visita... En fin, es mi sobrino, bien dado está;
+V|pero voy al asunto. Llegó el caso de irse a
+V|Zaragoza a su regimiento... Ya te acuerdas de
+V|que a muy pocos días de haber salido de
+V|Madrid, recibí la noticia de su llegada.
+V|. Sí, señor.
+V|. Y que siguió escribiéndome, aunque algo
+V|perezoso, siempre con la data de Zaragoza.
+V|. Así es la verdad.
+V|. Pues el pícaro no estaba allí cuando me escribía
+V|las tales cartas.
+V|. ¿Qué dice usted?
+V|. Sí, señor. El día tres de julio salió de mi casa, y
+V|a fines de septiembre aún no había llegado a sus
+V|pabellones... ¿No te parece que, para ir por la
+V|posta hizo muy buena diligencia?.
+V|. Tal vez se pondría malo en el camino, y por no
+V|darle a usted pesadumbre...
+V|. Nada de eso. Amores del señor oficial y
+V|devaneos que le traen loco... Por ahí, en esas
+V|ciudades, puede que... ¿Quién sabe?... Si
+V|encuentra un par de ojos negros, ya es hombre
+V|perdido... ¡No permita Dios que me le engañe
+V|alguna bribona de estas que truecan el honor por
+V|el matrimonio!
+V|. ¡Oh! No hay que temer... Y si tropieza con
+V|alguna fullera de amor, buenas cartas ha de
+V|tener para que le engañe.
+V|. Me parece que están ahí... Sí. Busca al mayoral,
+V|y dile que venga, para quedar de acuerdo en la
+V|hora a que deberemos salir mañana.
+V|. Bien está.
+V|. Ya te he dicho que no quiero que esto se
+V|trasluzca, ni... ¿Estamos?
+V|. No haya miedo que a nadie lo cuente.
+S|(mujeres, con mantillas y basquiñas. RITA deja un pañuelo atado)
+S|(sobre la mesa, y recoge las mantillas y las dobla.))
+S|Escena segunda
+S|(DOÑA IRENE, DOÑA FRANCISCA, RITA, DON DIEGO)
+V|. Ya estamos acá.
+V|. ¡Ay! ¡qué escalera!
+V|. Muy bien venidas, señoras.
+V|. ¿Conque usted, a lo que parece, no ha salido?
+S|(Se sientan DOÑA IRENE y DON DIEGO.)
+V|. No, señora. Luego, más tarde, daré una
+V|vueltecilla por ahí... He leído un rato. Traté de
+V|dormir, pero en esta posada no se duerme.
+V|. Es verdad que no... ¡Y qué mosquitos! Mala
+V|peste en ellos. Anoche no me dejaron parar...
+V|Pero mire usted, mire usted (Desata el pañuelo
+V|y manifiesta algunas cosas de las que indica el
+V|diálogo) cuántas cosillas traigo. Rosarios de
+V|nácar, cruces de ciprés, la regla de San Benito,
+V|una pililla de cristal... Mire usted qué bonita. Y
+V|dos corazones de talco... ¡Qué sé yo cuánto
+V|viene aquí!... ¡Ay! Y una campanilla de barro
+V|bendito para los truenos... ¡Tantas cosas!
+V|Chucherías que la han dado las madres. Locas
+V|estaban con ella.
+V|¡Cómo me quieren todas! ¡Y mi tía, mi pobre
+V|tía, lloraba tanto!... Es ya muy viejecita.
+V|Ha sentido mucho no conocer a usted.
+V|Sí, es verdad. Decía: ¿Por qué no ha venido
+V|aquel señor?
+V|El padre capellán y el rector de los Verdes nos
+V|han venido acompañando hasta la puerta.
+V|Toma
+S|((Vuelve a atar el pañuelo y se le da a)
+S|(RITA, la cual se va con él y con las mantillas al)
+S|cuarto de DOÑA IRENE)
+V|, guárdamelo todo allí,
+V|en la excusabaraja. Mira, llévalo así de las
+V|puntas... ¡Válgate Dios! ¡Eh! ¡Ya se ha roto la
+V|Santa Gertrudis de alcorza!.
+V|. No importa; yo me la comeré.
+S|Escena tercera I
+S|(DOÑA IRENE, DOÑA FRANCISCA, DON DIEGO)
+V|¿Nos vamos adentro, mamá, o nos quedamos
+V|aquí?
+V|Ahora, niña, que quiero descansar un rato.
+V|Hoy se ha dejado sentir el calor en forma.
+V|¡Y qué fresco tienen aquel locutorio! Vaya, está
+V|hecho un cielo...
+S|(Siéntase DOÑA FRANCISCA junto a su madre.)
+V|Pues con todo, aquella monja tan gorda, que se
+V|llama la madre Angustias, bien sudaba... ¡Ay!
+V|¡cómo sudaba la pobre mujer!.
+V|Mi hermana es la que está bastante delicadita.
+V|Ha padecido mucho este invierno... Pero, vaya,
+V|no sabía qué hacerse con su sobrina la buena
+V|señora... Está muy contenta de nuestra elección.
+V|Yo celebro que sea tan a gusto de aquellas
+V|personas, a quienes debe usted particulares
+V|obligaciones.
+V|Sí, Trinidad está muy contenta, y en cuanto a
+V|Circuncisión, ya lo ha visto usted. La ha costado
+V|mucho despegarse de ella; pero ha conocido que
+V|siendo para su bienestar, es necesario pasar por
+V|ello... Ya se acuerda usted de lo expresiva que
+V|estuvo, y...
+V|Es verdad. Sólo falta que la parte interesada
+V|tenga la misma satisfacción que manifiestan
+V|cuantos la quieren bien.
+V|Es hija obediente, y no se apartará jamás de lo
+V|que determine su madre.
+V|Todo eso es cierto, pero...
+V|Es de buena sangre, y ha de pensar bien, y ha de
+V|proceder con el honor que la corresponde.
+V|Sí, ya estoy; pero ¿no pudiera, sin faltar a su
+V|honor ni a su sangre...?
+V|¿Me voy, mamá?
+S|(Se levanta y vuelve a sentarse.)
+V|No pudiera, no señor. Una niña bien educada,
+V|hija de buenos padres, no puede menos de
+V|conducirse en todas ocasiones como es
+V|conveniente y debido. Un vivo retrato es la
+V|chica, ahí donde usted la ve, de su abuela que
+V|Dios perdone, doña Jerónima de Peralta... En
+V|casa tengo el cuadro, ya le habrá usted visto. Y
+V|le hicieron, según me contaba su merced, para
+V|enviársele a su tío carnal el padre fray Serapión
+V|de San Juan Crisóstomo, electo obispo de
+V|Mechoacán.
+S|Escena tercera 2
+V|Ya.
+V|Y murió en el mar el buen religioso, que fue un
+V|quebranto para toda la familia... Hoy es, y
+V|todavía estamos sintiendo su muerte;
+V|particularmente mi primo don Cucufate,
+V|Regidor perpetuo de Zamora, no puede oír
+V|hablar de Su Ilustrísima sin deshacerse en
+V|lágrimas.
+V|Válgate Dios, qué moscas tan...
+V|Pues murió en olor de santidad.
+V|Eso bueno es.
+V|Sí, señor; pero como la familia ha venido tan a
+V|menos... ¿Qué quiere usted? Donde no hay
+V|facultades... Bien que, por lo que puede tronar,
+V|ya se le está escribiendo la vida; y quién sabe
+V|que el día de mañana no se imprima, con el
+V|favor de Dios.
+V|Sí, pues ya se ve. Todo se imprime.
+V|Lo cierto es que el autor, que es sobrino de mi
+V|hermano político, el canónigo de Castrojeriz, no
+V|la deja de la mano; y a la hora de ésta lleva ya
+V|escritos nueve tomos en folio, que comprenden
+V|los nueve años primeros de la vida del santo
+V|obispo.
+V|¿Con que para cada año un tomo?
+V|Sí, señor, ese plan se ha propuesto
+V|¿Y de qué edad murió el venerable?
+V|De ochenta y dos años, tres meses y catorce
+V|días.
+V|¿Me voy, mamá?
+V|Anda, vete. ¡Válgate Dios, que prisa tienes!
+V|¿Quiere usted (Se levanta y después de hacer
+V|una graciosa cortesía a DON DIEGO, da un
+V|beso a DOÑA IRENE y se va al cuarto de ésta)
+V|que le haga una cortesía a la francesa, señor don
+V|Diego?
+V|Sí, hija mía. A ver.
+V|Mire usted, así.
+V|¡Graciosa niña! ¡Viva la Paquita, viva!
+V|Para usted una cortesía, y para mi mamá un
+V|beso.
+S|Escena cuarta I
+S|(DOÑA IRENE, DON DIEGO)
+V|Es muy gitana y muy mona, mucho.
+V|Tiene un donaire natural que arrebata.
+V|¿Qué quiere usted? Criada sin artificio ni
+V|embelecos de mundo, contenta de verse otra vez
+V|al lado de su madre, y mucho más de considerar
+V|tan inmediata su colocación no es maravilla que
+V|cuanto hace y dice sea una gracia, y máxime a
+V|los ojos de usted, que tanto se ha empeñado en
+V|favorecerla.
+V|Quisiera sólo que se explicase libremente acerca
+V|de nuestra proyectada unión, y...
+V|Oiría usted lo mismo que le he dicho ya.
+V|Sí, no lo dudo; pero el saber que la merezco
+V|alguna inclinación, oyéndoselo decir con
+V|aquella boquilla tan graciosa que tiene, sería
+V|para mí una satisfacción imponderable.
+V|No tenga usted sobre ese particular la más leve
+V|desconfianza; pero hágase usted cargo de que a
+V|una niña no la es lícito decir con ingenuidad lo
+V|que siente. Mal parecería, señor don Diego, que
+V|una doncella de vergüenza y criada como Dios
+V|manda, se atreviese a decirle a un hombre: yo le
+V|quiero a usted.
+V|Bien, si fuese un hombre a quien hallara por
+V|casualidad en la calle y le espetara ese favor de
+V|buenas a primeras, cierto que la doncella haría
+V|muy mal; pero a un hombre con quien ha de
+V|casarse dentro de pocos días, ya pudiera decirle
+V|alguna cosa que... Además, que hay ciertos
+V|modos de explicarse...
+V|Conmigo usa de más franqueza. A cada instante
+V|hablamos de usted, y en todo manifiesta el
+V|particular cariño que a usted le tiene... ¡Con qué
+V|juicio hablaba ayer noche, después que usted se
+V|fue a recoger! No sé lo que hubiera dado porque
+V|hubiese podido oírla.
+V|¿Y qué? ¿Hablaba de mí?
+V|Y qué bien piensa acerca de lo preferible que es
+V|para una criatura de sus años un marido de
+V|cierta edad, experimentado, maduro y de
+V|conducta...
+V|¡Calle! ¿Eso decía?
+V|No, esto se lo decía yo, y me escuchaba con una
+V|atención como si fuera una mujer de cuarenta
+V|años, lo mismo... ¡Buenas cosas la dije! Y ella,
+V|que tiene mucha penetración, aunque me esté
+V|mal el decirlo... ¿Pues no da lástima, señor, el
+V|ver cómo se hacen los matrimonios hoy en el
+V|día? Casan a una muchacha de quince años con
+V|un arrapiezo de dieciocho, a una de diecisiete
+V|con otro de veintidós: ella niña, sin juicio ni
+V|experiencia, y él niño también, sin asomo de
+V|cordura ni conocimiento de lo que es mundo.
+V|Pues, señor (que es lo que yo digo), ¿quién ha
+V|de gobernar la casa? ¿Quién ha de mandar a los
+V|criados? ¿Quién ha de enseñar y corregir a los
+V|hijos? Porque sucede también que estos
+V|atolondrados de chicos suelen plagarse de
+V|criaturas en un instante, que da compasión.
+S|Escena cuarta II
+V|Cierto que es un dolor el ver rodeados de hijos a
+V|muchos que carecen del talento, de la
+V|experiencia y de la virtud que son necesarias
+V|para dirigir su educación.
+V|Lo que sé decirle a usted es que aún no había
+V|cumplido los diecinueve cuando me casé de
+V|primeras nupcias con mi difunto don Epifanio,
+V|que esté en el cielo. Y era un hombre que,
+V|mejorando lo presente, no es posible hallarle de
+V|más respeto, más caballeroso... Y, al mismo
+V|tiempo, más divertido y decidor. Pues, para
+V|servir a usted, ya tenía los cincuenta y seis, muy
+V|largos de talle, cuando se casó conmigo.
+V|Buena edad... No era un niño, pero...
+V|Pues a eso voy... Ni a mí podía convenirme en
+V|aquel entonces un boquirrubio con los cascos a
+V|la jineta... No, señor... Y no es decir tampoco
+V|que estuviese achacoso ni quebrantado de salud,
+V|nada de eso. Sanito estaba, gracias a Dios, como
+V|una manzana; ni en su vida conoció otro mal,
+V|sino una especie de alferecía que le amagaba de
+V|cuando en cuando. Pero luego que nos casamos,
+V|dio en darle tan a menudo y tan de recio, que a
+V|los siete meses me hallé viuda y encinta de una
+V|criatura que nació después, y al cabo y al fin se
+V|me murió de alfombrilla.
+V|¡Oiga!... Mire usted si dejó sucesión el bueno de
+V|don Epifanio...
+V|Sí, señor; pues ¿por qué no?
+V|Lo digo porque luego saltan con... Bien que si
+V|uno hubiera de hacer caso... ¿Y fue niño o niña?
+V|Un niño muy hermoso. Como una plata era el
+V|angelito.
+V|Cierto que es consuelo tener, así, una criatura,
+V|y...
+V|¡Ay, señor! Dan malos ratos; pero ¿qué importa?
+V|Es mucho gusto, mucho.
+V|Yo lo creo.
+V|Sí, señor.
+V|Ya se ve que será una delicia y...
+V|¡Pues no ha de ser!
+V|Un embeleso el verlos juguetear y reír, y
+V|acariciarlos, y merecer sus fiestecillas
+V|inocentes.
+V|¡Hijos de mi vida! Veintidós he tenido en los
+V|tres matrimonios que llevo hasta ahora, de los
+V|cuales sólo esta niña me ha venido a quedar;
+V|pero le aseguro a usted que...
+S|Escena quinta
+S|(DOÑA IRENE, RITA)
+V|¡Válgame Dios! Ahora que me acuerdo...
+V|¡Rita!... Me le habrán dejado morir. ¡Rita!
+V|Señora.
+S|(Saca debajo del brazo unas sábanas y almohadas.)
+V|¿Qué has hecho del tordo? ¿Le diste de comer?
+V|Sí, señora. Más ha comido que un avestruz. Ahí
+V|le puse en la ventana del pasillo.
+V|¿Hiciste las camas?
+V|La de usted ya está. Voy a hacer esotras antes
+V|que anochezca, porque si no, como no hay más
+V|alumbrado que el del candil y no tiene garabato
+V|me veo perdida.
+V|Y aquella chica, ¿qué hace?
+V|Está desmenuzando un bizcocho para dar de
+V|cenar a don Periquito.
+V|¡Qué pereza tengo de escribir! (Se levanta y se
+V|entra en su cuarto.) Pero es preciso, que estará
+V|con mucho cuidado la pobre Circuncisión.
+V|¡Qué chapucerías! No ha dos horas, como quien
+V|dice, que salimos de allá, y ya empiezan a ir y
+V|venir correos. ¡Qué poco me gustan a mí las
+V|mujeres gazmoñas y zalameras!
+S|(Éntrase en el cuarto de DOÑA FRANCISCA.)
+S|Escena sexta
+S|(CALAMOCHA)
+S|(botas y un látigo. Lo deja todo sobre la mesa y)
+S|(se sienta en el banco.))
+V|¡Con que ha de ser el número tres! Vaya en
+V|gracia... Ya, ya conozco el tal número tres.
+V|Colección de bichos más abundante no la tiene
+V|el Gabinete de Historia Natural... Miedo me da
+V|de entrar... ¡Ay!, ¡ay!... ¡Y qué agujetas! Estas sí
+V|que son agujetas... Paciencia, pobre Calamocha,
+V|paciencia... Y gracias a que los caballitos
+V|dijeron: no podemos más, que si no, por esta vez
+V|no veía yo el número tres, ni las plagas de
+V|Faraón que tiene dentro... En fin, como los
+V|animales amanezcan vivos, no será poco...
+V|Reventados están...
+S|((Canta RITA, desde adentro.)
+S|(CALAMOCHA se levanta desperezándose.))
+V|¡Oiga!.- ¿Seguidillitas?... Y no canta mal...
+V|Vaya, aventura tenemos... ¡Ay, qué desvencijado
+V|estoy!
+S|Escena séptima
+S|(RITA, CALAMOCHA)
+V|Mejor es cerrar, no sea que nos alivien de ropa, y...
+S|(Forcejeando para echar la llave.)
+V|Pues cierto que está bien acondicionada la llave.
+V|¿Gusta usted de que eche una mano, mi vida?
+V|Gracias, mi alma.
+V|¡Calle!... ¡Rita!
+V|¡Calamocha!
+V|¿Qué hallazgo es éste?
+V|¿Y tu amo?
+V|Los dos acabamos de llegar.
+V|¿De veras?
+V|No, que es chanza. Apenas recibió la carta de
+V|doña Paquita, yo no sé adónde fue, ni con quién
+V|habló, ni cómo lo dispuso; sólo sé decirte que
+V|aquella tarde salimos de Zaragoza. Hemos
+V|venido como dos centellas por ese camino.
+V|Llegamos esta mañana a Guadalajara, y a las
+V|primeras diligencias nos hallamos con que los
+V|pájaros volaron ya. A caballo otra vez, y vuelta
+V|a correr y a sudar y a dar chasquidos... En suma,
+V|molidos los rocines y nosotros a medio moler,
+V|hemos parado aquí con ánimo de salir mañana...
+V|Mi teniente se ha ido al Colegio Mayor a ver a
+V|un amigo, mientras se dispone algo que cenar...
+V|Esta es la historia.
+V|¿Con que le tenemos aquí?
+V|Y enamorado más que nunca, celoso,
+V|amenazando vidas... Aventurado a quitar el hipo
+V|a cuantos le disputen la posesión de su Currita
+V|idolatrada.
+V|¿Qué dices?
+V|Ni más ni menos.
+V|¡Qué gusto me das!... Ahora sí se conoce que la
+V|tiene amor.
+V|¿Amor?... ¡Friolera!... El moro Gazul fue para
+V|con él un pelele, Medoro un zascandil y
+V|Gaiferos un chiquillo de la doctrina.
+V|¡Ay! ¡cuando la señorita lo sepa!
+V|Pero, acabemos. ¿Cómo te hallo aquí? ¿Con
+V|quién estás?... ¿Cuándo llegaste?... Qué...
+S|Escena séptima II
+V|Yo te lo diré. La madre de doña Paquita dio en
+V|escribir cartas y más cartas, diciendo que tenía
+V|concertado su casamiento en Madrid con un
+V|caballero rico, honrado, bienquisito, en suma,
+V|cabal y perfecto, que no había más que apetecer.
+V|Acosada la señorita con tales propuestas, y
+V|angustiada incesantemente con los sermones de
+V|aquella bendita monja, se vio en la necesidad de
+V|responder que estaba pronta a todo lo que la
+V|mandasen... Pero no te puedo ponderar cuánto
+V|lloró la pobrecita, qué afligida estuvo. Ni quería
+V|comer, ni podía dormir... Y al mismo tiempo era
+V|preciso disimular, para que su tía no sospechara
+V|la verdad del caso. Ello es que cuando, pasado
+V|el primer susto, hubo lugar de discurrir
+V|escapatorias y arbitrios, no hallamos otro que el
+V|de avisar a tu amo, esperando que si era su
+V|cariño tan verdadero y de buena ley como nos
+V|había ponderado, no consentiría que su pobre
+V|Paquita pasara a manos de un desconocido, y se
+V|perdiesen para siempre tantas caricias, tantas
+V|lágrimas y tantos suspiros estrellados en las
+V|tapias del corral. Apenas partió la carta a su
+V|destino, cata el coche de colleras, y el mayoral
+V|Gasparet, con sus medias azules, y la madre y el
+V|novio, que vienen por ella: recogimos a toda
+V|prisa nuestros meriñaques, se atan los cofres,
+V|nos despedimos de aquellas buenas mujeres, y
+V|en dos latigazos llegamos antes de ayer a
+V|Alcalá. La detención ha sido para que la
+V|señorita visite a otra tía monja que tiene aquí,
+V|tan arrugada y tan sorda como la que dejamos
+V|allá. Ya la ha visto, ya la han besado bastante
+V|una por una todas las religiosas, y creo que
+V|mañana temprano saldremos. Por esta
+V|casualidad nos...
+V|Sí. No digas más... Pero... ¿Con que el novio
+V|está en la posada?
+V|Ese es su cuarto
+S|((Señalando el cuarto de DON DIEGO,)
+S|(el de DOÑA IRENE y el de DOÑA FRANCISCA),)
+V|éste el de la madre, y aquél el nuestro.
+V|¿Cómo nuestro? ¿Tuyo y mío?
+V|No, por cierto. Aquí dormiremos esta noche la
+V|señorita y yo; porque ayer, metidas las tres en
+V|ese de enfrente, ni cabíamos de pie, ni pudimos
+V|dormir un instante, ni respirar siquiera.
+V|Bien. Adiós.
+S|(Recoge los trastos que puso sobre la mesa, en ademán de irse.)
+V|Y ¿adónde?
+V|Yo me entiendo... Pero el novio, ¿trae consigo
+V|criados, amigos o deudos que le quiten la
+V|primera zambullida que le amenaza?
+V|Un criado viene con él.
+V|¡Poca cosa!... Mira, dile en caridad que se
+V|disponga, porque está de peligro. Adiós.
+V|¿Y volverás presto?
+V|Se supone. Estas cosas piden diligencia y,
+V|aunque apenas puedo moverme, es necesario
+V|que mi teniente deje la visita y venga a cuidar
+V|de su hacienda, disponer el entierro de ese
+V|hombre, y... ¿Con que ése es nuestro cuarto, eh?
+V|Sí. De la señorita y mío.
+V|¡Bribona!
+V|¡Botarate! Adiós.
+V|Adiós, aborrecida
+S|(Éntrase con los trastos al cuarto de DON CARLOS.)
+S|Escena octava I
+S|(DOÑA FRANCISCA, RITA)
+V|¡Qué malo es!... Pero... ¡Válgame Dios! ¡Don
+V|Félix aquí! Sí, la quiere, bien se conoce...
+S|((Sale CALAMOCHA del cuarto de DON CARLOS)
+S|(y se va por la puerta del foro.))
+V|¡Oh! Por más que
+V|digan, los hay muy finos, y entonces, ¿qué ha de
+V|hacer una?... Quererlos, no tiene remedio,
+V|quererlos... Pero ¿qué dirá la señorita cuando le
+V|vea, que está ciega por él? ¡Pobrecita! ¿Pues no
+V|sería una lástima que...? Ella es.
+S|(Sale DOÑA FRANCISCA.)
+V|¡Ay, Rita!
+V|¿Qué es eso? ¿Ha llorado usted?
+V|¿Pues no he de llorar? Si vieras mi madre...
+V|Empeñada está en que he de querer mucho a ese
+V|hombre... Si ella supiera lo que sabes tú, no me
+V|mandaría cosas imposibles... Y que es tan
+V|bueno, y que es rico, y que me irá tan bien con
+V|él... Se ha enfadado tanto, y me ha llamado
+V|picarona, inobediente... ¡Pobre de mí! Porque no
+V|miento ni sé fingir, por eso me llaman picarona.
+V|Señorita, por Dios, no se aflija usted.
+V|Ya, como tú no la has oído... Y dice que don
+V|Diego se queja de que yo no le digo nada...
+V|Harto le digo, y bien he procurado hasta ahora
+V|mostrarme contenta delante de él, que no lo
+V|estoy por cierto, y reírme y hablar niñerías... Y
+V|todo por dar gusto a mi madre, que si no... Pero
+V|bien sabe la Virgen que no me sale del corazón.
+S|(Se va oscureciendo lentamente el teatro.)
+V|Vaya, vamos, que no hay motivo todavía para
+V|tanta angustia... ¡Quién sabe!... ¿No se acuerda
+V|usted ya de aquel día de asueto que tuvimos el
+V|año pasado en la casa de campo del intendente?
+V|¡Ay! ¿Cómo puedo olvidarlo?... Pero, ¿qué me
+V|vas a contar?
+V|Quiero decir que aquel caballero que vimos allí
+V|con aquella cruz verde tan galán, tan fino...
+V|¡Qué rodeos!... Don Félix. ¿Y qué?
+V|Que nos fue acompañando hasta la ciudad...
+V|Y bien... Y luego volvió, y le vi, por mi
+V|desgracia, muchas veces... Mal aconsejada de ti.
+V|¿Por qué, señora?... ¿A quién dimos escándalo?
+V|Hasta ahora nadie lo ha sospechado en el
+V|convento. Él no entró jamás por las puertas, y
+V|cuando de noche hablaba con usted, mediaba
+V|entre los dos una distancia tan grande, que usted
+V|la maldijo no pocas veces... Pero esto no es del
+V|caso. Lo que voy a decir es que un amante como
+V|aquél no es posible que se olvide tan presto de
+V|su querida Paquita... Mire usted que todo cuanto
+V|hemos leído a hurtadillas en las novelas no
+V|equivale a lo que hemos visto en él... ¿Se
+V|acuerda usted de aquellas tres palmadas que se
+V|oían entre once y doce de la noche, de aquella
+V|sonora punteada con tanta delicadeza y
+V|expresión?
+S|Escena octava II
+V|¡Ay, Rita! Sí, de todo me acuerdo, y mientras
+V|viva conservaré la memoria... Pero está
+V|ausente... Y entretenido acaso con nuevos
+V|amores.
+V|Eso no lo puedo yo creer.
+V|Es hombre al fin, y todos ellos...
+V|¡Qué bobería! Desengáñese usted, señorita. Con
+V|los hombres y las mujeres sucede lo mismo que
+V|con los melones de Añover. Hay de todo; la
+V|dificultad está en saber escogerlos. El que se
+V|lleve chasco en la elección quéjese de su mala
+V|suerte, pero no desacredite la mercancía... Hay
+V|hombres muy embusteros, muy picarones; pero
+V|no es creíble que lo sea el que ha dado pruebas
+V|tan repetidas de perseverancia y amor. Tres
+V|meses duró el terrero y la conversación a
+V|oscuras, y en todo aquel tiempo, bien sabe usted
+V|que no vimos en él una acción descompuesta, ni
+V|oímos de su boca una palabra indecente ni
+V|atrevida.
+V|Es verdad. Por eso le quise tanto, por eso le
+V|tengo tan fijo aquí... aquí...
+S|(Señalando el pecho.)
+V|¿Qué habrá dicho al ver la carta?... ¡Oh!
+V|Yo bien sé lo que habrá dicho... ¡Válgate Dios!
+V|¡Es lástima! Cierto. ¡Pobre Paquita!... Y se
+V|acabó... No habrá dicho más... Nada más.
+V|No señora, no ha dicho eso.
+V|¿Qué sabes tú?
+V|Bien lo sé. Apenas haya leído la carta se habrá
+V|puesto en camino, y vendrá volando a consolar a
+V|su amiga... Pero...
+S|(Acercándose a la puerta del cuarto de DOÑA IRENE.)
+V|¿A dónde vas?
+V|Quiero ver si...
+V|Está escribiendo.
+V|Pues ya presto habrá de dejarlo, que empieza a
+V|anochecer... Señorita, lo que la he dicho a usted
+V|es la verdad pura. Don Félix está ya en Alcalá.
+V|¿Qué dices? No me engañes.
+V|Aquel es su cuarto... Calamocha acaba de hablar
+V|conmigo.
+V|¿De veras?
+V|Sí, señora... Y le ha ido a buscar para...
+S|Escena octava III
+V|¿Con que me quiere?... ¡Ay, Rita! Mira tú si
+V|hicimos bien de avisarle... Pero ¿ves qué
+V|fineza?... ¿Si vendrá bueno? ¡Correr tantas
+V|leguas sólo por verme..., porque yo se lo
+V|mando... ¡Qué agradecida le debo estar!... ¡Oh!,
+V|yo le prometo que no se quejará de mí. Para
+V|siempre agradecimiento y amor.
+V|Voy a traer luces. Procuraré detenerme por allá
+V|abajo hasta que vuelvan... Veré lo que dice y
+V|qué piensa hacer, porque hallándonos todos
+V|aquí, pudiera haber una de Satanás entre la
+V|madre, la hija, el novio y el amante; y si no
+V|ensayamos bien esta contradanza, nos hemos de
+V|perder en ella.
+V|Dices bien... Pero no; él tiene resolución y
+V|talento, y sabrá determinar lo más conveniente...
+V|Y ¿cómo has de avisarme?... Mira que así que
+V|llegue le quiero ver.
+V|No hay que dar cuidado. Yo le traeré por acá, y
+V|en dándome aquella tosecilla seca... ¿Me
+V|entiende usted?
+V|Sí, bien.
+V|Pues entonces no hay más que salir con
+V|cualquiera excusa. Yo me quedaré con la señora
+V|mayor; la hablaré de todos sus maridos y de sus
+V|concuñados, y del obispo que murió en el mar...
+V|Además, que si está allí don Diego...
+V|Bien, anda; y así que llegue...
+V|Al instante.
+V|Que no se te olvide toser.
+V|No haya miedo.
+V|¡Si vieras qué consolada estoy!
+V|Sin que usted lo jure lo creo.
+V|¿Te acuerdas, cuando me decía que era
+V|imposible apartarme de su memoria, que no
+V|habría peligros que le detuvieran, ni dificultades
+V|que no atropellara por mí?
+V|Sí, bien me acuerdo.
+V|¡Ah!. Pues mira cómo me dijo la verdad.
+S|((DOÑA FRANCISCA se va al cuarto de DOÑA IRENE; RITA,)
+S|(por la puerta del foro.))
+H|Acto segundo
+S|Escena primera
+S|(Teatro oscuro.)
+V|Nadie parece aún...
+S|(DOÑA FRANCISCA seacerca a la puerta del foro y vuelve.)
+V|¡Qué impaciencia tengo!... Y dice mi madre que soy
+V|una simple, que sólo pienso en jugar y reír, y
+V|que no sé lo que es amor... Sí, diecisiete años, y
+V|no cumplidos; pero ya sé lo que es querer bien,
+V|y la inquietud y las lágrimas que cuesta.
+S|Escena segunda
+S|(DOÑA IRENE, DOÑA FRANCISCA)
+V|Sola y a oscuras me habéis dejado allí.
+V|Como estaba usted acabando su carta, mamá,
+V|por no estorbarla me he venido aquí, que está
+V|mucho más fresco.
+V|Pero aquella muchacha, ¿qué hace que no trae
+V|una luz? Para cualquiera cosa se está un año... Y
+V|yo que tengo un genio como una pólvora...
+S|(Siéntase.)
+V|Sea todo por Dios... ¿Y don Diego?
+V|¿No ha venido?
+V|Me parece que no.
+V|Pues cuenta, niña, con lo que te he dicho ya. Y
+V|mira que no gusto de repetir una cosa dos veces.
+V|Este caballero está sentido, y con muchísima
+V|razón.
+V|Bien; sí, señora, ya lo sé. No me riña usted más.
+V|No es esto reñirte, hija mía, esto es aconsejarte.
+V|Porque como tú no tienes conocimiento para
+V|considerar el bien que se nos ha entrado por las
+V|puertas... y lo atrasada que me coge, que yo no
+V|sé lo que hubiera sido de tu pobre madre...
+V|Siempre cayendo y levantando... Médicos,
+V|botica... Que se dejaba pedir aquel caribe de don
+V|Bruno (Dios le haya coronado de gloria) los
+V|veinte y los treinta reales por cada papelillo de
+V|píldoras de coloquíntida y asafétida... Mira que
+V|un casamiento como el que vas a hacer, muy
+V|pocas le consiguen. Bien que a las oraciones de
+V|tus tías, que son unas bienaventuradas, debemos
+V|agradecer esta fortuna, y no a tus méritos ni a
+V|mi diligencia... ¿qué dices?
+V|Yo, nada, mamá.
+V|Pues nunca dices nada. ¡Válgame Dios, señor!...
+V|En hablándote de esto, no te ocurre nada que
+V|decir.
+S|Escena tercera
+S|(DOÑA IRENE, DOÑA FRANCISCA, RITA)
+S|((Sale RITA por la puerta del foro con luces)
+S|(y las pone encima dela mesa.))
+V|Vaya, mujer, yo pensé que en toda la noche no
+V|venías.
+V|Señora, he tardado porque han tenido que ir a
+V|comprar las velas. Como el tufo del velón la
+V|hace a usted tanto daño...
+V|Seguro que me hace muchísimo mal, con esta
+V|jaqueca que padezco... Los parches de alcanfor
+V|al cabo tuve que quitármelos; ¡si no me
+V|sirvieron de nada! Con las obleas, me parece
+V|que me va mejor... Mira, deja una luz ahí y
+V|llévate la otra a mi cuarto, y corre la cortina, no
+V|se me llene todo de mosquitos.
+V|Muy bien
+S|(Toma una luz y hace que se va.)
+S|(Aparte, a Rita.)
+V|¿No ha venido?
+V|Vendrá.
+V|Oyes, aquella carta que está sobre la mesa,
+V|dásela al mozo de la posada para que la lleve al
+V|instante al correo...
+S|(Vase RITA al cuarto de DOÑA IRENE.)
+V|Y tú, niña, ¿qué has de cenar?
+V|Porque será menester recogernos presto para
+V|salir mañana de madrugada.
+V|Como las monjas me hicieron merendar...
+V|Con todo eso... Siquiera unas sopas del puchero
+V|para el abrigo del estómago...
+S|((Sale RITA conuna carta en la mano, y hasta el fin de la escena)
+S|(hace que se va y vuelve, según lo indica el diálogo.))
+V|Mira, has de calentar el caldo que
+V|apartamos al medio día, y haznos un par de
+V|tazas de sopas, y tráetelas luego que estén.
+V|¿Y nada más?
+V|No, nada más... ¡Ah!, y házmelas bien
+V|caldositas.
+V|Sí, ya lo sé.
+V|Rita.
+S|(Aparte)
+V|Otra. ¿Qué manda usted?
+V|Encarga mucho al mozo que lleve la carta al
+V|instante... Pero no, señor; mejor es... No quiero
+V|que la lleve él, que son unos borrachones, que
+V|no se les puede... Has de decir a Simón que digo
+V|yo que me haga el gusto de echarla en el correo.
+V|¿Lo entiendes?
+V|Sí, señora.
+V|¡Ah! mira.
+S|(Aparte)
+V|Otra.
+V|Bien que ahora no corre prisa... Es menester que
+V|luego me saques de ahí al tordo y colgarle por
+V|aquí, de modo que no se caiga y se me lastime...
+S|((Vase RITA por la puerta del foro.) ¡Qué noche)
+S|(tan mala me dio!... ¡Pues no se estuvo el animal)
+S|(toda la noche de Dios rezando el Gloria Patri y)
+S|(la oración del Santo Sudario!... Ello, por otra)
+S|(parte, edificaba, cierto; pero cuando se trata de)
+S|(dormir..)
+S|Escena cuarta
+S|(DOÑA IRENE, DOÑA FRANCISCA)
+V|Pues mucho será que don Diego no haya tenido
+V|algún encuentro por ahí, y eso le detenga. Cierto
+V|que es un señor muy mirado, muy puntual...
+V|¡Tan buen cristiano! ¡Tan atento! ¡Tan bien
+V|hablado! ¡Y con qué garbo y generosidad se
+V|porta!... Ya se ve, un sujeto de bienes y de
+V|posibles... ¡Y qué casa tiene! Como un ascua de
+V|oro la tiene... Es mucho aquello. ¡Qué ropa
+V|blanca! ¡Qué batería de cocina! ¡Y qué
+V|despensa, llena de cuanto Dios crió!... Pero tú
+V|no parece que atiendes a lo que estoy diciendo.
+V|Sí, señora, bien lo oigo; pero no la quería
+V|interrumpir a usted.
+V|Allí estarás, hija mía, como el pez en el agua;
+V|pajaritas del aire que apetecieras las tendrías,
+V|porque como él te quiere tanto, y es un caballero
+V|tan de bien y tan temeroso de Dios... Pero mira,
+V|Francisquita, que me cansa de veras el que
+V|siempre que te hablo de esto, hayas dado en la
+V|flor de no responderme palabra... ¡Pues no es
+V|cosa particular, señor!
+V|Mamá, no se enfade usted.
+V|No es buen empeño de... ¿Y te parece a ti que
+V|no sé yo muy bien de dónde viene todo eso?...
+V|¿No ves que conozco las locuras que se te han
+V|metido en esa cabeza de chorlito?... ¡Perdóneme Dios!
+V|Pero... Pues ¿qué sabe usted?
+V|¿Me quieres engañar a mí, eh? ¡Ay, hija! He
+V|vivido mucho, y tengo yo mucha trastienda y
+V|mucha penetración para que tú me engañes.
+S|(Aparte)
+V|¡Perdida soy!
+V|Sin contar con su madre... Como si tal madre no
+V|tuviera... Yo te aseguro que aunque no hubiera
+V|sido con esta ocasión, de todos modos era ya
+V|necesario sacarte del convento. Aunque hubiera
+V|tenido que ir a pie y sola por ese camino, te
+V|hubiera sacado de allí... ¡Mire usted qué juicio
+V|de niña éste! Que porque ha vivido un poco de
+V|tiempo entre monjas, ya se la puso en la cabeza
+V|el ser ella monja también... Ni qué entiende ella
+V|de eso, ni qué... En todos los estados se sirve a
+V|Dios, Frasquita; pero el complacer a su madre,
+V|asistirla, acompañarla y ser el consuelo de sus
+V|trabajos, ésa es la primera obligación de una
+V|hija obediente... Y sépalo usted, si no lo sabe.
+V|Es verdad, mamá... Pero yo nunca he pensado
+V|abandonarla a usted.
+V|Sí, que no sé yo...
+V|No, señora. Créame usted. La Paquita nunca se
+V|apartará de su madre, ni la dará disgustos.
+V|Mira si es cierto lo que dices.
+V|Sí, señora, que yo no sé mentir.
+V|Pues, hija, ya sabes lo que te he dicho. Ya ves lo
+V|que pierdes, y la pesadumbre que me darás si no
+V|te portas en un todo como corresponde...
+V|Cuidado con ello.
+S|(Aparte)
+V|¡Pobre de mí!
+S|Escena quinta 1
+S|(DON DIEGO, DOÑA IRENE, DOÑA FRANCISCA)
+S|((Sale DON DIEGO por la puerta del foro,)
+S|(y deja sobre la mesa sombrero y bastón.))
+V|Pues ¿cómo tan tarde?
+V|Apenas salí tropecé con el rector de
+V|Málaga, Padre Guardián de San Diego, y el doctor
+V|Padilla, y hasta que me han hartado bien de
+V|chocolate y bollos no me han querido soltar...
+S|(Siéntase junto a DOÑA IRENE.)
+V|Y a todo esto, ¿cómo va?
+V|Muy bien.
+V|¿Y doña Paquita?
+V|Doña Paquita, siempre acordándose de sus
+V|monjas. Ya la digo que es tiempo de mudar de
+V|bisiesto y pensar sólo en dar gusto a su madre y
+V|obedecerla.
+V|¡Qué diantre!. ¿Con que tanto se acuerda de...?
+V|¿Qué se admira usted? Son niñas... No saben lo
+V|que quieren, ni lo que aborrecen... En una edad así, tan...
+V|No, poco a poco, eso no. Precisamente en esa
+V|edad son las pasiones algo más enérgicas y
+V|decisivas que en la nuestra, y por cuanto la
+V|razón se halla todavía imperfecta y débil, los
+V|ímpetus del corazón son mucho más violentos...
+S|((Asiendo de una mano a DOÑA FRANCISCA,)
+S|(la hace sentar inmediata a él.))
+V|Pero de veras, doña Paquita, ¿se volvería usted al
+V|convento de buena gana?... La verdad.
+V|Pero si ella no...
+V|Déjela usted, señora, que ella responderá.
+V|Bien sabe usted lo que acabo de decirla...
+V|No permita Dios que yo la dé que sentir.
+V|Pero eso lo dice usted tan afligida y...
+V|Si es natural, señor, ¿No ve usted que...?
+V|Calle usted, por Dios, doña Irene, y no me diga
+V|usted a mí lo que es natural. Lo que es natural
+V|es que la chica esté llena de miedo, y no se
+V|atreva a decir una palabra que se oponga a lo
+V|que su madre quiere que diga... Pero si esto
+V|hubiese, por vida mía, que estábamos lucidos.
+V|No, señor, lo que dice su merced, eso digo yo;
+V|lo mismo. Porque en todo lo que me manda la obedeceré.
+S|Escena quinta 2
+V|¡Mandar, hija mía!... En estas materias tan
+V|delicadas, los padres que tienen juicio no
+V|mandan. Insinúan, proponen, aconsejan; eso sí,
+V|todo eso sí; ¡pero mandar!... ¿Y quién ha de
+V|evitar después las resultas funestas de lo que
+V|mandaron?... Pues ¿cuántas veces vemos
+V|matrimonios infelices, uniones monstruosas,
+V|verificadas solamente porque un padre tonto se
+V|metió a mandar lo que no debiera?... ¿Cuántas
+V|veces una desdichada mujer halla anticipada la
+V|muerte en el encierro de un claustro, porque su
+V|madre o su tío se empeñaron en regalar a Dios
+V|lo que Dios no quería? ¡Eh! No, señor; eso no
+V|va bien... Mire usted, doña Paquita, yo no soy
+V|de aquellos hombres que se disimulan los
+V|defectos. Yo sé que ni mi figura ni mi edad son
+V|para enamorar perdidamente a nadie; pero
+V|tampoco he creído imposible que una muchacha
+V|de juicio y bien criada llegase a quererme con
+V|aquel amor tranquilo y constante que tanto se
+V|parece a la amistad, y es el único que puede
+V|hacer los matrimonios felices. Para conseguirlo,
+V|no he ido a buscar ninguna hija de familia de
+V|estas que viven en una decente libertad...
+V|Decente, que yo no culpo lo que no se opone al
+V|ejercicio de la virtud. Pero, ¿cuál sería entre
+V|todas ellas la que no estuviese ya prevenida en
+V|favor de otro amante más apetecible que yo? Y
+V|en Madrid, ¡figúrese usted en un Madrid!...
+V|Lleno de estas ideas, me pareció que tal vez
+V|hallaría en usted todo cuanto yo deseaba...
+V|Y puede usted creer, señor don Diego, que...
+V|Voy a acabar, señora, déjeme usted acabar. Yo
+V|me hago cargo, querida Paquita, de lo que
+V|habrán influido en una niña tan bien inclinada
+V|como usted las santas costumbres que ha visto
+V|practicar en aquel inocente asilo de la devoción
+V|y la virtud; pero, si a pesar de todo esto, la
+V|imaginación acalorada, las circunstancias
+V|imprevistas, la hubiesen hecho elegir sujeto más
+V|digno, sepa usted que yo no quiero nada con
+V|violencia. Yo soy ingenuo; mi corazón y mi
+V|lengua no se contradicen jamás. Esto mismo la
+V|pido a usted, Paquita: sinceridad. El cariño que
+V|a usted la tengo no la debe hacer infeliz... Su
+V|madre de usted no es capaz de querer una
+V|injusticia, y sabe muy bien que a nadie se le
+V|hace dichoso por fuerza. Si usted no halla en mí
+V|prendas que la inclinen, si siente algún otro
+V|cuidadillo en su corazón, créame usted, la
+V|menor disimulación en esto nos daría a todos
+V|muchísimo que sentir.
+S|Escena quinta 3
+V|¿Puedo hablar ya, señor?
+V|Ella, ella debe hablar, y sin apuntador y sin
+V|intérprete.
+V|Cuando yo se lo mande.
+V|Pues ya puede usted mandárselo, porque a ella
+V|la toca responder... Con ella he de casarme, con
+V|usted no.
+V|Yo creo, señor don Diego, que ni con ella ni
+V|conmigo. ¿En qué concepto nos tiene usted?...
+V|Bien dice su padrino, y bien claro me lo escribió
+V|pocos días ha, cuando le di parte de este
+V|casamiento. Que aunque no la ha vuelto a ver
+V|desde que la tuvo en la pila, la quiere
+V|muchísimo; y a cuantos pasan por el Burgo de
+V|Osma les pregunta cómo está, y continuamente
+V|nos envía memorias con el ordinario.
+V|Y bien, señora, ¿qué escribió el padrino?... O,
+V|por mejor decir, ¿qué tiene que ver nada de eso
+V|con lo que estamos hablando?
+V|Sí señor que tiene que ver, sí señor. Y aunque
+V|yo lo diga, le aseguro a usted que ni un padre de
+V|Atocha, hubiera puesto una carta mejor que la
+V|que él me envió sobre, el matrimonio de la
+V|niña... Y no es ningún catedrático, ni bachiller,
+V|ni nada de eso, sino un cualquiera, como quien
+V|dice, un hombre de capa y espada con un
+V|empleíllo infeliz en el ramo del viento, que
+V|apenas le da para comer... Pero es muy ladino, y
+V|sabe de todo, y tiene una labia - y escribe que da
+V|gusto... Cuasi toda la carta venía en latín, no le
+V|parezca a usted, y muy buenos consejos que me
+V|daba en ella... Que no es posible sino que
+V|adivinase lo que nos está sucediendo.
+V|Pero, señora, si no sucede nada, ni hay cosa que
+V|a usted la deba disgustar.
+V|Pues ¿no quiere usted que me disguste oyéndole
+V|hablar de mi hija en unos términos que...? ¡Ella
+V|otros amores ni otros cuidados!... Pues si tal
+V|hubiera... ¡Válgame Dios!... La mataba a golpes,
+V|mire usted... Respóndele, una vez que quiere
+V|que hables y que yo no chiste. Cuéntale los
+V|novios que dejaste en Madrid cuando tenías
+V|doce años, y los que has adquirido en el
+V|convento al lado de aquella santa mujer. Díselo
+V|para que se tranquilice, y...
+V|Yo, señora, estoy más tranquilo que usted.
+V|Respóndele.
+V|Yo no sé qué decir. Si ustedes se enfadan...
+V|No, hija mía; esto es dar alguna expresión a lo
+V|que se dice; pero enfadarnos, no por cierto.
+V|Doña Irene sabe lo que yo la estimo.
+S|Escena quinta 4
+V|Sí, señor, que lo sé, y estoy sumamente
+V|agradecida a los favores que usted nos hace...
+V|Por eso mismo...
+V|No se hable de agradecimiento; cuanto yo puedo
+V|hacer, todo es poco... Quiero sólo que doña
+V|Paquita esté contenta.
+V|¿Pues no ha de estarlo? Responde.
+V|Sí, señor, que lo estoy.
+V|Y que la mudanza de estado que se la previene
+V|no la cueste el menor sentimiento.
+V|No, señor, todo al contrario... Boda más a gusto
+V|de todos no se pudiera imaginar.
+V|En esa inteligencia, puedo asegurarla que no
+V|tendrá motivos de arrepentirse después. En
+V|nuestra compañía vivirá querida y adorada, y
+V|espero que a fuerza de beneficios he de merecer
+V|su estimación y su amistad.
+V|Gracias, señor don Diego... ¡A una huérfana,
+V|pobre, desvalida como yo!...
+V|Pero de prendas tan estimables, que la hacen a
+V|usted digna todavía de mayor fortuna.
+V|Ven aquí, ven... Ven aquí, Paquita.
+V|¡Mamá!
+S|(Levántase, abraza a su madre y se acarician mutuamente.)
+V|¿Ves lo que te quiero?
+V|Sí, señora.
+V|¿Y cuánto procuro tu bien, que no tengo otro
+V|pío sino el de verte colocada antes que yo falte?
+V|Bien lo conozco.
+V|¡Hija de mi vida! ¿Has de ser buena?
+V|Sí, señora.
+V|¡Ay, que no sabes tú lo que te quiere tu madre!
+V|Pues ¿qué? ¿No la quiero yo a usted?
+V|Vamos, vamos de aquí.
+S|(Levántase DON DIEGO y después DOÑA IRENE.)
+V|No venga alguno y nos halle a los tres llorando como tres
+V|chiquillos.
+V|Sí, dice usted bien.
+S|((Vanse los dos al cuarto de DOÑA IRENE. DOÑA FRANCISCA va)
+S|(detrás y RITA, que sale por la puerta del foro, la hace detener.))
+S|Escena sexta
+S|(DOÑA FRANCISCA, RITA)
+V|Señorita... ¡Eh!, chit..., señorita...
+V|¿Qué quieres?
+V|Ya ha venido.
+V|¿Cómo?
+V|Ahora mismo acaba de llegar. Le he dado un
+V|abrazo con licencia de usted, y ya sube por la
+V|escalera.
+V|¡Ay, Dios!... Y ¿qué debo hacer?
+V|¡Donosa pregunta!... Vaya, lo que importa es no
+V|gastar el tiempo en melindres de amor... Al
+V|asunto... y juicio... Y mire usted que en el paraje
+V|en que estamos, la conversación no puede ser
+V|muy larga... Ahí está.
+V|Sí... Él es.
+V|Voy a cuidar de aquella gente... Valor, señorita,
+V|y resolución.
+S|(RITA se va al cuarto de DOÑA IRENE.)
+V|No, no, que yo también... Pero no lo merece.
+S|Escena séptima
+S|(DON CARLOS, DOÑA FRANCISCA)
+V|¡Paquita!... ¡Vida mía! Ya estoy aquí... ¿Cómo
+V|va, hermosa, cómo va?
+V|Bien venido.
+V|¿Cómo tan triste?... ¿No merece mi llegada más
+V|alegría?
+V|Es verdad; pero acaban de sucederme cosas que
+V|me tienen fuera de mí... Sabe usted... Sí, bien lo
+V|sabe usted... Después de escrita aquella carta,
+V|fueron por mí... Mañana a Madrid... Ahí está mi
+V|madre.
+V|¿En dónde?
+V|Ahí, en ese cuarto.
+S|(Señalando al cuarto de DOÑA IRENE.)
+V|¿Sola?
+V|No, señor.
+V|Estará en compañía del prometido esposo.
+S|(Se acerca al cuarto de DOÑA IRENE, se detiene y vuelve.)
+V|Mejor... Pero, ¿no hay nadie más con ella?
+V|Nadie más, solos están... ¿Qué piensa usted
+V|hacer?
+V|Si me dejase llevar de mi pasión y de lo que
+V|esos ojos me inspiran, una temeridad... Pero
+V|tiempo hay... Él también será hombre de honor,
+V|y no es justo insultarle porque quiere bien a una
+V|mujer tan digna de ser querida... Yo no conozco
+V|a su madre de usted ni... Vamos, ahora nada se
+V|puede hacer... Su decoro de usted merece la
+V|primera atención.
+V|Es mucho el empeño que tiene en que me case
+V|con él.
+V|No importa.
+V|Quiere que esta boda se celebre así que
+V|lleguemos a Madrid.
+V|¿Cuál?... No. Eso no.
+V|Los dos están de acuerdo, y dicen...
+V|Bien... Dirán... Pero no puede ser.
+V|Mi madre no me habla continuamente de otra
+V|materia. Me amenaza, me ha llenado de temor...
+V|Él insta por su parte, me ofrece tantas cosas, me...
+V|Y usted, ¿qué esperanza le da?... ¿Ha prometido
+V|quererle mucho?
+V|¡Ingrato!... Pues ¿no sabe usted que...? ¡Ingrato!
+V|Sí, no lo ignoro, Paquita... Yo he sido el primer amor.
+V|Y el último.
+V|Y antes perderé la vida, que renunciar al lugar
+V|que tengo en ese corazón... Todo él es mío... ¿Digo bien?
+S|(Asiéndola de las manos.)
+V|¿Pues de quién ha de ser?
+V|¡Hermosa! ¡Qué dulce esperanza me anima!...
+V|Una sola palabra de esa boca me asegura... Para
+V|todo me da valor... En fin, ya estoy aquí...
+V|¿Usted me llama para que la defienda, la libre,
+V|la cumpla una obligación mil y mil veces
+V|prometida? Pues a eso mismo vengo yo... Si
+V|ustedes se van a Madrid mañana, yo voy
+V|también. Su madre de usted sabrá quién soy...
+V|Allí puedo contar con el favor de un anciano
+V|respetable y virtuoso, a quien más que tío debo
+V|llamar amigo y padre. No tiene otro deudo más
+V|inmediato ni más querido que yo; es hombre
+V|muy rico, y si los dones de la fortuna tuviesen
+V|para usted algún atractivo, esta circunstancia
+V|añadiría felicidades a nuestra unión.
+V|Y ¿qué vale para mí toda la riqueza del mundo?
+V|Ya lo sé. La ambición no puede agitar a un alma
+V|tan inocente.
+V|Querer y ser querida... Ni apetezco más ni
+V|conozco mayor fortuna.
+V|Ni hay otra... Pero usted debe serenarse, y
+V|esperar que la suerte mude nuestra aflicción
+V|presente en durables dichas.
+V|Y ¿qué se ha de hacer para que a mi pobre
+V|madre no la cueste una pesadumbre?... ¡Me
+V|quiere tanto!... Si acabo de decirla que no la
+V|disgustaré, ni me apartaré de su lado jamás; que
+V|siempre seré obediente y buena... ¡Y me abrazaba con
+V|tanta ternura! Quedó tan consolada con lo poco que acerté
+V|a decirla... Yo no sé, no sé qué camino ha de hallar usted
+V|para salir de estos ahogos.
+V|Yo le buscaré... ¿No tiene usted confianza en mí?
+V|¿Pues no he de tenerla? ¿Piensa usted que
+V|estuviera yo viva si esa esperanza no me
+V|animase? Sola y desconocida de todo el mundo,
+V|¿qué había yo de hacer? Si usted no hubiese
+V|venido, mis melancolías me hubieran muerto,
+V|sin tener a quién volver los ojos, ni poder
+V|comunicar a nadie la causa de ellas... Pero usted
+V|ha sabido proceder como caballero y amante, y
+V|acaba de darme con su venida la prueba mayor
+V|de lo mucho que me quiere.
+S|(Se enternece y llora.)
+V|¡Qué llanto!... ¡Cómo persuade!... Sí, Paquita,
+V|yo solo basto para defenderla a usted de cuantos
+V|quieran oprimirla. A un amante favorecido,
+V|¿quién puede oponérsele?. Nada hay que temer.
+V|¿Es posible?
+V|Nada... Amor ha unido nuestras almas en
+V|estrechos nudos, y sólo la muerte bastará a
+V|dividirlas.
+S|Escena octava
+S|(RITA, DON CARLOS, DOÑA FRANCISCA)
+V|Señorita, adentro. La mamá pregunta por usted.
+V|Voy a traer la cena, y se van a recoger al
+V|instante... Y usted, señor galán, ya puede
+V|también disponer de su persona.
+V|Sí, que no conviene anticipar sospechas... Nada
+V|tengo que añadir.
+V|Ni yo.
+V|Hasta mañana. Con la luz del día veremos a este
+V|dichoso competidor.
+V|Un caballero muy honrado, muy rico, muy
+V|prudente; con su chupa larga, su camisola limpia
+V|y sus sesenta años debajo del peluquín.
+S|(Se va por la puerta del foro.)
+V|Hasta mañana.
+V|Adiós, Paquita.
+V|Acuéstese usted, y descanse.
+V|¿Descansar con celos?
+V|¿De quién?
+V|Buenas noches... Duerma usted bien, Paquita.
+V|¿Dormir con amor?
+V|Adiós, vida mía.
+V|Adiós.
+S|(Éntrase al cuarto de Doña Irene.)
+S|Escena nona
+S|(DON CARLOS, CALAMOCHA, RITA)
+V|¡Quitármela! (Paseándose con inquietud.) No...
+V|Sea quien fuere, no me la quitará. Ni su madre
+V|ha de ser tan imprudente que se obstine en
+V|verificar este matrimonio repugnándolo su
+V|hija... mediando yo... ¡Sesenta años!...
+V|Precisamente será muy rico... ¡El dinero!...
+V|Maldito él sea, que tantos desórdenes origina.
+S|(Sale CALAMOCHA por la puerta del foro.)
+V|Pues, señor, tenemos un medio cabrito asado,
+V|y... a lo menos, parece cabrito. Tenemos una
+V|magnífica ensalada de berros, sin anapelos ni
+V|otra materia extraña, bien lavada, escurrida y
+V|condimentada por estas manos pecadoras, que
+V|no hay más que pedir. Pan de Meco, vino de la
+V|Tercia... Conque, si hemos de cenar y dormir,
+V|me parece que sería bueno...
+V|Vamos... ¿Y adónde ha de ser?
+V|Abajo... Allí he mandado disponer una angosta
+V|y fementida mesa, que parece un banco de herrador.
+S|((Sale por la puerta del foro con unos platos,)
+S|(taza, cucharas y servilleta.))
+V|¿Quién quiere sopas?
+V|Buen provecho.
+V|Si hay alguna real moza que guste de cenar
+V|cabrito, levante el dedo.
+V|La real moza se ha comido ya media cazuela de
+V|albondiguillas... Pero lo agradece, señor militar.
+S|(Éntrase al cuarto de DOÑA IRENE.)
+V|Agradecida te quiero yo, niña de mis ojos.
+V|Conque, ¿vamos?
+V|¡Ay, ay, ay!...
+S|((CALAMOCHA se encamina a la puerta del foro,)
+S|(y vuelve; se acerca a DON CARLOS y hablan)
+S|(hasta el fin de la escena, en que CALAMOCHA)
+S|(se adelanta a saludar a SIMÓN.))
+V|¡Eh! ¡Chit! Digo...
+V|¿Qué?
+V|¿No ve usted lo que viene por allí?
+V|¿Es Simón?
+V|El mismo... Pero, ¿quién diablos le...?
+V|¿Y qué haremos?
+V|¿Qué se yo?... Sonsacarle, mentir y... ¿Me da
+V|usted licencia para que...?
+V|Sí, miente lo que quieras... ¿A qué habrá venido
+V|este hombre?
+S|Escena décima
+S|(SIMÓN, DON CARLOS, CALAMOCHA)
+S|(SIMÓN sale por la puerta del foro.)
+V|Simón, ¿tú por aquí?
+V|Adiós, Calamocha ¿Cómo va?
+V|Lindamente.
+V|¡Cuánto me alegro de...!
+V|¡Hombre! ¿Tú en Alcalá? ¿Pues qué novedad es
+V|ésta?
+V|¡Oh, que estaba usted ahí, señorito! ¡Voto va
+V|sanes!.
+V|¿Y mi tío?
+V|Tan bueno.
+V|Pero, ¿se ha quedado en Madrid, o...?
+V|¿Quién me había de decir a mí...? ¡Cosa como
+V|ella! Tan ajeno estaba yo ahora de... Y usted, de
+V|cada vez más guapo... Conque usted irá a ver al
+V|tío, ¿eh?
+V|Tú habrás venido con algún encargo del amo.
+V|¡Y qué calor traje, y qué polvo por ese camino!
+V|¡Ya, ya!
+V|Alguna cobranza tal vez, ¿eh?
+V|Puede ser. Como tiene mi tío ese poco de
+V|hacienda en Ajalvir... ¿No has venido a eso?
+V|¡Y qué buena maula le ha salido el tal
+V|administrador! Labriego más marrullero y más
+V|bellaco no le hay en toda la campiña... Conque
+V|¿usted viene ahora de Zaragoza?
+V|Pues... Figúrate tú.
+V|¿O va usted allá?
+V|¿A dónde?
+V|A Zaragoza. ¿No está allí el regimiento?
+V|Pero, hombre, si salimos el verano pasado de
+V|Madrid, ¿no habíamos de haber andado más de cuatro leguas?
+V|¿Qué sé yo? Algunos van por la posta, y tardan
+V|más de cuatro meses en llegar... Debe de ser un
+V|camino muy malo.
+V|(Aparte, separándose de SIMÓN. ¡Maldito seas
+V|tú, y tu camino, y la bribona que te dio papilla!)
+V|Pero aún no me has dicho si mi tío está en
+V|Madrid o en Alcalá, ni a qué has venido, ni...
+V|Bien, a eso voy... Sí señor, voy a decir a usted...
+V|Conque... Pues el amo me dijo...
+S|Escena undécima 1
+S|(DON DIEGO, DON CARLOS, SIMÓN, CALAMOCHA)
+S|(Desde adentro.)
+V|No, no es menester; si hay luz aquí. Buenas noches, Rita.
+S|(DON CARLOS se turba y se aparta a un extremo del teatro.)
+V|¡Mi tío!
+V|¡Simón!
+S|((Sale DON DIEGO del cuarto de DOÑA IRENE, encaminándose al)
+S|(suyo; repara en DON CARLOS, y se acerca a él.)
+S|(SIMÓN le alumbra, y vuelve a dar la luz sobre la mesa.))
+V|Aquí estoy, señor.
+S|(Aparte)
+V|¡Todo se ha perdido!
+V|Vamos... Pero... ¿quién es?
+V|Un amigo de usted, señor.
+S|(Aparte)
+V|Yo estoy muerto.
+V|¿Cómo un amigo?... ¿Qué?... Acerca esa luz.
+V|Tío.
+S|(En ademán de besar la mano a DON DIEGO, que le aparta de sí con enojo.)
+V|Quítate de ahí.
+V|Señor.
+V|Quítate... No sé cómo no le... ¿Qué haces aquí?
+V|Si usted se altera y...
+V|¿Qué haces aquí?
+V|Mi desgracia me ha traído.
+V|¡Siempre dándome que sentir, siempre! Pero...
+S|(Acercándose a DON CARLOS.)
+V|¿Qué dices?
+V|¿De veras ha ocurrido alguna desgracia?
+V|Vamos... ¿Qué te sucede?... ¿Por qué estás aquí?
+V|Porque le tiene a usted ley, y le quiere bien, y...
+V|A ti no te pregunto nada... ¿Por qué has venido
+V|de Zaragoza sin que yo lo sepa?... ¿Por qué te
+V|asusta el verme?... Algo has hecho: sí, alguna
+V|locura has hecho que le habrá de costar la vida a
+V|tu pobre tío.
+V|No, señor, que nunca olvidaré las máximas de
+V|honor y prudencia que usted me ha inspirado
+V|tantas veces.
+V|Pues ¿a qué viniste? ¿Es desafío? ¿Son deudas?
+V|¿Es algún disgusto con tus jefes?... Sácame de
+V|esta inquietud, Carlos... Hijo mío, sácame de
+V|este afán.
+V|Si todo ello no es más que...
+V|Ya he dicho que calles... Ven acá.
+S|((Tomándolo de una mano se aparta con él a un extremo)
+S|(del teatro y le habla en voz baja.))
+V|Dime, ¿qué ha sido?
+V|Una ligereza, una falta de sumisión a usted.
+V|Venir a Madrid sin pedirle licencia primero...
+V|Bien arrepentido estoy, considerando la
+V|pesadumbre que le he dado al verme.
+V|¿Y qué otra cosa hay?
+V|Nada más, señor.
+S|Escena undécima 2
+V|Pues ¿qué desgracia era aquella de que me
+V|hablaste?
+V|Ninguna. La de hallarle a usted en este paraje...
+V|y haberle disgustado tanto, cuando yo esperaba
+V|sorprenderle en Madrid, estar en su compañía
+V|algunas semanas, y volverme contento de
+V|haberle visto...
+V|¿No hay más?
+V|No, señor.
+V|Míralo bien.
+V|No, señor... A eso venía. No hay nada más.
+V|Pero no me digas tú a mí... Si es imposible que
+V|estas escapada se... No, señor... ¿Ni quién ha de
+V|permitir que un oficial se vaya cuando se le
+V|antoje, y abandone de ese modo sus banderas?...
+V|Pues si tales ejemplos se repitieran mucho,
+V|adiós disciplina militar... Vamos... Eso no puede ser.
+V|Considere usted, tío, que estamos en tiempo de
+V|paz; que en Zaragoza no es necesario un
+V|servicio tan exacto como en otras plazas, en que
+V|no se permite descanso a la guarnición... Y, en
+V|fin, puede usted creer que este viaje supone la
+V|aprobación y la licencia de mis superiores; que
+V|yo también miro por mi estimación, y que
+V|cuando me he venido, estoy seguro de que no
+V|hago falta.
+V|Un oficial siempre hace falta a sus soldados. El
+V|rey le tiene allí para que los instruya, los proteja
+V|y les dé ejemplos de subordinación, de valor, de virtud.
+V|Bien está; pero ya he dicho los motivos...
+V|Todos esos motivos no valen nada... ¡Porque le
+V|dio la gana de ver al tío!... Lo que quiere su tío
+V|de usted no es verle cada ocho días, sino saber
+V|que es hombre de juicio, y que cumple con sus
+V|obligaciones. Eso es lo que quiere... Pero
+S|(Alza la voz, y se pasea inquieto.)
+V|yo tomaré mis medidas para que estas locuras no se repitan
+V|otra vez... Lo que usted ha de hacer ahora es
+V|marcharse inmediatamente.
+V|Señor, si...
+V|No hay remedio... Y ha de ser al instante. Usted
+V|no ha de dormir aquí.
+V|Es que los caballos no están ahora para correr...
+V|Ni pueden moverse.
+V|Pues con ellos (A CALAMOCHA) y con las
+V|maletas al mesón de afuera. Usted
+S|(A DON CARLOS)
+V|no ha de dormir aquí... Vamos
+S|(A CALAMOCHA)
+V|tú, buena pieza, menéate.
+V|Abajo con todo. Pagar el gasto que se haya
+V|hecho, sacar los caballos y marchar... Ayúdale
+V|tú... (A SIMÓN.) ¿Qué dinero tienes ahí?
+V|Tendré unas cuatro o seis onzas.
+S|((Saca de un bolsillo algunas monedas)
+S|(y se las da a DON DIEGO.))
+V|Dámelas acá... Vamos, ¿qué haces?...
+S|(A CALAMOCHA.)
+V|¿No he dicho que ha de ser al
+V|instante? Volando. Y tú (A SIMÓN) ve con él,
+V|ayúdale, y no te me apartes de allí hasta que se
+V|hayan ido.
+S|(Los dos criados entran en el cuarto de DON CARLOS.)
+S|Escena duodécima 1
+S|(DON DIEGO, DON CARLOS)
+V|Tome usted. (Le da el dinero.) Con eso hay
+V|bastante para el camino... Vamos, que cuando yo
+V|lo dispongo así, bien sé lo que me hago... ¿No
+V|conoces que es todo por tu bien, y que ha sido
+V|un desatino lo que acabas de hacer?... Y no hay
+V|que afligirse por eso, ni creas que es falta de
+V|cariño... Ya sabes lo que te he querido siempre;
+V|y en obrando tú según corresponde, seré tu
+V|amigo como lo he sido hasta aquí.
+V|Ya lo sé.
+V|Pues bien, ahora obedece lo que te mando.
+V|Lo haré sin falta.
+V|Al mesón de afuera.
+S|((A los dos criados, que salen con los trastos del)
+S|(cuarto de DON CARLOS, y se van por la puerta del foro.))
+V|Allí puedes dormir, mientras los caballos comen y descansan...
+V|Y no me vuelvas aquí por ningún pretexto ni entres
+V|en la ciudad... ¡Cuidado! Y a eso de las tres o
+V|las cuatro, marchar. Mira que yo he de saber a la hora
+V|que sales. ¿Lo entiendes?
+V|Sí, señor.
+V|Mira que lo has de hacer.
+V|Sí, señor; haré lo que usted manda.
+V|Muy bien... Adiós... Todo te lo perdono... Vete
+V|con Dios... Y yo sabré también cuándo llegas a
+V|Zaragoza; no te parezca que estoy ignorante de
+V|lo que hiciste la vez pasada.
+V|Pues ¿qué hice yo?
+V|Si te digo que lo sé, y que te lo perdono, ¿qué
+V|más quieres? No es tiempo ahora de tratar de eso. Vete.
+V|Quede usted con Dios.
+S|(Hace que se va, y vuelve.)
+V|¿Sin besar la mano a su tío, eh?
+S|Escena duodécima 2
+V|No me atreví.
+S|(Besa la mano a DON DIEGO y se abrazan.)
+V|Y dame un abrazo, por si no nos volvemos a ver.
+V|¿Qué dice usted? ¡No lo permita Dios!
+V|¡Quién sabe, hijo mío! ¿Tienes algunas deudas?
+V|¿Te falta algo?
+V|No, señor, ahora no.
+V|Mucho es, porque tú siempre tiras por largo...
+V|Como cuentas con la bolsa del tío... Pues bien,
+V|yo escribiré al señor Aznar para que te dé cien
+V|doblones de orden mía. Y mira cómo los
+V|gastas... ¿Juegas?
+V|No, señor, en mi vida.
+V|Cuidado con eso... Conque, buen viaje. Y no te
+V|acalores: jornadas regulares y nada más... ¿Vas contento?
+V|No, señor. Porque usted me quiere mucho, me
+V|llena de beneficios, y yo le pago mal.
+V|No se hable ya de lo pasado... Adiós.
+V|¿Queda usted enojado conmigo?
+V|No, no por cierto... Me disgusté bastante, pero
+V|ya se acabó... No me des que sentir.
+S|(Poniéndole ambas manos sobre los hombros.)
+V|Portarse como hombre de bien.
+V|No lo dude usted.
+V|Como oficial de honor.
+V|Así lo prometo.
+V|Adiós, Carlos.
+S|(Abrázanse.)
+S|(Aparte, al irse por la puerta del foro.)
+V|¡Y la dejo!... ¡Y la pierdo para siempre!
+S|Escena treceava
+V|Demasiado bien se ha compuesto dispuesto...
+V|Luego lo sabrá, enhorabuena... Pero no es lo
+V|mismo escribírselo que... Después de hecho, no
+V|importa nada... ¡Pero siempre aquel respeto al
+V|tío!... Como una malva, es.
+S|((Se enjuga las lágrimas, toma la luz y se va a su cuarto.)
+S|(El teatro queda solo y oscuro por un breve espacio.))
+S|Escena catorceava
+S|(DOÑA FRANCISCA, RITA)
+S|((Salen del cuarto de DOÑA IRENE. RITA sacará una luz)
+S|(y la pone encima de la mesa.))
+V|Mucho silencio hay por aquí.
+V|Se habrán recogido ya... Estarán rendidos.
+V|Precisamente.
+V|¡Un camino tan largo!
+V|¡A lo que obliga el amor, señorita!
+V|Sí, bien puedes decirlo: amor... Y yo, ¿qué no
+V|hiciera por él?
+V|Y deje usted, que no ha de ser este el último
+V|milagro. Cuando lleguemos a Madrid, entonces
+V|será ella... El pobre don Diego, ¡qué chasco se
+V|va a llevar! Y por otra parte, vea usted qué
+V|señor tan bueno, que cierto da lástima...
+V|Pues en eso consiste todo. Si él fuese un hombre
+V|despreciable, ni mi madre hubiera admitido su
+V|pretensión, ni yo tendría que disimular mi
+V|repugnancia... Pero ya es otro tiempo, Rita. Don
+V|Félix ha venido, y ya no temo a nadie. Estando
+V|mi fortuna en su mano, me considero la más
+V|dichosa de las mujeres.
+V|¡Ay!, ahora que me acuerdo... Pues poquito me
+V|lo encargó... Ya se ve, si con estos amores tengo
+V|yo también la cabeza... Voy por él.
+S|(Encaminándose al cuarto de DOÑA IRENE.)
+V|¿A qué vas?
+V|El tordo, que ya se me olvidaba sacarle de allí.
+V|Sí, tráele, no empiece a rezar como anoche...
+V|Allí quedó junto a la ventana... Y ve con
+V|cuidado, no despierte mamá.
+V|Sí, mire usted el estrépito de caballerías que
+V|anda por allá abajo... Hasta que lleguemos a
+V|nuestra calle del Lobo, número siete, cuarto
+V|segundo, no hay que pensar en dormir... Y ese
+V|maldito portón, que rechina que...
+V|Te puedes llevar la luz.
+V|No es menester, que ya sé dónde está.
+S|(Vase al cuarto de DOÑA IRENE.)
+S|Escena quinceava
+S|(Sale por la puerta del foro SIMÓN.)
+V|Yo pensé que estaban ustedes acostados.
+V|El amo ya habrá hecho esa diligencia; pero yo
+V|todavía no sé en dónde he de tender el rancho...
+V|Y buen sueño que tengo.
+V|¿Qué gente nueva ha llegado ahora?
+V|Nadie. Son unos que estaban ahí, y se han ido.
+V|¿Los arrieros?
+V|No, señora. Un oficial y un criado suyo, que
+V|parece que se van a Zaragoza.
+V|¿Quiénes dice usted que son?
+V|Un teniente coronel , un oficial de caballería y
+V|su asistente.
+V|¿Y estaban aquí?
+V|Sí, señora; ahí en ese cuarto.
+V|No los he visto.
+V|Parece que llegaron esta tarde y... A la cuenta
+V|habrán despachado ya la comisión que traían...
+V|Conque se han ido... Buenas noches, señorita.
+S|(Vase al cuarto de DON DIEGO.)
+S|Escena dieciseisava
+V|¡Dios mío de mi alma! ¿Qué es esto?... No
+V|puedo sostenerme... ¡Desdichada!
+S|(Siéntase en una silla junto a la mesa.)
+V|Señorita, yo vengo muerta.
+S|((Saca la jaula del tordo y la deja encima de la mesa;)
+S|(abre la puerta del cuarto de DON CARLOS y vuelve.))
+V|¡Ay, que es cierto!... ¿Tú lo sabes también?
+V|Deje usted que todavía no creo lo que he visto...
+V|Aquí no hay nadie... Ni maletas, ni ropa, ni...
+V|Pero ¿cómo podía engañarme? Si yo misma los
+V|he visto salir.
+V|¿Y eran ellos?
+V|Sí, señora. Los dos.
+V|Pero ¿se han ido fuera de la ciudad?
+V|Si no los he perdido de vista hasta que salieron
+V|por la Puerta de Mártires ... Como DOÑA FRANCISCA.
+V|¿Y es ese el camino de Aragón?
+V|Ése es.
+V|¡Indigno!... ¡Hombre indigno!
+V|Señorita...
+V|¿En qué te ha ofendido esta infeliz?
+V|Yo estoy temblando toda... Pero... Si es
+V|incomprensible... Si no alcanzo a descubrir qué
+V|motivos ha podido haber para esta novedad.
+V|¿Pues no le quise más que a mi vida?...
+V|¿No me ha visto loca de amor?
+V|No sé qué decir al considerar una acción tan
+V|infame.
+V|¿Qué has de decir? Que no me ha querido
+V|nunca, ni es hombre de bien... ¿Y vino para
+V|esto? ¡Para engañarme, para abandonarme así!...
+S|(Levántase, y RITA la sostiene.)
+V|Pensar que su venida fue con otro designio, no
+V|me parece natural... Celos... ¿Por qué ha de
+V|tener celos?... Y aun eso mismo debiera
+V|enamorarle más... Él no es cobarde, y no hay
+V|que decir que habrá tenido miedo de su
+V|competidor.
+V|Te cansas en vano... Di que es un pérfido, di que
+V|es un monstruo de crueldad, y todo lo has dicho.
+V|Vamos de aquí, que puede venir alguien y...
+V|Sí, vámonos... Vamos a llorar... Y ¡en qué
+V|situación me deja!... Pero ¿ves qué malvado?
+V|Sí, señora; ya lo conozco.
+V|¡Qué bien supo fingir!... ¿Y con quién?
+V|Conmigo... Pues ¿yo merecí ser engañada tan
+V|alevosamente?... ¿Mereció mi cariño este
+V|galardón?... ¡Dios de mi vida! ¿Cuál es mi
+V|delito, cuál es?
+S|((RITA coge la luz y se van)
+S|(entrambas al cuarto de DOÑA FRANCISCA.))
+H|Acto tercero
+S|Escena primera
+S|((Teatro oscuro. Sobre la mesa habrá un candelero)
+S|(con vela apagada y la jaula del tordo.)
+S|(SIMÓN duerme tendido en el banco.))
+S|(Sale de su cuarto acabándose de poner la bata.)
+V|Aquí, a lo menos, ya que no duerma, no me
+V|derretiré... Vaya, si alcoba como ella no se...
+V|¡Cómo ronca éste!... Guardémosle el sueño
+V|hasta que venga el día,, que ya poco puede
+V|tardar... (SIMÓN despierta y se levanta.) ¿Qué
+V|es eso? Mira no te caigas, hombre.
+V|Qué, ¿estaba usted ahí, señor?
+V|Sí, aquí me he salido, porque allí no se puede
+V|parar.
+V|Pues yo, a Dios gracias, aunque la cama es algo
+V|dura, he dormido como un emperador.
+V|¡Mala comparación!... Di que has dormido como
+V|un pobre hombre, que no tiene ni dinero, ni
+V|ambición, ni pesadumbres, ni remordimientos.
+V|En efecto, dice usted bien... ¿Y qué hora será ya?
+V|Poco ha que sonó el reloj de San Justo, y, si no
+V|conté mal, dio las tres.
+V|¡Oh!, pues ya nuestros caballeros irán por ese
+V|camino adelante echando chispas.
+V|Sí, ya es regular que hayan salido... Me lo
+V|prometió, y espero que lo hará.
+V|¡Pero si usted viera qué apesadumbrado le dejé!
+V|¡Qué triste!
+V|Ha sido preciso.
+V|Ya lo conozco.
+V|¿No ves qué venida tan intempestiva?
+V|Es verdad. Sin permiso de usted, sin avisarle,
+V|sin haber un motivo urgente... Vamos, hizo muy
+V|mal... Bien que por otra parte él tiene prendas
+V|suficientes para que se le perdone esta
+V|ligereza... Digo... Me parece que el castigo no
+V|pasará adelante, ¿eh?
+V|¡No, qué...! No señor. Una cosa es que le haya
+V|hecho volver... Ya ves en qué circunstancias nos
+V|cogía... Te aseguro que cuando se fue me quedó
+V|un ansia en el corazón.
+S|((Suenan a lo lejos tres palmadas, y poco después se oye)
+S|(que puntean un instrumento.))
+V|¿Qué ha sonado?
+V|No sé... Gente que pasa por la calle. Serán
+V|labradores.
+V|Calla.
+V|Vaya, música tenemos, según parece.
+V|Sí, como lo hagan bien.
+V|Y ¿quién será el amante infeliz que se viene a
+V|gorjear a estas horas en ese callejón tan
+V|puerco?... Apostaré que son amores con la moza
+V|de la posada, que parece un mico.
+V|Puede ser.
+V|Ya empiezan, oigamos...
+S|(Tocan una sonata desde adentro.)
+V|Pues dígole a usted que toca muy lindamente el pícaro
+V|del barberillo.
+V|No; no hay barbero que sepa hacer eso, por muy
+V|bien que afeite.
+V|¿Quiere usted que nos asomemos un poco, a ver...?
+V|No, dejarlos... ¡Pobre gente! ¡Quién sabe la
+V|importancia que darán ellos a la tal música!...
+V|No gusto yo de incomodar a nadie.
+S|((Salen de su cuarto DOÑA FRANCISCA y RITA, )
+S|(encaminándose a la ventana. DON DIEGO )
+S|(y SIMÓN se retiran a un lado, y observan.))
+V|¡Señor!... ¡Eh!... Presto, aquí a un ladito.
+V|¿Qué quieres?
+V|Que han abierto la puerta de esa alcoba, y huele
+V|a faldas que trasciende.
+V|¿Sí?... Retirémonos.
+S|Escena segunda
+V|Con tiento, señorita.
+V|Siguiendo la pared, ¿no voy bien?
+S|(Vuelven a tocar el instrumento.)
+V|Sí, señora... Pero vuelven a tocar... Silencio...
+V|No te muevas... Deja... Sepamos primero si es él.
+V|¿Pues no ha de ser?... La seña no puede mentir.
+V|Calla. Sí, él es... ¡Dios mío!
+S|((Acércase RITA ala ventana, abre la vidriera y da tres palmadas.)
+S|(Cesa la música.))
+V|Ve, responde... Albricias, corazón. Él es.
+V|¿Ha oído usted?
+V|Sí.
+V|¿Qué querrá decir esto?
+V|Calla.
+S|((DOÑA FRANCISCA se asoma a la ventana.)
+S|(RITA se queda detrás de ella.))
+S|((Los puntos suspensivos indican las interrupciones )
+S|(más o menos largas que deben hacerse.))
+V|Yo soy... Y ¿qué había de pensar viendo lo que
+V|usted acaba de hacer?... ¿Qué fuga es ésta?... Rita
+S|((Apártase de la ventana, y vuelve después a asomarse),)
+V|amiga, por Dios, ten cuidado, y si oyeres algún rumor,
+V|al instante avísame... ¿Para siempre? ¡Triste de mí!... Bien está,
+V|tírela usted... Pero yo no acabo de entender... ¡Ay, don
+V|Félix! Nunca le he visto a usted tan tímido...
+S|((Tiran desde adentro una carta que cae por la)
+S|(ventana al teatro. DOÑA FRANCISCA la busca)
+S|(y, no hallándola vuelve a asomarse.))
+V|No, no la he cogido; pero aquí está sin duda...
+V|¿Y no he de saber yo hasta que llegue el día
+V|los motivos que tiene usted para dejarme muriendo?...
+V|Sí, yo quiero saberlo de su boca de usted. Su Paquita
+V|de usted se lo manda... Y ¿cómo le parece a
+V|usted que estará el mío?... No me cabe en el
+V|pecho. Diga usted.
+S|(SIMÓN se adelanta un poco, tropieza en la jaula y la deja caer.)
+V|Señorita, vamos de aquí... Presto, que hay gente.
+V|¡Infeliz de mí!... Guíame.
+V|Vamos...
+S|((Al retirarse tropieza con SIMÓN. Las)
+S|(dos se van al cuarto de DOÑA FRANCISCA.))
+V|¡Ay!
+V|¡Muerta voy!
+S|Escena tercera
+V|¿Qué grito fue ése?
+V|Una de las fantasmas, que al retirarse tropezó
+V|conmigo.
+V|Acércate a esa ventana, y mira si hallas en el
+V|suelo un papel... ¡Buenos estamos!
+S|(Tentando por el suelo, cerca de la ventana.)
+V|No encuentro nada, señor.
+V|Búscale bien, que por ahí ha de estar.
+V|¿Le tiraron desde la calle?
+V|Sí... ¿Qué amante es éste?... ¡Y dieciséis años y
+V|criada en un convento! Acabó ya toda mi ilusión.
+V|Aquí está.
+S|(Halla la carta, y se la da a DON DIEGO.)
+V|Vete abajo, y enciende una luz... En la
+V|caballeriza o en la cocina... Por ahí habrá algún
+V|farol... Y vuelve con ella al instante.
+S|(Vase SIMÓN por la puerta del foro.)
+S|Escena cuarta
+V|¿Y a quién debo culpar?
+S|(Apoyándose en el respaldo de una silla.)
+V|¿Es ella la delincuente, o su madre, o sus tías, o yo?...
+V|¿Sobre quién..., sobre quién ha de caer esta cólera,
+V|que por más que lo procuro no la sé reprimir?... ¡La
+V|naturaleza la hizo tan amable a mis ojos!... ¡Qué
+V|esperanzas tan halagüeñas concebí! ¡Qué
+V|felicidades me prometía!... ¡Celos...! ¿Yo...? ¡En
+V|qué edad tengo celos...! Vergüenza es... Pero
+V|esta inquietud que yo siento, esta indignación,
+V|estos deseos de venganza, ¿de qué provienen?
+V|¿Cómo he de llamarlos? Otra vez parece que...
+S|((Advirtiendo que suena ruido en la puerta del)
+S|(cuarto de DOÑA FRANCISCA, se retira a un)
+S|(extremo del teatro.))
+V|Sí.
+S|Escena quinta
+V|Ya se han ido...
+S|((Observa, escucha, asómasedespués a la ventana)
+S|(y busca la carta por elsuelo.))
+V|¡Válgame Dios!... El papel estará muy bien
+V|escrito, pero el señor don Félix es un
+V|grandísimo picarón... ¡Pobrecita de mi alma!...
+V|Se muere sin remedio... Nada, ni perros parecen
+V|por la calle... ¡Ojalá no los hubiéramos
+V|conocido! ¿Y este maldito papel?... Pues buena
+V|la hiciéramos si no pareciese... ¿Qué dirá?...
+V|Mentiras, mentiras y todo mentira.
+V|Ya tenemos luz.
+S|(Sale con luz. RITA se sorprende.)
+V|¡Perdida soy!
+S|(Acercándose.)
+V|¡Rita! ¿Pues tú aquí?
+V|Sí, señor, porque...
+V|¿Qué buscas a estas horas?
+V|Buscaba... Yo le diré a usted... Porque oímos un
+V|ruido muy grande...
+V|¿Sí, eh?
+V|Cierto... Un ruido y... Y mire usted
+S|((Alza la jaula, que está en el suelo),)
+V|era la jaula del tordo... Pues la jaula era, no tiene duda...
+V|¡Válgate Dios! ¿Si se habrá muerto?... No, vivo
+V|está, vaya... Algún gato habrá sido. Preciso.
+V|Si, algún gato.
+V|¡Pobre animal! ¡Y qué asustadillo se conoce que
+V|está todavía!
+V|Y con mucha razón... ¿No te parece, si le
+V|hubiera pillado el gato?...
+V|Se le hubiera comido.
+S|(Cuelga la jaula de un clavo que habrá en la pared.)
+V|Y sin pebre... Ni plumas hubiera dejado.
+V|Tráeme esa luz.
+V|¡Ah! Deje usted, encenderemos ésta
+S|((Enciende la vela que está sobre la mesa),)
+V|que ya lo que no se ha dormido...
+V|Y doña Paquita, ¿duerme?
+V|Sí, señor.
+V|Pues mucho es que con el ruido del tordo...
+V|Vamos.
+S|((Se entra en su cuarto. SIMÓN va con)
+S|(él, llevándose una de las luces.))
+S|Escena sexta
+S|(DOÑA FRANCISCA, RITA)
+S|(Saliendo de su cuarto.)
+V|¿Ha parecido el papel?
+V|No, señora.
+V|¿Y estaban aquí los dos cuando tú saliste?
+V|Yo no lo sé. Lo cierto es que el criado sacó una
+V|luz, y me hallé de repente, como por máquina,
+V|entre él y su amo, sin poder escapar, ni saber
+V|qué disculpa darles.
+S|(Coge la luz y vuelve a buscar la carta, cerca de la ventana.)
+V|Ellos eran sin duda... Aquí estarían cuando yo
+V|hablé desde la ventana... ¿Y ese papel?...
+V|Yo no lo encuentro, señorita.
+V|Le tendrán ellos, no te canses... Si es lo único
+V|que faltaba a mi desdicha... No le busques. Ellos le tienen.
+V|A lo menos por aquí...
+V|¡Yo estoy loca!
+S|(Siéntase.)
+V|Sin haberse explicado este hombre, ni decir
+V|siquiera...
+V|Cuando iba a hacerlo, me avisaste, y fue preciso
+V|retirarnos... Pero ¿sabes tú con qué temor me
+V|habló, qué agitación mostraba? Me dijo que en
+V|aquella carta vería yo los motivos justos que le
+V|precisaban a volverse; que la había escrito para
+V|dejársela a persona fiel que la pusiera en mis
+V|manos, suponiendo que el verme sería
+V|imposible. Todo engaños, Rita, de un hombre
+V|aleve que prometió lo que no pensaba cumplir...
+V|Vino, halló un competidor, y diría: Pues yo,
+V|¿para qué he de molestar a nadie ni hacerme
+V|ahora defensor de una mujer?... ¡Hay tantas
+V|mujeres!... Cásenla... Yo nada pierdo... Primero
+V|es mi tranquilidad que la vida de esa infeliz.
+V|¡Dios mío, perdón!... ¡Perdón de haberle
+V|querido tanto!
+V|¡Ay, señorita!
+S|(Mirando hacia el cuarto de DON DIEGO.)
+V|Que parece que salen ya.
+V|No importa, déjame.
+V|Pero si don Diego la ve a usted de esa manera...
+V|Si todo se ha perdido ya, ¿qué puedo temer?...
+V|¿Y piensas tú que tengo alientos para
+V|levantarme?... Que vengan, nada importa.
+S|Escena séptima
+V|Voy enterado, no es menester más.
+V|Mira, y haz que ensillen inmediatamente al
+V|Moro, mientras tú vas allá. Si han salido,
+V|vuelves, montas a caballo y en una buena
+V|carrera que des, los alcanzas... Los dos aquí,
+V|¿eh...? Conque, vete, no se pierda tiempo.
+S|((Después de hablar los dos, junto al cuarto de DON DIEGO,)
+S|(se va SIMÓN por la puerta del foro.))
+V|Voy allá.
+V|Mucho se madruga, doña Paquita.
+V|Sí, señor.
+V|¿Ha llamado ya doña Irene?
+V|No, señor... (A RITA.) Mejor es que vayas allá,
+V|por si ha despertado y se quiere vestir.
+S|(RITA se va al cuarto de DOÑA IRENE.)
+S|Escena octava 1
+V|¿Usted no habrá dormido bien esta noche?
+V|No, señor. ¿Y usted?
+V|Tampoco.
+V|Ha hecho demasiado calor.
+V|¿Está usted desazonada?
+V|Alguna cosa.
+V|¿Qué siente usted?
+S|(Siéntase junto a DOÑA FRANCISCA.)
+V|No es nada... Así un poco de...
+V|Nada... no tengo nada.
+V|Algo será; porque la veo a usted muy abatida,
+V|llorosa, inquieta... ¿Qué tiene usted, Paquita?
+V|¿No sabe usted que la quiero tanto?
+V|Sí, señor.
+V|Pues ¿por qué no hace usted más confianza de
+V|mí? ¿Piensa usted que no tendré yo mucho gusto
+V|en hallar ocasiones de complacerla?
+V|Ya lo sé.
+V|¿Pues cómo, sabiendo que tiene usted un amigo,
+V|no desahoga con él su corazón?
+V|Porque eso mismo me obliga a callar.
+V|Eso quiere decir que tal vez soy yo la causa de
+V|su pesadumbre de usted.
+V|No, señor; usted en nada me ha ofendido... No
+V|es de usted de quien yo me debo quejar.
+V|Pues ¿de quién, hija mía?... Venga usted acá...
+S|(Acércase más.)
+V|Hablemos siquiera una vez sin
+V|rodeos ni disimulación... Dígame usted: ¿no es
+V|cierto que usted mira con algo de repugnancia
+V|este casamiento que se la propone? ¿Cuánto va
+V|que si la dejasen a usted entera libertad para la
+V|elección, no se casaría conmigo?
+V|Ni con otro.
+V|¿Será posible que usted no conozca otro más
+V|amable que yo, que la quiera bien, y que la
+V|corresponda como usted merece?
+V|No, señor; no, señor.
+V|Mírelo usted bien.
+V|¿No le digo a usted que no?
+V|¿Y he de creer, por dicha, que conserve usted tal
+V|inclinación al retiro en que se ha criado, que
+V|prefiera la austeridad del convento a una vida más...?
+V|Tampoco; no, señor... Nunca he pensado así.
+S|Escena octava 2
+V|No tengo empeño de saber más... Pero de todo
+V|lo que acabo de oír resulta una gravísima
+V|contradicción. Usted no se halla inclinada al
+V|estado religioso, según parece. Usted me
+V|asegura que no tiene queja ninguna de mí, que
+V|está persuadida de lo mucho que la estimo, que
+V|no piensa casarse con otro, ni debo recelar que
+V|nadie me dispute su mano... Pues ¿qué llanto es
+V|ése? ¿De dónde nace esa tristeza profunda, que
+V|en tan poco tiempo ha alterado su semblante de
+V|usted, en términos que apenas le reconozco?
+V|¿Son éstas las señales de quererme
+V|exclusivamente a mí, de casarse gustosa
+V|conmigo dentro de pocos días? ¿Se anuncian así
+V|la alegría y el amor?
+S|((Vase iluminando lentamente del teatro,)
+S|(suponiendo que viene la luz del día.))
+V|Y ¿qué motivos le he dado a usted para tales
+V|desconfianzas?
+V|Pues ¿qué? Si yo prescindo de estas
+V|consideraciones, si apresuro las diligencias de
+V|nuestra unión, si su madre de usted sigue
+V|aprobándola y llega el caso de...
+V|Haré lo que mi madre me manda, y me casaré
+V|con usted.
+V|¿Y después, Paquita?
+V|Después..., y mientras me dure la vida,
+V|seré mujer de bien.
+V|Eso no lo puedo yo dudar... Pero si usted me
+V|considera como el que ha de ser hasta la muerte
+V|su compañero y su amigo, dígame usted: estos
+V|títulos, ¿no me dan algún derecho para merecer
+V|de usted mayor confianza? ¿No he de lograr que
+V|usted me diga la causa de su dolor? Y no para
+V|satisfacer una impertinente curiosidad, sino para
+V|emplearme todo en su consuelo, en mejorar su
+V|suerte, en hacerla dichosa, si mi conato y mis
+V|diligencias pudiesen tanto.
+V|¡Dichas para mí!... Ya se acabaron.
+V|¿Por qué?
+V|Nunca diré por qué.
+V|Pero ¡qué obstinado, qué imprudente silencio!...
+V|Cuando usted misma debe presumir que no
+V|estoy ignorante de lo que hay.
+V|Si usted lo ignora, señor don Diego, por Dios no
+V|finja que lo sabe; y si en efecto lo sabe usted, no
+V|me lo pregunte.
+V|Bien está. Una vez que no hay nada que decir,
+V|que esa aflicción y esas lágrimas son
+V|voluntarias, hoy llegaremos a Madrid, y dentro
+V|de ocho días será usted mi mujer.
+V|Y daré gusto a mi madre.
+V|Y vivirá usted infeliz.
+V|Ya lo sé.
+S|Escena octava 3
+V|Ve aquí los frutos de la educación. Esto es lo
+V|que se llama criar bien a una niña: enseñarla a
+V|que desmienta y oculte las pasiones más
+V|inocentes con una pérfida disimulación. Las
+V|juzgan honestas luego que las ven instruidas en
+V|el arte de callar y mentir. Se obstinan en que el
+V|temperamento, la edad ni el genio no han de
+V|tener influencia alguna en sus inclinaciones, o
+V|en que su voluntad ha de torcerse al capricho de
+V|quien las gobierna. Todo se las permite, menos
+V|la sinceridad. Con tal que no digan lo que
+V|sienten, con tal que finjan aborrecer lo que más
+V|desean, con tal que se presten a pronunciar,
+V|cuando se lo manden, un sí perjuro, sacrílego,
+V|origen de tantos escándalos, ya están bien
+V|criadas, y se llama excelente educación la que
+V|inspira en ellas el temor, la astucia y el silencio
+V|de un esclavo.
+V|Es verdad... Todo eso es cierto... Eso exigen de
+V|nosotras, eso aprendemos en la escuela que se
+V|nos da... Pero el motivo de mi aflicción es
+V|mucho más grande.
+V|Sea cual fuere, hija mía, es menester que usted
+V|se anime... Si la ve a usted su madre de esa
+V|manera, ¿qué ha de decir?... Mire usted que ya
+V|parece que se ha levantado.
+V|¡Dios mío!
+V|Si, Paquita; conviene mucho que usted vuelva
+V|un poco sobre sí... No abandonarse tanto...
+V|Confianza en Dios... Vamos, que no siempre
+V|nuestras desgracias son tan grandes como la
+V|imaginación las pinta... ¡Mire usted qué
+V|desorden éste! ¡Qué agitación! ¡Qué lágrimas!
+V|Vaya, ¿me da usted palabra de presentarse así...
+V|con cierta serenidad y...? ¿Eh?
+V|Y usted, señor... Bien sabe usted el genio de mi
+V|madre. Si usted no me defiende, ¿a quién he de
+V|volver los ojos? ¿Quién tendrá compasión de
+V|esta desdichada?
+V|Su buen amigo de usted... Yo... ¿Cómo es
+V|posible que yo la abandonase.... ¡criatura!..., en
+V|la situación dolorosa en que la veo?
+S|(Asiéndola de las manos.)
+V|¿De veras?
+V|Mal conoce usted mi corazón.
+V|Bien le conozco.
+S|((Quiere arrodillarse; DON DIEGO se lo estorba,)
+S|(y ambos se levantan.))
+V|¿Qué hace usted, niña?
+V|Yo no sé... ¡Qué poco merece toda esa bondad
+V|una mujer tan ingrata para con usted!... No,
+V|ingrata no: infeliz... ¡Ay, qué infeliz soy, señor
+V|don Diego!
+V|Yo bien sé que usted agradece como puede el
+V|amor que la tengo... Lo demás todo ha sido...,
+V|¿qué sé yo?..., una equivocación mía, y no otra
+V|cosa... Pero usted, ¡inocente!, usted no ha tenido
+V|la culpa.
+V|Vamos... ¿No viene usted?
+V|Ahora no, Paquita. Dentro de un rato iré por
+V|allá.
+V|Vaya usted presto.
+S|((Encaminándose al cuarto de DOÑA IRENE, vuelve y se despide)
+S|(de DON DIEGO besándole las manos.))
+V|Sí, presto iré.
+S|Escena nona
+V|Ahí están, señor.
+V|¿Qué dices?
+V|Cuando yo salía de la Puerta, los vi a lo lejos,
+V|que iban ya de camino. Empecé a dar voces y
+V|hacer señas con el pañuelo; se detuvieron, y
+V|apenas llegué y le dije al señorito lo que usted
+V|mandaba, volvió las riendas, y está abajo. Le
+V|encargué que no subiera hasta que le avisara yo,
+V|por si acaso había gente aquí, y usted no quería
+V|que le viesen.
+V|Y ¿qué dijo cuando le diste el recado?
+V|Ni una sola palabra... Muerto viene... ya digo, ni
+V|una sola palabra... A mí me ha dado compasión
+V|el verle así tan...
+V|No me empieces ya a interceder por él.
+V|¿Yo, señor?
+V|Sí, que no te entiendo yo... ¡Compasión!...
+V|Es un pícaro...
+V|Como yo no sé lo que ha hecho...
+V|Es un bribón, que me ha de quitar la vida...
+V|Ya te he dicho que no quiero intercesores.
+V|Bien está, señor.
+S|((Vase por la puerta del foro. DON DIEGO se sienta,)
+S|(manifestando inquietud y enojo.))
+V|Dile que suba.
+S|Escena décima 1
+V|Venga usted acá, señorito, venga usted... ¿En
+V|dónde has estado desde que no nos vemos?
+V|En el mesón de afuera.
+V|Y no has salido de allí en toda la noche, ¿eh?
+V|Sí, señor, entré en la ciudad y...
+V|¿A qué?... Siéntese usted.
+V|Tenía precisión de hablar con un sujeto...
+S|(Siéntase.)
+V|¡Precisión!
+V|Sí, señor... le debo muchas atenciones, y no era
+V|posible volverme a Zaragoza sin estar primero
+V|con él.
+V|Ya. En habiendo tantas obligaciones de por
+V|medio... Pero venirle a ver a las tres de la
+V|mañana, me parece mucho desacuerdo... ¿Por
+V|qué no le escribiste un papel?... Mira, aquí he de
+V|tener... Con este papel que le hubieras enviado
+V|en mejor ocasión, no había necesidad de hacerle
+V|trasnochar, ni molestar a nadie.
+S|((Dándole el papel que tiraron a la ventana. DON CARLOS, luego)
+S|(que le reconoce, se le vuelve y se levanta en ademán de irse.))
+V|Pues si todo lo sabe usted, ¿para qué me llama?
+V|¿Por qué no me permite seguir mi camino, y se
+V|evitaría una contestación de la cual ni usted ni
+V|yo quedaremos contentos?
+V|Quiere saber su tío de usted lo que hay en esto,
+V|y quiere que usted se lo diga.
+V|¿Para qué saber más?
+V|Porque yo lo quiero y lo mando. ¡Oiga!
+V|Bien está.
+V|Siéntate ahí... (Siéntase DON CARLOS.) ¿En
+V|dónde has conocido a esta niña?... ¿Qué amor es
+V|éste? ¿Qué circunstancias han ocurrido?... ¿Qué
+V|obligaciones hay entre los dos? ¿Dónde, cuándo
+V|la viste?
+V|Volviéndome a Zaragoza el año pasado, llegué a
+V|Guadalajara sin ánimo de detenerme; pero el
+V|intendente, en cuya casa de campo nos apeamos,
+V|se empeñó en que había de quedarme allí todo
+V|aquel día, por ser cumpleaños de su parienta,
+V|prometiéndome que al siguiente me dejaría
+V|proseguir mi viaje. Entre las gentes convidadas
+V|hallé a doña Paquita, a quien la señora había
+V|sacado aquel día del convento para que se
+V|esparciese un poco... Yo no sé qué vi en ella,
+V|que excitó en mí una inquietud, un deseo
+V|constante, irresistible, de mirarla, de oírla, de
+V|hallarme a su lado, de hablar con ella, de
+V|hacerme agradable a sus ojos... El intendente
+V|dijo entre otras cosas... burlándose... que yo era
+V|muy enamorado, y le ocurrió fingir que me
+V|llamaba don Félix de Toledo, nombre que dio
+V|Calderón a algunos amantes de sus comedias.
+V|Yo sostuve esta ficción, porque desde luego
+V|concebí la idea de permanecer algún tiempo en
+V|aquella ciudad, evitando que llegase a noticia de
+V|usted... Observé que doña Paquita me trató con
+V|un agrado particular, y cuando por la noche nos
+V|separamos, yo me quedé lleno de vanidad y de
+V|esperanzas, viéndome preferido a todos los
+V|concurrentes de aquel día, que fueron muchos.
+V|En fin... Pero no quisiera ofender a usted
+V|refiriéndole...
+S|Escena décima 2
+V|Prosigue.
+V|Supe que era hija de una señora de Madrid,
+V|viuda y pobre, pero de gente muy honrada... Fue
+V|necesario fiar de mi amigo los proyectos de
+V|amor que me obligaban a quedarme en su
+V|compañía; y él, sin aplaudirlos ni desaprobarlos,
+V|halló disculpas, las más ingeniosas, para que
+V|ninguno de su familia extrañara mi detención.
+V|Como su casa de campo está inmediata a la
+V|ciudad, fácilmente iba y venía de noche... Logré
+V|que doña Paquita leyese algunas cartas mías; y
+V|con las pocas respuestas que de ellas tuve, acabé
+V|de precipitarme en una pasión que mientras viva
+V|me hará infeliz.
+V|Vaya... Vamos, sigue adelante.
+V|Mi asistente (que como usted sabe, es hombre
+V|de travesura, y conoce el mundo), con mil
+V|artificios que a cada paso le ocurrían, facilitó
+V|los muchos estorbos que al principio
+V|hallábamos... La seña era dar tres palmadas, a
+V|las cuales respondían con otras tres desde una
+V|ventanilla que daba al corral de las monjas.
+V|Hablábamos todas las noches, muy a deshora,
+V|con el recato y las precauciones que ya se dejan
+V|entender... Siempre fui para ella don Félix de
+V|Toledo, oficial de un regimiento, estimado de
+V|mis jefes y hombre de honor. Nunca la dije más,
+V|ni la hablé de mis parientes ni de mis
+V|esperanzas, ni la di a entender que casándose
+V|conmigo podría aspirar a mejor fortuna; porque
+V|ni me convenía nombrarle a usted, ni quise
+V|exponerla a que las miras de interés, y no el
+V|amor, la inclinasen a favorecerme. De cada vez
+V|la hallé más fina, más hermosa, más digna de
+V|ser adorada... Cerca de tres meses me detuve
+V|allí; pero al fin era necesario separarnos, y una
+V|noche funesta me despedí, la dejé rendida a un
+V|desmayo mortal, y me fui, ciego de amor,
+V|adonde mi obligación me llamaba... Sus cartas
+V|consolaron por algún tiempo mi ausencia triste,
+V|y en una que recibí pocos días ha, me dijo cómo
+V|su madre trataba de casarla, que primero
+V|perdería la vida que dar su mano a otro que a
+V|mí; me acordaba mis juramentos, me exhortaba
+V|a cumplirlos... Monté a caballo, corrí
+V|precipitado el camino, llegué a Guadalajara, no
+V|la encontré, vine aquí... Lo demás bien lo sabe
+V|usted, no hay para qué decírselo.
+V|¿Y qué proyectos eran los tuyos en esta venida?
+V|Consolarla, jurarla de nuevo un eterno amor,
+V|pasar a Madrid, verle a usted, echarme a sus
+V|pies, referirle todo lo ocurrido, y pedirle, no
+V|riquezas, ni herencias, ni protecciones, ni... eso
+V|no... Sólo su consentimiento y su bendición para
+V|verificar un enlace tan suspirado, en que ella y
+V|yo fundábamos toda nuestra felicidad.
+S|Escena décima 3
+V|Pues ya ves, Carlos, que es tiempo de pensar
+V|muy de otra manera.
+V|Sí, señor.
+V|Si tú la quieres, yo la quiero también. Su madre
+V|y toda su familia aplauden este casamiento.
+V|Ella... y sean las que fueren las promesas que a
+V|ti te hizo... ella misma, no ha media hora, me ha
+V|dicho que está pronta a obedecer a su madre y
+V|darme la mano, así que...
+V|Pero no el corazón.
+S|(Levántase.)
+V|¿Qué dices?
+V|No, eso no... Sería ofenderla... Usted celebrará
+V|sus bodas cuando guste; ella se portará siempre
+V|como conviene a su honestidad y a su virtud;
+V|pero yo he sido el primero, el único objeto de su
+V|cariño, lo soy y lo seré... Usted se llamará su
+V|marido; pero si alguna o muchas veces la
+V|sorprende, y ve sus ojos hermosos inundados en
+V|lágrimas, por mí las vierte... No la pregunte
+V|usted jamás el motivo de sus melancolías... Yo,
+V|yo seré la causa... Los suspiros, que en vano
+V|procurará reprimir, serán finezas dirigidas a un
+V|amigo ausente.
+V|¿Qué temeridad es ésta?
+S|((Se levanta con mucho enojo, encaminándose)
+S|(hacia DON CARLOS, que se va retirando.))
+V|Ya se lo dije a usted... Era imposible que yo
+V|hablase una palabra sin ofenderle... Pero,
+V|acabemos esta odiosa conversación... Viva usted
+V|feliz, y no me aborrezca, que yo en nada le he
+V|querido disgustar... La prueba mayor que yo
+V|puedo darle de mi obediencia y mi respeto, es la
+V|de salir de aquí inmediatamente... Pero no se me
+V|niegue a lo menos el consuelo de saber que
+V|usted me perdona.
+V|¿Con que, en efecto, te vas?
+V|Al instante, señor... Y esta ausencia será bien
+V|larga.
+V|¿Por qué?
+V|Porque no me conviene verla en mi vida... Si las
+V|voces que corren de una próxima guerra se
+V|llegaran a verificar... entonces...
+V|¿Qué quieres decir?
+S|((Asiendo de un brazo a DON CARLOS )
+S|(le hace venir más adelante.))
+V|Nada... Que apetezco la guerra, porque soy
+V|soldado.
+V|¡Carlos!... ¡Qué horror!... ¿Y tienes corazón
+V|para decírmelo?
+V|Alguien viene...
+S|((Mirando con inquietud hacia el cuarto)
+S|(de DOÑA IRENE, se desprende de DON DIEGO,)
+S|(y hace que se va por la puerta del foro.)
+S|(DON DIEGO va detrás de él y quiere detenerle.))
+V|Tal vez será ella... Quede usted con Dios.
+V|¿Adónde vas?... No, señor, no has de irte.
+V|Es preciso... Yo no he de verla... Una sola
+V|mirada nuestra pudiera causarle a usted
+V|inquietudes crueles.
+V|Ya he dicho que no ha de ser... Entra en ese
+V|cuarto.
+V|Pero si...
+V|Haz lo que te mando.
+S|(Éntrase DON CARLOS en el cuarto de DON DIEGO.)
+S|Escena undécima 1
+V|Conque, señor don Diego, ¿es ya la de
+V|vámonos?... Buenos días... (Apaga la luz que
+V|está sobre la mesa.) ¿Reza usted?
+V|Sí, para rezar estoy ahora.
+S|(Paseándose con inquietud.)
+V|Si usted quiere, ya pueden ir disponiendo el
+V|chocolate y que avisen al mayoral para que
+V|enganchen luego que... Pero, ¿qué tiene usted,
+V|señor?... ¿Hay alguna novedad?
+V|Sí, no deja de haber novedades.
+V|Pues ¿qué?... Dígalo usted, por Dios... ¡Vaya,
+V|vaya!... No sabe usted lo asustada que estoy...
+V|Cualquiera cosa, así, repentina, me remueve
+V|toda y me... Desde el último mal parto que tuve,
+V|quedé tan sumamente delicada de los nervios...
+V|Y va ya para diez y nueve años, si no son
+V|veinte; pero desde entonces, ya digo, cualquiera
+V|friolera me trastorna... Ni los baños, ni caldos
+V|de culebra, ni la conserva de tamarindos; nada
+V|me ha servido; de manera que...
+V|Vamos, ahora no hablemos de malos partos ni de
+V|conservas... Hay otra cosa más importante de
+V|que tratar... ¿Qué hacen esas muchachas?
+V|Están recogiendo la ropa y haciendo el cofre
+V|para que todo esté a la vela, y no haya
+V|detención.
+V|Muy bien. Siéntese usted... Y no hay que
+V|asustarse ni alborotarse (Siéntanse los dos) por
+V|nada de lo que yo diga; y cuenta, no nos
+V|abandone el juicio cuando más lo necesitamos...
+V|Su hija de usted está enamorada...
+V|¿Pues no lo he dicho ya mil veces? Sí señor que
+V|lo está; y bastaba que yo lo dijese para que...
+V|¡Este vicio maldito de interrumpir a cada paso!
+V|Déjeme usted hablar.
+V|Bien, vamos, hable usted.
+V|Está enamorada; pero no está enamorada de mí.
+V|¿Qué dice usted?
+V|Lo que usted oye.
+V|Pero, ¿quién le ha contado a usted esos
+V|disparates?
+V|Nadie. Yo lo sé, yo lo he visto, nadie me lo ha
+V|contado, y cuando se lo digo a usted, bien
+V|seguro estoy de que es verdad... Vaya, ¿qué
+V|llanto es ése?
+S|(Llora.)
+V|¡Pobre de mí!
+V|¿A qué viene eso?
+V|¡Porque me ven sola y sin medios, y porque soy
+V|una pobre viuda, parece que todos me
+V|desprecian y se conjuran contra mí!
+V|Señora doña Irene...
+V|Al cabo de mis años y de mis achaques, verme
+V|tratada de esta manera, como un estropajo,
+V|como una puerca cenicienta, vamos al decir...
+V|¿Quién lo creyera de usted?... ¡Válgame Dios!...
+V|¡Si vivieran mis tres difuntos!... Con el último
+V|difunto que me viviera, que tenía un genio como
+V|una serpiente...
+S|Escena undécima 2
+V|Mire usted, señora, que se me acaba ya la
+V|paciencia.
+V|Que lo mismo era replicarle que se ponía hecho
+V|una furia del infierno, y un día del Corpus, yo
+V|no sé por qué friolera, hartó de mojicones a un
+V|comisario ordenador, y si no hubiera sido por
+V|dos padres del Carmen, que se pusieron de por
+V|medio, le estrella contra un poste en los portales
+V|de Santa Cruz.
+V|Pero ¿es posible que no ha de atender usted a lo
+V|que voy a decirla?
+V|¡Ay! No señor, que bien lo sé, que no tengo pelo
+V|de tonta, no, señor... Usted ya no quiere a la
+V|niña, y busca pretextos para zafarse de la
+V|obligación en que está... ¡Hija de mi alma y de
+V|mi corazón!
+V|Señora doña Irene, hágame usted el gusto de
+V|oírme, de no replicarme, de no decir
+V|despropósitos, y luego que usted sepa lo que
+V|hay, llore y gima y grite, y diga cuanto quiera...
+V|Pero, entretanto, no me apure usted el
+V|sufrimiento, por amor de Dios.
+V|Diga usted lo que le dé la gana.
+V|Que no volvamos otra vez a llorar y a...
+V|No, señor, ya no lloro.
+S|(Enjugándose las lágrimas con un pañuelo.)
+V|Pues hace ya cosa de un año, poco más o menos,
+V|que doña Paquita tiene otro amante. Se han
+V|hablado muchas veces, se han escrito, se han
+V|prometido amor, fidelidad, constancia... Y por
+V|último, existe en ambos una pasión tan fina, que
+V|las dificultades y la ausencia, lejos de
+V|disminuirla, han contribuido eficazmente a
+V|hacerla mayor. En este supuesto...
+V|Pero ¿no conoce usted, señor, que todo es un
+V|chisme inventado por alguna mala lengua que
+V|no nos quiere bien?
+V|Volvemos otra vez a lo mismo... No, señora, no
+V|es chisme. Repito de nuevo que lo sé.
+V|¿Qué ha de saber usted, señor, ni qué traza tiene
+V|eso de verdad? ¡Conque la hija de mis entrañas,
+V|encerrada en un convento, ayunando los siete
+V|reviernes, acompañada de aquellas santas
+V|religiosas!... ¡Ella, que no sabe lo que es mundo,
+V|que no ha salido todavía del cascarón, como
+V|quien dice!... Bien se conoce que no sabe usted
+V|el genio que tiene Circuncisión... ¡Pues bonita
+V|es ella para haber disimulado a su sobrina el
+V|menor desliz!
+V|Aquí no se trata de ningún desliz, señora doña
+V|Irene; se trata de una inclinación honesta, de la
+V|cual hasta ahora no habíamos tenido antecedente
+V|alguno. Su hija de usted es una niña muy
+V|honrada, y no es capaz de deslizarse... Lo que
+V|digo es que la madre Circuncisión, y la Soledad,
+V|y la Candelaria, y todas las madres, y usted, y
+V|yo el primero, nos hemos equivocado
+V|solemnemente. La muchacha se quiere casar con
+V|otro, y no conmigo... Hemos llegado tarde;
+V|usted ha contado muy de ligero con la voluntad
+V|de su hija... Vaya, ¿para qué es cansarnos? Lea
+V|usted ese papel, y verá si tengo razón.
+S|((Saca el papel de DON CARLOS y se le da a DOÑA)
+S|(IRENE. Ella, sin leerle, se levanta muy agitada,)
+S|(se acerca a la puerta de su cuarto y llama.)
+S|(Levántase DON DIEGO y procura en vano contenerla.))
+V|¡Yo he de volverme loca!... ¡Francisquita!...
+V|¡Virgen del Tremedal!... ¡Rita! ¡Francisca!
+V|Pero, ¿a qué es llamarlas?
+V|Sí, señor; que quiero que venga y que se
+V|desengañe la pobrecita de quién es usted.
+V|Lo echó todo a rodar... Esto le sucede a quien se
+V|fía de la prudencia de una mujer.
+S|Escena duodécima
+S|(Salen DOÑA FRANCISCA y RITA de su cuarto.)
+V|Señora.
+V|¿Me llamaba usted?
+V|Sí, hija, sí; porque el señor don Diego nos trata
+V|de un modo que ya no se puede aguantar. ¿Qué
+V|amores tienes, niña? ¿A quién has dado palabra
+V|de matrimonio? ¿Qué enredos son éstos?... Y tú,
+V|picarona... Pues tú también lo has de saber... Por
+V|fuerza lo sabes... ¿Quién ha escrito este papel?
+V|¿Qué dice?...
+S|(Presentando el papel abierto a DOÑA FRANCISCA.)
+S|(Aparte a Doña Francisca)
+V|Su letra es.
+V|¡Qué maldad!... Señor don Diego, ¿así cumple
+V|usted su palabra?
+V|Bien sabe Dios que no tengo la culpa... Venga
+V|usted aquí...
+S|(Tomando de una mano a DOÑAFRANCISCA, la pone a su lado.)
+V|No hay que temer... Y usted, señora, escuche y calle, y no
+V|me ponga en términos de hacer un desatino...
+V|Deme usted ese papel...
+S|(Quitándola el papel de las manos a DOÑA IRENE.)
+V|Paquita, ya se acuerda usted de las tres palmadas de esta
+V|noche.
+V|Mientras viva me acordaré.
+V|Pues éste es el papel que tiraron a la ventana...
+V|No hay que asustarse, ya lo he dicho.
+S|(Lee.)
+V|«Bien mío: si no consigo hablar con usted, haré
+V|lo posible para que llegue a sus manos esta
+V|carta. Apenas me separé de usted, encontré en la
+V|posada al que yo llamaba mi enemigo, y al verle
+V|no sé cómo no expiré de dolor. Me mandó que
+V|saliera inmediatamente de la ciudad, y fue
+V|preciso obedecerle. Yo me llamo don Carlos, no
+V|don Félix. Don Diego es mi tío. Viva usted
+V|dichosa y olvide para siempre a su infeliz
+V|amigo. Carlos de Urbina.»
+V|¿Conque hay eso?
+V|¡Triste de mí!
+V|¿Conque es verdad lo que decía el señor,
+V|grandísima picarona? Te has de acordar de mí.
+S|((Se encamina hacia DOÑA FRANCISCA, muy)
+S|(colérica, y en ademán de querer maltratarla.)
+S|(RITA y DON DIEGO lo estorban.))
+V|¡Madre!... ¡Perdón!
+V|No, señor, que la he de matar.
+V|¿Qué locura es ésta?
+V|He de matarla.
+S|Escena treceava
+S|((Sale DON CARLOS del cuarto precipitadamente; coge de un)
+S|(brazo a DOÑA FRANCISCA, se la lleva hacia el fondo del teatro)
+S|(y se pone delante de ella para defenderla. DOÑA IRENE se)
+S|asusta y se retira.
+V|)
+V|Eso no... Delante de mí nadie ha de ofenderla.
+V|¡Carlos!
+V|Disimule
+S|(A DON DIEGO.)
+V|usted mi atrevimiento... He visto que la insultaban, y no
+V|me he sabido contener.
+V|¿Qué es lo que me sucede Dios mío?... ¿Quién
+V|es usted?... ¿Qué acciones son éstas?... ¡Qué
+V|escándalo!
+V|Aquí no hay escándalos... Ese es de quien su
+V|hija de usted está enamorada... Separarlos y
+V|matarlos viene a ser lo mismo... Carlos... No
+V|importa... Abraza a tu mujer.
+S|((Se abrazan DON CARLOS y DOÑA FRANCISCA,)
+S|(y después se arrodillan a los pies de DON DIEGO.))
+V|¿Conque su sobrino de usted?...
+V|Sí, señora, mi sobrino, que con sus palmadas, y
+V|su música, y su papel, me ha dado la noche más
+V|terrible que he tenido en mi vida... ¿Qué es esto,
+V|hijos míos, qué es esto?
+V|¿Conque usted nos perdona y nos hace felices?
+S|(Los hace levantar con expresión de ternura.)
+V|¿Y es posible que usted se determina a hacer un
+V|sacrificio?...
+V|Yo pude separarlos para siempre, y gozar
+V|tranquilamente la posesión de esta niña amable;
+V|pero mi conciencia no lo sufre... ¡Carlos!...
+V|¡Paquita!... ¡Qué dolorosa impresión me deja en
+V|el alma el esfuerzo que acabo de hacer!...
+V|Porque, al fin, soy hombre miserable y débil.
+S|(Besándole las manos.)
+V|Si nuestro amor, si nuestro agradecimiento pueden bastar
+V|a consolar a usted en tanta pérdida...
+V|¡Conque el bueno de don Carlos! Vaya que...
+V|Él y su hija de usted estaban locos de amor,
+V|mientras que usted y las tías fundaban castillos
+V|en el aire, y me llenaban la cabeza de ilusiones,
+V|que han desaparecido como un sueño... Esto
+V|resulta del abuso de la autoridad, de la opresión
+V|que la juventud padece; estas son las
+V|seguridades que dan los padres y los tutores, y
+V|esto lo que se debe fiar en el sí de las niñas...
+V|Por una casualidad he sabido a tiempo el error
+V|en que estaba... ¡Ay de aquellos que lo saben
+V|tarde!.
+V|En fin, Dios los haga buenos, y que por muchos
+V|años se gocen... Venga usted acá, señor, venga
+V|usted, que quiero abrazarle.
+S|((Abrazando a DON CARLOS. DOÑA FRANCISCA se )
+S|(arrodilla y besa la mano a su madre.))
+V|Hija, Francisquita. ¡Vaya! Buena elección has tenido...
+V|Cierto que es un mozo galán... Morenillo, pero tiene un
+V|mirar de ojos muy hechicero.
+V|Sí, dígaselo usted, que no lo ha reparado la
+V|niña... Señorita, un millón de besos.
+S|(Se besan DOÑA FRANCISCA y RITA.)
+V|Pero, ¿ves qué alegría tan grande?...
+V|¡Y tú, como me quieres tanto!... Siempre, siempre
+V|serás mi amiga.
+V|Paquita hermosa
+S|(Abraza a DOÑA FRANCISCA)
+V|,
+V|recibe los primeros abrazos de tu nuevo padre...
+V|No temo ya la soledad terrible que amenazaba a mi vejez...
+V|Vosotros
+S|(Asiendo de las manos a DOÑA FRANCISCA y a DON CARLOS.)
+V|seréis la delicia de mi corazón; y el primer fruto de
+V|vuestro amor... sí, hijos, aquél....
+V|no hay remedio, aquél es para mí. Y cuando le
+V|acaricie en mis brazos, podré decir: a mí me
+V|debe su existencia este niño inocente; si sus
+V|padres viven, si son felices, yo he sido la causa.
+V|¡Bendita sea tanta bondad!
+V|Hijos, bendita sea la de Dios.

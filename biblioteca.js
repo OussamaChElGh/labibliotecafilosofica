@@ -24,13 +24,13 @@ if (readingRoute) {
   };
   steps.forEach((step, index) => step.addEventListener('click', () => {
     done = done.includes(index) ? done.filter(value => value !== index) : [...done, index].sort((a,b) => a-b);
-    try { localStorage.setItem(key, JSON.stringify(done)); } catch {}
+    try { localStorage.setItem(key, JSON.stringify(done)); window.dispatchEvent(new Event('biblioteca:local-change')); } catch {}
     track('reading_route_step', { route: 'intro-filosofia', step: index, completed: done.includes(index) });
     render();
   }));
   complete?.addEventListener('click', () => {
     done = steps.map((_, index) => index);
-    try { localStorage.setItem(key, JSON.stringify(done)); } catch {}
+    try { localStorage.setItem(key, JSON.stringify(done)); window.dispatchEvent(new Event('biblioteca:local-change')); } catch {}
     track('reading_route_completed', { route: 'intro-filosofia', steps: steps.length });
     render();
   });
@@ -355,7 +355,7 @@ if (document.querySelector('.entry')) {
     if (!Array.isArray(parsed)) throw new Error('invalid saved list');
     return [...new Set(parsed.filter(value=>typeof value==='string' && /^\/[\w%\-/.]+\/$/.test(value)))];
   };
-  const write=values=>localStorage.setItem(key,JSON.stringify(values));
+  const write=values=>{localStorage.setItem(key,JSON.stringify(values));window.dispatchEvent(new Event('biblioteca:local-change'));};
   // Progreso de lectura online (lo guarda lector-libro.js), indexado por la ruta de la ficha.
   const marksKey='biblioteca.lectura.v1';
   const readMarks=()=>{
@@ -432,6 +432,7 @@ if (document.querySelector('.entry')) {
     }catch{announceError();}
   });
   addEventListener('storage',event=>{if(event.key===key || event.key===marksKey || event.key===null)refresh();});
+  addEventListener('biblioteca:synced',refresh);
   refresh();
 })();
 
@@ -700,4 +701,16 @@ if(document.querySelector('.reader-v2')){
   const rights = host.querySelector('.rights-note');
   if (rights) rights.before(box);
   else host.append(box);
+})();
+
+// Carga diferida de sincronización en cualquier página solo si el lector ya inició sesión.
+(() => {
+  try {
+    if (location.pathname === '/mi-biblioteca/' || localStorage.getItem('biblioteca.auth.active') !== '1') return;
+  } catch { return; }
+  const loadScript = (src) => new Promise((resolve, reject) => {
+    const s = document.createElement('script'); s.src = src; s.defer = true;
+    s.onload = resolve; s.onerror = reject; document.head.append(s);
+  });
+  loadScript('/supabase-config.js').then(() => loadScript('/sync-biblioteca.js')).catch(() => {});
 })();

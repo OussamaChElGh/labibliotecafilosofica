@@ -122,6 +122,7 @@
         localStorage.setItem(SAVED, JSON.stringify([...saved, data.bookRoute]))
       }
     } catch {}
+    window.dispatchEvent(new Event('biblioteca:local-change'))
   }
 
   const render = (animate, direction) => {

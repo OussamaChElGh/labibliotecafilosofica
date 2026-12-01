@@ -22,7 +22,7 @@
   const load = (key, fallback) => {
     try { const value = JSON.parse(localStorage.getItem(key) || 'null'); return value ?? fallback } catch { return fallback }
   }
-  const store = (key, value) => { try { localStorage.setItem(key, JSON.stringify(value)); return true } catch { return false } }
+  const store = (key, value) => { try { localStorage.setItem(key, JSON.stringify(value)); window.dispatchEvent(new Event('biblioteca:local-change')); return true } catch { return false } }
   const savedList = () => { const v = load(SAVED, []); return Array.isArray(v) ? [...new Set(v.filter(r => typeof r === 'string' && ROUTE.test(r)))] : [] }
   const marks = () => { const v = load(MARKS, {}); return v && typeof v === 'object' && !Array.isArray(v) ? v : {} }
   const states = () => { const v = load(STATES, {}); return v && typeof v === 'object' && !Array.isArray(v) ? v : {} }
@@ -251,6 +251,7 @@
     event.preventDefault(); setState(dragging, row.dataset.state)
   })
   addEventListener('storage', event => { if ([SAVED, MARKS, STATES, null].includes(event.key)) render() })
+  addEventListener('biblioteca:synced', render)
 
   status.textContent = 'Cargando tu estantería…'
   fetch('/catalogo-libros.json')

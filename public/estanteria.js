@@ -10,6 +10,8 @@
   const SAVED = 'biblioteca.saved-books.v1'
   const MARKS = 'biblioteca.lectura.v1'
   const STATES = 'biblioteca.estados.v1'
+  const AVATAR = 'biblioteca.avatar.v1'
+  const ROUTE_INTRO = 'biblioteca.route.intro-filosofia.v1'
   const ROUTE = /^\/[\w%\-/.]+\/$/
   const SHELVES = [
     ['leyendo', 'Leyendo', 'Los libros que tienes entre manos.'],
@@ -157,25 +159,68 @@
   }
   const error = () => { status.textContent = 'No se puede guardar en este navegador. Comprueba que el almacenamiento esté permitido.' }
 
-  // Pintado de la estantería.
+  // Pintado de la estantería, carné de lector y logros.
+  const AVATARS = [
+    { id: 'exlibris', name: 'Ex Libris', bg: '#143a2c', svg: '<svg viewBox="0 0 40 40" fill="none"><path d="M9 12c4-2 8-1 11 2 3-3 7-4 11-2v17c-4-2-8-1-11 2-3-3-7-4-11-2V12Z" stroke="#c9a75d" stroke-width="1.8" stroke-linejoin="round"/><path d="M20 14v17" stroke="#c9a75d" stroke-width="1.5"/></svg>' },
+    { id: 'cervantes', name: 'Cervantes', bg: '#4a1820', svg: '<svg viewBox="0 0 40 40" fill="none"><path d="M28 9c-6 2-12 8-15 16l-2 6 6-2c8-3 14-9 16-15-2-2-3-3-5-5Z" stroke="#c9a75d" stroke-width="1.7" stroke-linejoin="round"/><path d="M13 27l11-11" stroke="#c9a75d" stroke-width="1.4" stroke-linecap="round"/></svg>' },
+    { id: 'shakespeare', name: 'Shakespeare', bg: '#16233b', svg: '<svg viewBox="0 0 40 40" fill="none"><path d="M10 27h20l2-11-6 4-6-8-6 8-6-4 2 11Z" stroke="#c9a75d" stroke-width="1.7" stroke-linejoin="round"/><path d="M11 31h18" stroke="#c9a75d" stroke-width="1.7" stroke-linecap="round"/></svg>' },
+    { id: 'shelley', name: 'Mary Shelley', bg: '#2c2238', svg: '<svg viewBox="0 0 40 40" fill="none"><path d="M22 8 12 22h8l-2 10 10-14h-8l2-10Z" stroke="#c9a75d" stroke-width="1.7" stroke-linejoin="round"/></svg>' },
+    { id: 'austen', name: 'Jane Austen', bg: '#4f3615', svg: '<svg viewBox="0 0 40 40" fill="none"><rect x="11" y="13" width="18" height="14" rx="2" stroke="#c9a75d" stroke-width="1.7"/><path d="m12 14 8 7 8-7" stroke="#c9a75d" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>' },
+    { id: 'dostoyevski', name: 'Dostoyevski', bg: '#1b2632', svg: '<svg viewBox="0 0 40 40" fill="none"><path d="M25 11a9 9 0 1 0 4 15 7.5 7.5 0 0 1-4-15Z" stroke="#c9a75d" stroke-width="1.7" stroke-linejoin="round"/><circle cx="28" cy="13" r="1.3" fill="#c9a75d"/></svg>' },
+    { id: 'camus', name: 'Albert Camus', bg: '#2f3a2a', svg: '<svg viewBox="0 0 40 40" fill="none"><circle cx="20" cy="20" r="6" stroke="#c9a75d" stroke-width="1.7"/><path d="M20 8v3M20 29v3M8 20h3M29 20h3M11.5 11.5l2.2 2.2M26.3 26.3l2.2 2.2M28.5 11.5l-2.2 2.2M13.7 26.3l-2.2 2.2" stroke="#c9a75d" stroke-width="1.5" stroke-linecap="round"/></svg>' },
+    { id: 'buho', name: 'Nocturno', bg: '#161015', svg: '<svg viewBox="0 0 40 40" fill="none"><path d="M12 16c0-4 3.5-7 8-7s8 3 8 7v7c0 4.5-3.5 8-8 8s-8-3.5-8-8v-7Z" stroke="#c9a75d" stroke-width="1.7"/><circle cx="16.5" cy="17" r="2.2" stroke="#c9a75d" stroke-width="1.5"/><circle cx="23.5" cy="17" r="2.2" stroke="#c9a75d" stroke-width="1.5"/><path d="m18.5 21 1.5 2 1.5-2" stroke="#c9a75d" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>' },
+  ]
+  const getAvatarId = () => { try { const v = localStorage.getItem(AVATAR); return AVATARS.some(a => a.id === v) ? v : 'exlibris' } catch { return 'exlibris' } }
+  const setAvatarId = id => { try { localStorage.setItem(AVATAR, id); window.dispatchEvent(new Event('biblioteca:local-change')) } catch {} }
+  let pickerOpen = false
+
+  const readerCard = el('section', 'reader-card')
   const status = el('p', 'bookcase-status'); status.setAttribute('role', 'status')
   const resume = el('section', 'bookcase-resume'); resume.hidden = true
-  const shelves = el('div', 'bookcase-shelves')
   const empty = el('div', 'library-empty')
   empty.hidden = true
   empty.append(el('h2', null, 'Una estantería por llenar.'), el('p', null, 'Abre una ficha y pulsa «Guardar libro», o empieza a leer uno online: aparecerá aquí.'))
   const explore = el('a', 'button', 'Explorar libros ↗'); explore.href = '/libros-pdf-gratis/'; empty.append(explore)
+  const shelves = el('div', 'bookcase-shelves')
+  const badges = el('section', 'bookcase-badges')
   const suggest = el('section', 'bookcase-suggest'); suggest.hidden = true
-  mount.replaceChildren(status, resume, empty, shelves, suggest)
+  mount.replaceChildren(readerCard, status, resume, empty, shelves, badges, suggest)
 
   const render = () => {
     const list = entries()
     const counts = { leyendo: 0, quiero: 0, leido: 0 }
     for (const e of list) counts[e.state]++
-    status.textContent = list.length
+    const summaryText = list.length
       ? `${counts.leyendo} leyendo · ${counts.quiero} por leer · ${counts.leido} ${counts.leido === 1 ? 'leído' : 'leídos'}`
-      : ''
+      : 'Aún no tienes libros en tu estantería'
+    status.textContent = list.length ? summaryText : ''
     empty.hidden = list.length > 0
+
+    // Carné de lector + selector de avatar literario.
+    const avatar = AVATARS.find(a => a.id === getAvatarId()) || AVATARS[0]
+    const rank = counts.leido >= 3 ? 'Gran lector' : list.length >= 5 ? 'Coleccionista literario' : list.length >= 1 ? 'Lector habitual' : 'Lector curioso'
+    readerCard.replaceChildren()
+    const cardHead = el('div', 'reader-card-head')
+    const avatarWrap = el('div', 'reader-avatar'); avatarWrap.style.background = avatar.bg; avatarWrap.innerHTML = avatar.svg
+    const cardInfo = el('div', 'reader-card-info')
+    cardInfo.append(el('p', 'eyebrow', `${rank} · ${avatar.name}`), el('p', 'reader-card-summary', summaryText))
+    const togglePicker = el('button', 'reader-avatar-btn', pickerOpen ? 'Cerrar avatares' : 'Elegir avatar')
+    togglePicker.type = 'button'; togglePicker.setAttribute('aria-expanded', String(pickerOpen))
+    togglePicker.addEventListener('click', () => { pickerOpen = !pickerOpen; render() })
+    cardHead.append(avatarWrap, cardInfo, togglePicker)
+    readerCard.append(cardHead)
+    if (pickerOpen) {
+      const picker = el('div', 'avatar-picker'); picker.setAttribute('role', 'group'); picker.setAttribute('aria-label', 'Elige tu avatar literario')
+      for (const item of AVATARS) {
+        const btn = el('button', 'avatar-option'); btn.type = 'button'
+        btn.setAttribute('aria-pressed', String(item.id === avatar.id))
+        const icon = el('span', 'avatar-option-icon'); icon.style.background = item.bg; icon.innerHTML = item.svg
+        btn.append(icon, el('span', null, item.name))
+        btn.addEventListener('click', () => { setAvatarId(item.id); pickerOpen = false; render() })
+        picker.append(btn)
+      }
+      readerCard.append(picker)
+    }
 
     // Continuar leyendo: el último libro abierto en el lector.
     const last = list.filter(e => e.state === 'leyendo' && e.mark && ROUTE.test(e.mark.route || '')).sort((a, b) => b.updated - a.updated)[0]
@@ -206,6 +251,32 @@
       section.append(head, row)
       shelves.append(section)
     }
+
+    // Vitrina de sellos y logros de lectura.
+    const routeSteps = load(ROUTE_INTRO, [])
+    const completedRoute = Array.isArray(routeSteps) && routeSteps.length >= 5
+    const achievements = [
+      { title: 'Primer volumen', desc: 'Guarda tu primer libro en la estantería', done: list.length >= 1, meta: `${Math.min(list.length, 1)}/1` },
+      { title: 'Lectura en marcha', desc: 'Supera el 10 % de una obra online', done: list.some(e => e.progress >= 0.1), meta: list.some(e => e.progress >= 0.1) ? 'Conseguido' : 'En curso' },
+      { title: 'Primera obra terminada', desc: 'Marca un libro como leído o complétalo', done: counts.leido >= 1, meta: `${Math.min(counts.leido, 1)}/1` },
+      { title: 'Estantería propia', desc: 'Reúne 5 libros en tu biblioteca', done: list.length >= 5, meta: `${Math.min(list.length, 5)}/5` },
+      { title: 'Gran lector', desc: 'Termina 3 obras de tu biblioteca', done: counts.leido >= 3, meta: `${Math.min(counts.leido, 3)}/3` },
+      { title: 'Explorador de rutas', desc: 'Completa una ruta de lectura guiada', done: completedRoute, meta: `${Array.isArray(routeSteps) ? Math.min(routeSteps.length, 5) : 0}/5` },
+    ]
+    const unlocked = achievements.filter(a => a.done).length
+    badges.replaceChildren()
+    const badgesHead = el('header')
+    badgesHead.append(el('h2', null, 'Sellos de lectura'), el('span', 'count', `${unlocked} de ${achievements.length} conseguidos`))
+    const badgesGrid = el('ul', 'badges-grid')
+    for (const a of achievements) {
+      const li = el('li', a.done ? 'badge-card is-unlocked' : 'badge-card')
+      const seal = el('span', 'badge-seal', a.done ? '✦' : '○'); seal.setAttribute('aria-hidden', 'true')
+      const body = el('div', 'badge-body')
+      body.append(el('strong', null, a.title), el('p', null, a.desc))
+      li.append(seal, body, el('span', 'badge-meta', a.meta))
+      badgesGrid.append(li)
+    }
+    badges.append(badgesHead, badgesGrid)
 
     // Sugerencias para llenar la estantería: lecturas online que aún no están en ella.
     suggest.replaceChildren()

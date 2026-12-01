@@ -10,6 +10,7 @@
     marks: 'biblioteca.lectura.v1',
     states: 'biblioteca.estados.v1',
     routeIntro: 'biblioteca.route.intro-filosofia.v1',
+    avatar: 'biblioteca.avatar.v1',
   };
   const ROUTE_RE = /^\/[\w%\-/.]+\/$/;
   const VALID_STATES = new Set(['leyendo', 'quiero', 'leido']);
@@ -39,7 +40,14 @@
     const intro = Array.isArray(introRaw)
       ? [...new Set(introRaw.filter(n => Number.isInteger(n) && n >= 0))].sort((a, b) => a - b)
       : [];
-    return { saved_books: saved, reading_marks: marks, book_states: states, reading_routes: { 'intro-filosofia': intro } };
+    let avatar = '';
+    try { avatar = localStorage.getItem(KEYS.avatar) || ''; } catch {}
+    return {
+      saved_books: saved,
+      reading_marks: marks,
+      book_states: states,
+      reading_routes: { 'intro-filosofia': intro, ...(avatar ? { _avatar: avatar } : {}) },
+    };
   };
 
   const writeLocal = (snapshot) => {
@@ -49,6 +57,9 @@
       localStorage.setItem(KEYS.states, JSON.stringify(snapshot.book_states || {}));
       const intro = snapshot.reading_routes?.['intro-filosofia'];
       if (Array.isArray(intro)) localStorage.setItem(KEYS.routeIntro, JSON.stringify(intro));
+      if (typeof snapshot.reading_routes?._avatar === 'string' && snapshot.reading_routes._avatar) {
+        localStorage.setItem(KEYS.avatar, snapshot.reading_routes._avatar);
+      }
       window.dispatchEvent(new Event('biblioteca:synced'));
     } catch {}
   };
@@ -74,8 +85,14 @@
     const remoteIntro = Array.isArray(remote?.reading_routes?.['intro-filosofia']) ? remote.reading_routes['intro-filosofia'] : [];
     const localIntro = Array.isArray(local.reading_routes?.['intro-filosofia']) ? local.reading_routes['intro-filosofia'] : [];
     const intro = [...new Set([...remoteIntro, ...localIntro])].filter(n => Number.isInteger(n) && n >= 0).sort((a, b) => a - b);
+    const avatar = local.reading_routes?._avatar || remote?.reading_routes?._avatar || '';
 
-    return { saved_books: saved, reading_marks: marks, book_states: states, reading_routes: { 'intro-filosofia': intro } };
+    return {
+      saved_books: saved,
+      reading_marks: marks,
+      book_states: states,
+      reading_routes: { 'intro-filosofia': intro, ...(avatar ? { _avatar: avatar } : {}) },
+    };
   };
 
   if (!cfg.url || !cfg.anonKey) {

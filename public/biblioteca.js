@@ -714,3 +714,20 @@ if(document.querySelector('.reader-v2')){
   });
   loadScript('/supabase-config.js').then(() => loadScript('/sync-biblioteca.js')).catch(() => {});
 })();
+
+// Muestra en la cabecera cuántos libros tiene el lector en «Mi biblioteca».
+(() => {
+  const link = document.querySelector('.header-tools .personal-link');
+  if (!link) return;
+  const updateCount = () => {
+    try {
+      const saved = JSON.parse(localStorage.getItem('biblioteca.saved-books.v1') || '[]');
+      const n = Array.isArray(saved) ? new Set(saved).size : 0;
+      link.textContent = n > 0 ? `Mi biblioteca · ${n}` : 'Mi biblioteca';
+    } catch {}
+  };
+  addEventListener('storage', updateCount);
+  addEventListener('biblioteca:local-change', updateCount);
+  addEventListener('biblioteca:synced', updateCount);
+  updateCount();
+})();

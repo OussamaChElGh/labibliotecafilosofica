@@ -30,6 +30,41 @@
       "permanent": true
     },
     {
+      "source": "/:path+/page/:n/",
+      "destination": "/:path+/",
+      "permanent": true
+    },
+    {
+      "source": "/categorias/:path*",
+      "destination": "/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/2020/02/06/immanuel-kant-respuesta-a-la-pregunta-que-es-la-ilustracion-1784/",
+      "destination": "/kant-respuesta-a-que-es-la-ilustracion/",
+      "permanent": true
+    },
+    {
+      "source": "/2020/08/coleccion-descubrir-la-filosofia.html",
+      "destination": "/coleccion-descubrir-la-filosofia-en-pdf/",
+      "permanent": true
+    },
+    {
+      "source": "/kant-que-es-la-ilustracion/",
+      "destination": "/kant-respuesta-a-que-es-la-ilustracion/",
+      "permanent": true
+    },
+    {
+      "source": "/:year(\\d{4})/:month(\\d{2})/:day(\\d{2})/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/:year(\\d{4})/:month(\\d{2})/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
       "source": "/:slug/feed/",
       "destination": "/:slug/",
       "permanent": true

@@ -602,6 +602,52 @@ def tag_amazon(document):
 # el lector responda al mensaje; fuera de esa zona Google no muestra mensaje.
 ADSENSE_CLIENT = "ca-pub-6008420349068161"
 GOOGLE_TAG = "GT-TQTF54L"
+
+AD_TEMPLATE = (
+    '<aside class="ad-slot ad-slot--{kind}" aria-label="Publicidad"><p class="ad-slot-label">Publicidad</p>'
+    f'<ins class="adsbygoogle" style="{{style}}" data-ad-client="{ADSENSE_CLIENT}" data-ad-slot="{{slot}}" '
+    '{attrs}></ins><script>(adsbygoogle=window.adsbygoogle||[]).push({{}});</script></aside>'
+)
+AD_TOP = AD_TEMPLATE.format(kind="top", style="display:block", slot="4644817436",
+                            attrs='data-ad-format="horizontal" data-full-width-responsive="true"')
+AD_MIDDLE = AD_TEMPLATE.format(kind="article", style="display:block;text-align:center", slot="7374922556",
+                               attrs='data-ad-layout="in-article" data-ad-format="fluid"')
+AD_BOX = AD_TEMPLATE.format(kind="box", style="display:block", slot="6569903387",
+                            attrs='data-ad-format="auto" data-full-width-responsive="true"')
+
+NO_ADS_ROUTES = {
+    "/", "/404/", "/biblioteca/", "/mi-biblioteca/", "/acerca-de-labibliotecafilosofica/",
+    "/politica-de-privacidad/", "/aviso-legal/", "/leer/", "/resumenes/", "/frases/",
+    "/colecciones/", "/articulos/", "/biografias/", "/estoicismo/", "/historia/",
+    "/obras-completas/", "/libros-pdf-gratis/", "/descargar-online-pdf/", "/libros-gratis-en-online/",
+}
+NO_ADS_PREFIXES = ("/leer/", "/diseno-v0/", "/tag/", "/categoria/", "/libros-pdf-gratis/", "/rutas/", "/frases/")
+
+
+def add_ad_slots(document, route):
+    """Completa los bloques manuales de AdSense en artículos y fichas (máx. 3 bloques por página)."""
+    if (route in NO_ADS_ROUTES or any(route.startswith(p) for p in NO_ADS_PREFIXES)
+            or '<div class="entry"' not in document or "<article" not in document
+            or re.search(r'<meta name="robots" content="[^"]*noindex', document)):
+        return document
+    entry_at = document.index('<div class="entry"')
+    if 'class="ad-slot' not in document[:entry_at] and 'data-ad-slot=' not in document[:entry_at]:
+        document = document[:entry_at] + AD_TOP + document[entry_at:]
+    if 'data-ad-slot="7374922556"' not in document:
+        entry_at = document.index('<div class="entry"')
+        body_end = min([i for i in (document.find(m, entry_at) for m in END_MARKERS) if i > 0]
+                       or [document.find("</article>", entry_at)])
+        paragraphs = [m.end() for m in re.finditer(r"</p>", document[entry_at:body_end])]
+        if len(paragraphs) >= 4:
+            at = entry_at + paragraphs[2]
+            document = document[:at] + AD_MIDDLE + document[at:]
+    slots = len(re.findall(r'data-ad-slot="', document))
+    if 'data-ad-slot="6569903387"' not in document and slots < 3:
+        for marker in ('<div class="terms">', '<section class="related">', '</article></main>'):
+            if marker in document:
+                document = document.replace(marker, AD_BOX + marker, 1)
+                break
+    return document
 CONSENT_REGIONS = ("AT BE BG HR CY CZ DK EE FI FR DE GR HU IS IE IT LV LI LT LU MT NL NO PL PT RO SK SI ES SE "
                    "GB CH").split()
 GOOGLE_HEAD = (
@@ -1155,7 +1201,7 @@ def main():
             document = render_related(document, suggestions(route, entries, frequency), entries)
         document = add_guide_link(add_paper_box(add_affiliate(seo_head(tag_amazon(document), route))), route, guides)
         # Mismo orden que en las páginas ya publicadas: Google, iconos y verificación de Search Console.
-        document = add_pinterest_verification(add_rich_pin_meta(add_site_verification(add_icons(add_google_tags(document)))))
+        document = add_ad_slots(add_pinterest_verification(add_rich_pin_meta(add_site_verification(add_icons(add_google_tags(document))))), route)
         document = add_reading_links(replace_nav(document, menu), route, reading)
         if route in categories:
             document = category_extra(document, categories[route], authors)
@@ -1171,5 +1217,21 @@ def main():
     print(f"{changed} páginas pulidas · {book_catalog(pages)} libros en catalogo-libros.json · {rebuild_sitemap(pages)} URL en sitemap.xml")
 
 
+def apply_ads_only():
+    """Añade solo los bloques de AdSense que falten sin reescribir el resto del HTML."""
+    changed = 0
+    for page in sorted(OUTPUT.rglob("index.html")):
+        original = page.read_text(encoding="utf-8")
+        result = add_ad_slots(original, route_of(page))
+        if result != original:
+            page.write_text(result, encoding="utf-8")
+            changed += 1
+    print(f"{changed} páginas actualizadas con bloques de AdSense")
+
+
 if __name__ == "__main__":
-    main()
+    import sys
+    if "--solo-anuncios" in sys.argv:
+        apply_ads_only()
+    else:
+        main()

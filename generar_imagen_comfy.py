@@ -61,6 +61,21 @@ INGLES_IMAGES = [
     ),
 ]
 
+INGLES_INTERIORES = [
+    ("public/editorial-images/ingles/int-pilar-1.jpg", "Golden hour view of Tower Bridge over the River Thames in London, warm amber reflections on calm water, classic sailboats, atmospheric editorial photography, no text or signs."),
+    ("public/editorial-images/ingles/int-pilar-2.jpg", "Sunlit wooden bench beneath golden autumn trees in Hyde Park London, a warm wool scarf, porcelain coffee cup, and a closed leather notebook resting beside fallen leaves, peaceful reading mood, no text."),
+    ("public/editorial-images/ingles/int-niveles-1.jpg", "Grand circular reading room inspired by the British Museum library with domed ceiling, soft natural light, curved oak desks and warm brass reading lamps, architectural photography, no text."),
+    ("public/editorial-images/ingles/int-niveles-2.jpg", "Picturesque Cotswolds honey-stone cottage garden in England with climbing roses, stone pathway, and a rustic wooden garden table with tea service in morning light, no text."),
+    ("public/editorial-images/ingles/int-faciles-1.jpg", "Quiet morning punt boat gliding along the River Cam behind historic Cambridge stone bridges and willow trees in soft golden mist, serene English pastoral scene, no text."),
+    ("public/editorial-images/ingles/int-faciles-2.jpg", "Minimalist sunlit breakfast nook by a Georgian sash window overlooking a leafy London square, ceramic mug of tea, croissant, and tortoiseshell glasses on pale oak, no text."),
+    ("public/editorial-images/ingles/int-b1b2-1.jpg", "Dramatic view of Edinburgh Old Town stone rooftops and historic spire in misty twilight, warm glowing windows, atmospheric British literary mystery mood, no text or signs."),
+    ("public/editorial-images/ingles/int-b1b2-2.jpg", "Cozy classic armchair beside a crackling stone fireplace in an English country house library, tartan throw blanket, warm lamp light, rain on windowpanes outside, no text."),
+    ("public/editorial-images/ingles/int-vocab-1.jpg", "Sunlit Central Park New York stone bridge and autumn trees reflected in calm lake water with classic Manhattan skyline silhouettes softly glowing in the distance, editorial illustration, no text."),
+    ("public/editorial-images/ingles/int-vocab-2.jpg", "Flat-lay on warm cream linen of an open blank cream sketchbook, brass fountain pen, pressed oak leaf, and vintage brass compass in soft morning light, completely blank pages, no text."),
+    ("public/editorial-images/ingles/int-reading-1.jpg", "Historic ivy-covered red-brick New England university library courtyard in crisp autumn sunlight, stone walkway and warm afternoon shadows, serene academic atmosphere, no text."),
+    ("public/editorial-images/ingles/int-reading-2.jpg", "Dramatic white chalk cliffs of Dover meeting the deep teal English Channel under golden-hour clouds, wild coastal grass in foreground, cinematic landscape photography, no text."),
+]
+
 
 def build_workflow(prompt: str, width: int, height: int, seed: int, steps: int = 4) -> dict:
     return {
@@ -121,6 +136,7 @@ def generate(prompt: str, out_path: Path, width: int = 1200, height: int = 800, 
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--cluster-ingles", action="store_true")
+    parser.add_argument("--ingles-interiores", action="store_true")
     parser.add_argument("--only", type=str, help="Lista separada por comas de subcadenas de archivo")
     parser.add_argument("--prompt", type=str)
     parser.add_argument("--out", type=Path)
@@ -128,12 +144,13 @@ def main():
     parser.add_argument("--height", type=int, default=800)
     args = parser.parse_args()
 
-    if args.cluster_ingles:
+    if args.cluster_ingles or args.ingles_interiores:
+        source = INGLES_INTERIORES if args.ingles_interiores else INGLES_IMAGES
         filters = [s.strip() for s in args.only.split(",")] if args.only else None
-        for rel, prompt in INGLES_IMAGES:
+        for rel, prompt in source:
             if filters and not any(f in rel for f in filters):
                 continue
-            generate(prompt, Path(rel), width=args.width, height=args.height)
+            generate(prompt, Path(rel), width=args.width, height=args.height, steps=4)
     elif args.prompt and args.out:
         generate(args.prompt, args.out, width=args.width, height=args.height)
     else:

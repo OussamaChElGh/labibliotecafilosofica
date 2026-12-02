@@ -1,9 +1,19 @@
 :root {
   /* Colors */
   --color-fable-forest: #064c37;
+  --forest-deep: #083024;
+  --forest: #064c37;
   --color-storybook-sky: #43a1d7;
+  --sky: #43a1d7;
   --color-paper-cream: #f7f4ee;
+  --paper: #f7f4ee;
+  --paper-warm: #faf8f3;
+  --paper-muted: #d6e6de;
   --color-ink: #161015;
+  --ink: #161015;
+  --muted: #4a4348;
+  --rule: #d8d3ca;
+  --gold: #c9a75d;
   --color-charcoal-plum: #292229;
   --color-graphite: #3f383d;
   --color-char: #070607;

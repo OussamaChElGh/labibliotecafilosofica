@@ -9,15 +9,15 @@
 .folio-site .nav-panel{color:#161015}
 .folio-site .header-search{background:#f7f4ee;color:#161015!important;border-radius:6px;padding:12px 16px}
 .folio-site .header-tools{gap:22px}
-.folio-hero{position:relative;isolation:isolate;background:#083024;color:#f7f4ee;min-height:720px;height:calc(100svh - 96px);max-height:1100px;overflow:hidden}
+.folio-hero{position:relative;isolation:isolate;background:#083024;color:#f7f4ee;min-height:max(760px,calc(100svh - 96px));padding-bottom:92px;overflow:hidden}
 .folio-heading{position:relative;z-index:1;padding:24px 24px 0;text-align:center}
-.folio-kicker{font-size:10px;letter-spacing:.22em;color:#b5afa5;margin:0 0 14px}
+.folio-kicker{font-size:11px;letter-spacing:.18em;color:var(--paper-muted,#ded9cf);margin:0 0 14px}
 .folio-heading h1{font-family:var(--folio-serif);font-weight:400;letter-spacing:-.045em;line-height:.82;margin:0}
 .folio-heading h1>span{display:block;font-size:clamp(80px,15.3vw,245px);white-space:nowrap}
 .folio-heading h1 em{display:block;font-family:var(--folio-serif);font-style:normal;font-size:clamp(32px,5.1vw,82px);letter-spacing:-.025em;margin-top:12px}
 .folio-intro{position:relative;z-index:5;display:flex;align-items:center;justify-content:center;gap:36px;margin-top:28px;text-align:left;width:fit-content;margin-inline:auto}
 .folio-intro p{font-size:16px;letter-spacing:-.025em;line-height:1.5}
-.folio-intro small{display:block;font-size:12px;color:#b5afa5;margin-top:2px}
+.folio-intro small{display:block;font-size:13px;color:var(--paper-muted,#ded9cf);margin-top:2px}
 .folio-cta{position:relative;background:#f7f4ee;color:#161015;border:1px solid #f7f4ee;border-radius:6px;display:flex;align-items:center;gap:30px;padding:14px 18px;font-size:12px;font-weight:500;min-height:48px;transition:transform .2s,background .2s}
 .folio-cta:hover{transform:translateY(-2px);background:white}
 .folio-cta span{font-size:20px}
@@ -25,33 +25,33 @@
 .folio-stage canvas{width:100%;height:100%;display:block}
 .folio-heading:has(.folio-cta:hover){z-index:3}
 .folio-intro{pointer-events:auto}
-.folio-bottom{position:absolute;bottom:0;left:0;right:0;padding:16px 48px;background:#083024;display:flex;align-items:center;justify-content:space-between;gap:24px;z-index:5;font-size:11px;letter-spacing:0}
-.folio-route{border-bottom:1px solid #666;padding:12px 0;display:flex;gap:32px}
-.folio-scroll{display:flex;gap:20px;align-items:center;padding:12px 0}
+.folio-bottom{position:absolute;bottom:0;left:0;right:0;padding:16px 48px;background:var(--forest-deep,#083024);display:flex;align-items:center;justify-content:space-between;gap:24px;z-index:5;font-size:12px;letter-spacing:0}
+.folio-route{border-bottom:1px solid rgba(247,244,238,.38);padding:12px 0;min-height:44px;display:flex;align-items:center;gap:32px}
+.folio-scroll{display:flex;gap:20px;align-items:center;min-height:44px;padding:12px 0}
 .folio-scroll span{font-size:20px}
-.folio-pause{color:#bbb;background:transparent;border:1px solid #444;border-radius:30px;padding:10px 16px;min-height:44px;font-size:10px}
+.folio-pause{color:var(--paper-muted,#ded9cf);background:transparent;border:1px solid #5a7268;border-radius:30px;padding:10px 16px;min-height:44px;font-size:11px}
 .folio-selection{max-width:35%;line-height:1.5}
-.folio-selection>span{display:block;font-size:9px;color:#aaa;text-transform:uppercase;letter-spacing:.15em}
+.folio-selection>span{display:block;font-size:11px;color:var(--paper-muted,#ded9cf);text-transform:uppercase;letter-spacing:.12em}
 .folio-selection a{display:block;font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding-top:3px}
-.folio-selection small{color:#bbb}
-.folio-shelf{position:relative;z-index:3;margin:45px 0 80px;padding:10px 48px;overflow-x:auto;scrollbar-width:thin;scrollbar-color:#6b655c #000}
+.folio-selection small{color:var(--paper-muted,#ded9cf)}
+.folio-shelf{position:relative;z-index:3;margin:45px 0 80px;padding:10px 48px;overflow-x:auto;scrollbar-width:thin;scrollbar-color:#c9a75d #083024}
 .folio-shelf ul{list-style:none;display:flex;gap:26px;margin:0;padding:0 0 12px;scroll-snap-type:x mandatory}
 .folio-shelf li{flex:0 0 150px;scroll-snap-align:start}
 .folio-shelf a{display:block;padding:3px}
 .folio-shelf img{width:150px;height:225px;object-fit:contain;box-shadow:7px 4px 0 #38352d;transition:transform .3s}
 .folio-shelf a:hover img{transform:translateY(-8px) rotate(-2deg)}
 .folio-shelf span{display:block;font-size:12px;margin-top:15px;line-height:1.4}
-.folio-shelf small{font-size:10px;color:#aaa;line-height:1.4;display:block;margin-top:4px}
+.folio-shelf small{font-size:11px;color:var(--paper-muted,#ded9cf);line-height:1.4;display:block;margin-top:4px}
 .folio-hero.is-3d .folio-shelf:not(:focus-within){position:absolute;width:1px;height:1px;padding:0;clip-path:inset(50%);overflow:hidden}
 .folio-hero.is-3d .folio-shelf:focus-within{position:absolute;left:0;right:0;bottom:70px;background:#000e;margin:0;padding-block:20px;z-index:6}
 .folio-discover{padding:64px 48px 48px;max-width:1440px;margin:auto;display:grid;grid-template-columns:1fr 1fr;column-gap:64px;align-items:end}
-.folio-discover .eyebrow{font-size:10px;letter-spacing:.12em;margin-bottom:12px}
+.folio-discover .eyebrow{font-size:11px;letter-spacing:.12em;margin-bottom:12px}
 .folio-discover h2{font-family:var(--folio-serif);font-size:clamp(36px,4vw,60px);letter-spacing:-.03em}
 .folio-discover form{display:flex;border-bottom:1px solid #161015;padding-bottom:12px;gap:12px}
 .folio-discover input{background:transparent;border:0;min-width:0;width:100%;font-size:15px;padding:12px 0;border-radius:0}
 .folio-discover button{border:0;background:#064c37;color:#f7f4ee;flex:0 0 48px;height:48px;border-radius:50%;font-size:24px}
-.folio-discover nav{grid-column:1/-1;display:flex;gap:32px;border-bottom:1px solid #d9d4cb;padding:36px 0 24px;margin-top:16px;flex-wrap:wrap;font-size:12px}
-.folio-discover nav a{padding:8px 0}
+.folio-discover nav{grid-column:1/-1;display:flex;gap:32px;border-bottom:1px solid #d9d4cb;padding:36px 0 24px;margin-top:16px;flex-wrap:wrap;font-size:13px}
+.folio-discover nav a{min-height:44px;display:inline-flex;align-items:center;padding:8px 0}
 .folio-discover nav a:hover{text-decoration:underline;text-underline-offset:5px}
 .folio-home .journal{padding-top:24px}
 .folio-home .journal h2{font-family:var(--folio-serif);font-size:clamp(38px,4vw,60px)}

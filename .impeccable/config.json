@@ -1,0 +1,14 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "overused-font",
+        "value": "inter",
+        "createdAt": "2026-12-02T00:05:39.257Z",
+        "reason": "Existing brand UI font in design/tokens.json and DESIGN.md paired with Caslon Display"
+      }
+    ]
+  }
+}

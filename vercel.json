@@ -25,6 +25,11 @@
       "permanent": true
     },
     {
+      "source": "/rutas/aprender-idiomas-leyendo/",
+      "destination": "/rutas/aprender-ingles-leyendo/",
+      "permanent": true
+    },
+    {
       "source": "/page/:n/",
       "destination": "/",
       "permanent": true

@@ -190,7 +190,7 @@ def main():
             document = pulir.render_related(document, pulir.suggestions(route, entries, frequency), entries)
         document = pulir.add_guide_link(pulir.add_paper_box(pulir.add_affiliate(pulir.seo_head(pulir.tag_amazon(document), route))), route, guides)
         document = pulir.add_pinterest_verification(pulir.add_rich_pin_meta(pulir.add_site_verification(
-            pulir.add_icons(pulir.add_google_tags(pulir.add_ezoic_tags(document))))))
+            pulir.add_icons(pulir.add_google_tags(document)))))
         document = pulir.add_reading_links(pulir.replace_nav(document, menu), route, reading)
         document = pulir.link_author(document, author_routes)
         document = pulir.external_links(pulir.drop_competitor_links(pulir.cover_alts(

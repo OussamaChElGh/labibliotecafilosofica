@@ -705,6 +705,21 @@ def add_site_verification(document):
     return document.replace("</head>", SITE_VERIFICATION + "</head>", 1)
 
 
+EZOIC_HEAD = (
+    '<script data-cfasync="false" src="https://cmp.gatekeeperconsent.com/min.js"></script>'
+    '<script data-cfasync="false" src="https://the.gatekeeperconsent.com/cmp.min.js"></script>'
+    '<script async src="//www.ezojs.com/ezoic/sa.min.js"></script>'
+    '<script>window.ezstandalone=window.ezstandalone||{};ezstandalone.cmd=ezstandalone.cmd||[];</script>'
+    '<script src="//ezoicanalytics.com/analytics.js"></script>'
+)
+
+
+def add_ezoic_tags(document):
+    if "ezojs.com/ezoic/sa.min.js" in document or "<head>" not in document:
+        return document
+    return document.replace("<head>", "<head>" + EZOIC_HEAD, 1)
+
+
 def add_google_tags(document):
     if "pagead/js/adsbygoogle.js" in document or "</head>" not in document:
         return document
@@ -1201,7 +1216,7 @@ def main():
             document = render_related(document, suggestions(route, entries, frequency), entries)
         document = add_guide_link(add_paper_box(add_affiliate(seo_head(tag_amazon(document), route))), route, guides)
         # Mismo orden que en las páginas ya publicadas: Google, iconos y verificación de Search Console.
-        document = add_ad_slots(add_pinterest_verification(add_rich_pin_meta(add_site_verification(add_icons(add_google_tags(document))))), route)
+        document = add_ad_slots(add_pinterest_verification(add_rich_pin_meta(add_site_verification(add_icons(add_google_tags(add_ezoic_tags(document)))))), route)
         document = add_reading_links(replace_nav(document, menu), route, reading)
         if route in categories:
             document = category_extra(document, categories[route], authors)
@@ -1229,9 +1244,23 @@ def apply_ads_only():
     print(f"{changed} páginas actualizadas con bloques de AdSense")
 
 
+def apply_ezoic_only():
+    """Añade solo los scripts de cabecera de Ezoic sin reescribir el resto del HTML."""
+    changed = 0
+    for page in sorted(OUTPUT.rglob("*.html")):
+        original = page.read_text(encoding="utf-8")
+        result = add_ezoic_tags(original)
+        if result != original:
+            page.write_text(result, encoding="utf-8")
+            changed += 1
+    print(f"{changed} páginas actualizadas con scripts de Ezoic")
+
+
 if __name__ == "__main__":
     import sys
     if "--solo-anuncios" in sys.argv:
         apply_ads_only()
+    elif "--solo-ezoic" in sys.argv:
+        apply_ezoic_only()
     else:
         main()

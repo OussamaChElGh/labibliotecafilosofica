@@ -214,7 +214,7 @@ def build(serie, libros, template_main_start, fecha):
             f'<p class="series-week-time">{len(week_books)} libros · ≈ {week_time} de lectura</p>'
             f'<p>{week["intro"]}</p><ol class="series-books" start="{numbers[week_books[0]["route"]]}">{items}</ol></section>')
         if i in (2, 4):
-            sections.append(AD_MIDDLE)
+            pass  # in-article retirado (limpiar_anuncios.py)
     for section in extra:
         body = time_table(books, numbers) if section.get("auto") == "tiempo" else section.get("html", "")
         intro = f'<p>{section["intro"]}</p>' if section.get("intro") else ""
@@ -247,7 +247,7 @@ def build(serie, libros, template_main_start, fecha):
         f'<aside class="quick-answer"><p class="eyebrow">Respuesta rápida</p><p>{serie["quick"]}</p></aside>'
         f'{intro}<details class="toc" open><summary>Índice de la serie</summary><ol>{toc}</ol></details>\n'
         + "\n".join(sections)
-        + f'\n<h2 id="preguntas">Preguntas frecuentes sobre libros cortos</h2>{faq}{AD_BOX}{paper}'
+        + f'\n<h2 id="preguntas">Preguntas frecuentes sobre libros cortos</h2>{faq}{paper}'
         f'<section class="related"><h2>Sigue explorando</h2><ul class="cards">{related}</ul></section>'
         f'<p class="reading-credit">Serie de lectura de {BRAND}.</p></div></article></main>')
 

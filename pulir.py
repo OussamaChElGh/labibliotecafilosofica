@@ -633,7 +633,7 @@ def add_ad_slots(document, route):
     entry_at = document.index('<div class="entry"')
     if 'class="ad-slot' not in document[:entry_at] and 'data-ad-slot=' not in document[:entry_at]:
         document = document[:entry_at] + AD_TOP + document[entry_at:]
-    if 'data-ad-slot="7374922556"' not in document:
+    if False:  # in-article retirado: 21 % de visibilidad (limpiar_anuncios.py)
         entry_at = document.index('<div class="entry"')
         body_end = min([i for i in (document.find(m, entry_at) for m in END_MARKERS) if i > 0]
                        or [document.find("</article>", entry_at)])
@@ -642,7 +642,7 @@ def add_ad_slots(document, route):
             at = entry_at + paragraphs[2]
             document = document[:at] + AD_MIDDLE + document[at:]
     slots = len(re.findall(r'data-ad-slot="', document))
-    if 'data-ad-slot="6569903387"' not in document and slots < 3:
+    if False:  # bloque final retirado: 18 % de visibilidad (limpiar_anuncios.py)
         for marker in ('<div class="terms">', '<section class="related">', '</article></main>'):
             if marker in document:
                 document = document.replace(marker, AD_BOX + marker, 1)

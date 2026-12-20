@@ -1,0 +1,185 @@
+{
+  "slug": "menexeno-platon",
+  "title": "Menéxeno",
+  "author": "Platón",
+  "author_route": "/libros-pdf-gratis/autores/platon/",
+  "book_route": "/menexeno-platon/",
+  "translator": "Patricio de Azcárate",
+  "edition": "Obras completas de Platón, tomo II. Madrid: Medina y Navarro, 1871",
+  "source_url": "",
+  "license": "Dominio público",
+  "license_url": "",
+  "speakers": {
+    "11": "Sócrates",
+    "12": "Menexenes",
+    "13": "Sócrates",
+    "14": "Menexenes",
+    "15": "Sócrates",
+    "16": "Menexenes",
+    "17": "Sócrates",
+    "18": "Menexenes",
+    "19": "Sócrates",
+    "20": "Menexenes",
+    "21": "Sócrates",
+    "22": "Menexenes",
+    "23": "Sócrates",
+    "24": "Menexenes",
+    "25": "Sócrates",
+    "26": "Menexenes",
+    "27": "Sócrates",
+    "28": "Menexenes",
+    "29": "Sócrates",
+    "30": "Menexenes",
+    "31": "Sócrates",
+    "32": "Menexenes",
+    "33": "Sócrates",
+    "34": "Menexenes",
+    "35": "Sócrates",
+    "52": "Menexenes",
+    "53": "Sócrates",
+    "54": "Menexenes",
+    "55": "Sócrates",
+    "56": "Menexenes",
+    "57": "Sócrates",
+    "58": "Menexenes",
+    "59": "Sócrates"
+  },
+  "chapters": [
+    {
+      "slug": "argumento",
+      "title": "Argumento",
+      "summary": "Azcárate presenta el Menéxeno como un discurso fúnebre enmarcado por dos breves conversaciones, resume sus dos partes (elogio de los muertos y exhortación a los vivos) y duda de que sea obra de Platón, aunque Aristóteles lo cite.",
+      "start": 0,
+      "end": 8
+    },
+    {
+      "slug": "parte-1",
+      "title": "Parte 1",
+      "summary": "Menéxeno vuelve del Consejo, que debe elegir al orador del funeral público. Sócrates se burla de estos discursos, que embelesan a los oyentes, y dice que podría pronunciar uno aprendido de Aspasia. Lo recita: alaba el nacimiento de los atenienses en su propia tierra, su gobierno y sus guerras, desde Eumolpo y las Amazonas hasta Maratón, Salamina y la guerra del Peloponeso, que Atenas solo perdió por sus propias discordias.",
+      "start": 9,
+      "end": 45
+    },
+    {
+      "slug": "parte-2",
+      "title": "Parte 2",
+      "summary": "El discurso sigue con la guerra civil y la reconciliación de los atenienses, y con las guerras en que Atenas defendió a otros griegos. Después hablan los muertos por boca del orador: piden a sus hijos que los superen en virtud y a sus padres que soporten la pérdida con serenidad, porque la ciudad cuidará de ellos. Menéxeno, admirado, pide a Sócrates que le cuente más discursos de Aspasia.",
+      "start": 46,
+      "end": 59
+    }
+  ],
+  "description": "Menéxeno de Platón: resumen, ideas principales y el libro completo para leer online gratis o descargar en PDF. Diálogo sobre la oratoria fúnebre y la historia de Atenas.",
+  "intro": "<p>El joven Menéxeno cuenta a Sócrates que el Consejo va a elegir al orador del discurso fúnebre por los caídos en la guerra. Sócrates se burla de esos discursos, que embriagan a los oyentes con elogios, y recita uno que dice haber aprendido de Aspasia, la compañera de Pericles.</p><p>Aquí puedes leer Menéxeno completo, dividido en partes. Se respeta la ortografía de la edición original.</p>",
+  "cover": {
+    "color": "ocre",
+    "number": 127
+  },
+  "ficha": {
+    "genero": "Diálogo",
+    "unidad": "partes",
+    "tema": "la oratoria fúnebre y la historia de Atenas",
+    "resumen": [
+      "El joven Menéxeno cuenta a Sócrates que el Consejo va a elegir al orador del discurso fúnebre por los caídos en la guerra. Sócrates se burla de esos discursos, que embriagan a los oyentes con elogios, y recita uno que dice haber aprendido de Aspasia, la compañera de Pericles.",
+      "El discurso elogia a Atenas, su origen, su régimen y sus guerras, y consuela a los padres e hijos de los muertos. Su tono es a la vez solemne y paródico, y menciona hechos posteriores a la muerte de Sócrates, un anacronismo deliberado."
+    ],
+    "personajes": [
+      [
+        "Sócrates",
+        "Recita un discurso fúnebre atribuido a Aspasia."
+      ],
+      [
+        "Menéxeno",
+        "Joven interesado por la política."
+      ]
+    ],
+    "ideas": [
+      "Parodia de la oratoria fúnebre ateniense.",
+      "El elogio de Atenas y de su historia.",
+      "La retórica que halaga en lugar de enseñar."
+    ],
+    "faq": [
+      [
+        "¿De qué trata el Menéxeno?",
+        "De un discurso fúnebre en honor de los atenienses caídos que Sócrates atribuye a Aspasia, a medio camino entre el homenaje y la parodia."
+      ],
+      [
+        "¿Con qué discurso se compara?",
+        "Con el discurso fúnebre de Pericles que recoge Tucídides."
+      ]
+    ],
+    "año": "c. 386 a. C."
+  },
+  "guide": {
+    "seo_title": "Menéxeno de Platón: resumen por partes, ideas y análisis",
+    "description": "Resumen de Menéxeno de Platón (3 partes): de qué trata, recorrido por partes, ideas clave, frases destacadas y lectura completa gratis.",
+    "short": "El joven Menéxeno cuenta a Sócrates que el Consejo va a elegir al orador del discurso fúnebre por los caídos en la guerra. Sócrates se burla de esos discursos, que embriagan a los oyentes con elogios, y recita uno que dice haber aprendido de Aspasia, la compañera de Pericles.",
+    "intro": "<p>El joven Menéxeno cuenta a Sócrates que el Consejo va a elegir al orador del discurso fúnebre por los caídos en la guerra. Sócrates se burla de esos discursos, que embriagan a los oyentes con elogios, y recita uno que dice haber aprendido de Aspasia, la compañera de Pericles.</p><p>El discurso elogia a Atenas, su origen, su régimen y sus guerras, y consuela a los padres e hijos de los muertos. Su tono es a la vez solemne y paródico, y menciona hechos posteriores a la muerte de Sócrates, un anacronismo deliberado.</p>",
+    "chapters": {
+      "argumento": "Azcárate presenta el Menéxeno como un discurso fúnebre enmarcado por dos breves conversaciones, resume sus dos partes (elogio de los muertos y exhortación a los vivos) y duda de que sea obra de Platón, aunque Aristóteles lo cite.",
+      "parte-1": "Menéxeno vuelve del Consejo, que debe elegir al orador del funeral público. Sócrates se burla de estos discursos, que embelesan a los oyentes, y dice que podría pronunciar uno aprendido de Aspasia. Lo recita: alaba el nacimiento de los atenienses en su propia tierra, su gobierno y sus guerras, desde Eumolpo y las Amazonas hasta Maratón, Salamina y la guerra del Peloponeso, que Atenas solo perdió por sus propias discordias.",
+      "parte-2": "El discurso sigue con la guerra civil y la reconciliación de los atenienses, y con las guerras en que Atenas defendió a otros griegos. Después hablan los muertos por boca del orador: piden a sus hijos que los superen en virtud y a sus padres que soporten la pérdida con serenidad, porque la ciudad cuidará de ellos. Menéxeno, admirado, pide a Sócrates que le cuente más discursos de Aspasia."
+    },
+    "characters": [
+      {
+        "name": "Sócrates",
+        "text": "Recita un discurso fúnebre atribuido a Aspasia."
+      },
+      {
+        "name": "Menéxeno",
+        "text": "Joven interesado por la política."
+      }
+    ],
+    "ideas": [
+      {
+        "title": "Ideas principales",
+        "text": "Parodia de la oratoria fúnebre ateniense. El elogio de Atenas y de su historia. La retórica que halaga en lugar de enseñar."
+      },
+      {
+        "title": "Contexto de Menéxeno",
+        "text": "Platón (c. 427-347 a. C.) escribió casi toda su obra en forma de diálogo, con Sócrates como protagonista de la mayoría. Los estudiosos dividen los diálogos en tres etapas: los de juventud, que discuten una virtud sin llegar a una definición; los de madurez, donde aparece la teoría de las Ideas; y los de vejez, más técnicos, en los que Sócrates pierde protagonismo. El Menéxeno es de juventud y uno de los más breves."
+      },
+      {
+        "title": "Claves de lectura",
+        "text": "Sócrates recita un discurso fúnebre en honor de los atenienses muertos en la guerra que dice haber aprendido de Aspasia, la compañera de Pericles. El discurso elogia a Atenas según las reglas del género y repasa su historia de forma muy favorable."
+      },
+      {
+        "title": "Para leerla hoy",
+        "text": "Muchos lectores ven en el Menéxeno una parodia: Platón se burla de la retórica patriótica, que adorna los hechos y halaga al público. Incluye además un anacronismo, ya que menciona hechos posteriores a la muerte de Sócrates."
+      }
+    ],
+    "quotes": [
+      {
+        "text": "Tentado me sentiría á no ver en el Menexenes otra cosa que un juego del espíritu, ó más bien, sí puede decirse así, un juego de elocuencia.",
+        "chapter": "argumento",
+        "by": "Platón"
+      },
+      {
+        "text": "La igualdad de origen produce naturalmente la de la ley, y nos obliga á no reconocer entre nosotros otra superioridad que la de la virtud y de las luces.",
+        "chapter": "parte-1",
+        "by": "Platón"
+      },
+      {
+        "text": "Hemos creído que el que deshonra á los suyos no merece vivir, ni puede ser amado por los dioses, ni por los hombres, ni en este mundo, ni en el otro.",
+        "chapter": "parte-2",
+        "by": "Platón"
+      }
+    ],
+    "faq": [
+      {
+        "q": "¿De qué trata el Menéxeno?",
+        "a": "De un discurso fúnebre en honor de los atenienses caídos que Sócrates atribuye a Aspasia, a medio camino entre el homenaje y la parodia."
+      },
+      {
+        "q": "¿Con qué discurso se compara?",
+        "a": "Con el discurso fúnebre de Pericles que recoge Tucídides."
+      },
+      {
+        "q": "¿Quién era Aspasia?",
+        "a": "Una mujer de Mileto, culta e influyente, compañera de Pericles. Platón la presenta, quizá con ironía, como maestra de retórica de Sócrates."
+      },
+      {
+        "q": "¿Cuántas partes tiene Menéxeno?",
+        "a": "Nuestra edición digital de Menéxeno tiene 3 partes, que pueden leerse online una a una o descargarse completas en PDF y EPUB, gratis y sin registro."
+      }
+    ]
+  }
+}

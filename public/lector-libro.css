@@ -329,3 +329,6 @@ body.folio-interior .reader-v2.hub-shelf .hub-list a:focus-visible{outline:2px s
   body.folio-interior .reader-v2.hub-shelf .hub-list img{transition:none}
   body.folio-interior .reader-v2.hub-shelf .hub-list a:hover img,body.folio-interior .reader-v2.hub-shelf .hub-list a:focus-visible img{transform:none}
 }
+
+/* Resumen del capítulo en las páginas de lectura (resumen_capitulos.py) */
+.chapter-summary{margin:0 0 20px;padding:12px 16px;border-radius:12px;border:1px solid var(--rule,#d8d3ca);background:color-mix(in srgb,var(--forest,#064c37) 4%,transparent);font-family:Inter,system-ui,sans-serif;font-size:15px}.chapter-summary summary{cursor:pointer;font-weight:600;color:var(--forest,#064c37)}.chapter-summary p{margin:10px 0 0;line-height:1.55}.chapter-summary a{font-size:14px}body[data-paper=noir] .chapter-summary summary{color:#c9d6cf}

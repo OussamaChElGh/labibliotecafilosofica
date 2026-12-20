@@ -1,0 +1,196 @@
+{
+  "slug": "epinomis-platon",
+  "title": "Epínomis",
+  "author": "Platón",
+  "author_route": "/libros-pdf-gratis/autores/platon/",
+  "book_route": "/epinomis-platon/",
+  "translator": "Patricio de Azcárate",
+  "edition": "Obras completas de Platón, tomo XI. Madrid: Medina y Navarro, 1872",
+  "source_url": "",
+  "license": "Dominio público",
+  "license_url": "",
+  "speakers": {
+    "4": "Clinias",
+    "5": "Ateniense",
+    "6": "Clinias",
+    "7": "Ateniense",
+    "11": "Clinias",
+    "12": "Ateniense",
+    "13": "Clinias",
+    "14": "Ateniense",
+    "15": "Clinias",
+    "16": "Ateniense",
+    "17": "Clinias",
+    "18": "Ateniense",
+    "19": "Clinias",
+    "20": "Ateniense",
+    "21": "Clinias",
+    "22": "Ateniense",
+    "23": "Clinias",
+    "24": "Ateniense",
+    "25": "Clinias",
+    "26": "Ateniense",
+    "27": "Clinias",
+    "28": "Ateniense",
+    "29": "Clinias",
+    "30": "Ateniense",
+    "35": "Clinias",
+    "36": "Ateniense",
+    "37": "Clinias",
+    "38": "Ateniense"
+  },
+  "chapters": [
+    {
+      "slug": "argumento",
+      "title": "Argumento",
+      "summary": "Azcárate explica que el Epínomis es un complemento de las Leyes y que su autor, quizá Filipo de Opunte, se ocupa sobre todo de la astronomía. Por el estilo y por el lugar que da a esta ciencia, lo cree apócrifo.",
+      "start": 0,
+      "end": 1
+    },
+    {
+      "slug": "parte-1",
+      "title": "Parte 1",
+      "summary": "El ateniense, Clinias y Megilo buscan qué ciencia hace sabio al hombre. Tras recordar las penas de la vida humana, repasan la agricultura, la construcción, la caza, la medicina, la navegación y la retórica, y concluyen que ninguna da la sabiduría. Solo la ciencia del número, que viene de un dios, hace al hombre capaz de razonar.",
+      "start": 2,
+      "end": 10
+    },
+    {
+      "slug": "parte-2",
+      "title": "Parte 2",
+      "summary": "El ateniense defiende que existen cinco elementos y otras tantas clases de seres vivos, y que los astros son seres divinos con alma, como muestra el orden de sus movimientos. Entre los dioses y los hombres sitúa a los démones del aire y del éter, y pide al legislador que no cambie el culto tradicional.",
+      "start": 11,
+      "end": 34
+    },
+    {
+      "slug": "parte-3",
+      "title": "Parte 3",
+      "summary": "Los planetas, que los griegos nombraron con el nombre de dioses, merecen el mismo honor. La verdadera piedad consiste en conocerlos, y para ello hay que estudiar aritmética, geometría, estereometría y astronomía, que revelan el orden del cielo. Solo quien domina estos saberes es verdaderamente sabio y feliz, y debe formar parte del consejo nocturno de la ciudad.",
+      "start": 35,
+      "end": 45
+    }
+  ],
+  "description": "Epínomis de Platón: resumen, ideas principales y el libro completo para leer online gratis o descargar en PDF. Diálogo sobre la sabiduría y la astronomía.",
+  "intro": "<p>El Epínomis es un apéndice a Las Leyes: los mismos tres personajes, un ateniense, el cretense Clinias y el espartano Megilo, se preguntan qué saber hará verdaderamente sabios a los miembros del Consejo nocturno que debe guardar la ciudad.</p><p>Aquí puedes leer Epínomis completo, dividido en partes. Se respeta la ortografía de la edición original.</p>",
+  "cover": {
+    "color": "negro",
+    "number": 131
+  },
+  "ficha": {
+    "genero": "Diálogo",
+    "unidad": "partes",
+    "tema": "la sabiduría y la astronomía",
+    "resumen": [
+      "El Epínomis es un apéndice a Las Leyes: los mismos tres personajes, un ateniense, el cretense Clinias y el espartano Megilo, se preguntan qué saber hará verdaderamente sabios a los miembros del Consejo nocturno que debe guardar la ciudad.",
+      "La respuesta es la ciencia del número y la astronomía, que llevan a contemplar el orden del cielo y a reconocer en los astros a dioses visibles. Desde la Antigüedad se discute su autoría; muchos estudiosos lo atribuyen a Filipo de Opunte, discípulo de Platón."
+    ],
+    "personajes": [
+      [
+        "El ateniense",
+        "Guía de la conversación."
+      ],
+      [
+        "Clinias",
+        "Cretense."
+      ],
+      [
+        "Megilo",
+        "Espartano."
+      ]
+    ],
+    "ideas": [
+      "La sabiduría suprema es la ciencia del número y de los astros.",
+      "Los astros como dioses visibles.",
+      "La piedad basada en el conocimiento del cielo."
+    ],
+    "faq": [
+      [
+        "¿Escribió Platón el Epínomis?",
+        "Se discute: muchos estudiosos lo atribuyen a Filipo de Opunte, discípulo de Platón y editor de Las Leyes."
+      ],
+      [
+        "¿Qué significa Epínomis?",
+        "Después de las leyes: es una continuación de Las Leyes."
+      ]
+    ],
+    "año": "c. 347 a. C."
+  },
+  "guide": {
+    "seo_title": "Epínomis de Platón: resumen por partes, ideas y análisis",
+    "description": "Resumen de Epínomis de Platón (4 partes): de qué trata, recorrido por partes, ideas clave, frases destacadas y lectura completa gratis.",
+    "short": "El Epínomis es un apéndice a Las Leyes: los mismos tres personajes, un ateniense, el cretense Clinias y el espartano Megilo, se preguntan qué saber hará verdaderamente sabios a los miembros del Consejo nocturno que debe guardar la ciudad.",
+    "intro": "<p>El Epínomis es un apéndice a Las Leyes: los mismos tres personajes, un ateniense, el cretense Clinias y el espartano Megilo, se preguntan qué saber hará verdaderamente sabios a los miembros del Consejo nocturno que debe guardar la ciudad.</p><p>La respuesta es la ciencia del número y la astronomía, que llevan a contemplar el orden del cielo y a reconocer en los astros a dioses visibles. Desde la Antigüedad se discute su autoría; muchos estudiosos lo atribuyen a Filipo de Opunte, discípulo de Platón.</p>",
+    "chapters": {
+      "argumento": "Azcárate explica que el Epínomis es un complemento de las Leyes y que su autor, quizá Filipo de Opunte, se ocupa sobre todo de la astronomía. Por el estilo y por el lugar que da a esta ciencia, lo cree apócrifo.",
+      "parte-1": "El ateniense, Clinias y Megilo buscan qué ciencia hace sabio al hombre. Tras recordar las penas de la vida humana, repasan la agricultura, la construcción, la caza, la medicina, la navegación y la retórica, y concluyen que ninguna da la sabiduría. Solo la ciencia del número, que viene de un dios, hace al hombre capaz de razonar.",
+      "parte-2": "El ateniense defiende que existen cinco elementos y otras tantas clases de seres vivos, y que los astros son seres divinos con alma, como muestra el orden de sus movimientos. Entre los dioses y los hombres sitúa a los démones del aire y del éter, y pide al legislador que no cambie el culto tradicional.",
+      "parte-3": "Los planetas, que los griegos nombraron con el nombre de dioses, merecen el mismo honor. La verdadera piedad consiste en conocerlos, y para ello hay que estudiar aritmética, geometría, estereometría y astronomía, que revelan el orden del cielo. Solo quien domina estos saberes es verdaderamente sabio y feliz, y debe formar parte del consejo nocturno de la ciudad."
+    },
+    "characters": [
+      {
+        "name": "El ateniense",
+        "text": "Guía de la conversación."
+      },
+      {
+        "name": "Clinias",
+        "text": "Cretense."
+      },
+      {
+        "name": "Megilo",
+        "text": "Espartano."
+      }
+    ],
+    "ideas": [
+      {
+        "title": "Ideas principales",
+        "text": "La sabiduría suprema es la ciencia del número y de los astros. Los astros como dioses visibles. La piedad basada en el conocimiento del cielo."
+      },
+      {
+        "title": "Contexto de Epínomis",
+        "text": "Platón (c. 427-347 a. C.) escribió casi toda su obra en forma de diálogo, con Sócrates como protagonista de la mayoría. Los estudiosos dividen los diálogos en tres etapas: los de juventud, que discuten una virtud sin llegar a una definición; los de madurez, donde aparece la teoría de las Ideas; y los de vejez, más técnicos, en los que Sócrates pierde protagonismo. El Epínomis se presenta como continuación de Las leyes, el último diálogo de Platón."
+      },
+      {
+        "title": "Claves de lectura",
+        "text": "Los personajes de Las leyes, un ateniense, un cretense y un espartano, se preguntan qué conocimiento hace sabio al hombre. La respuesta es la astronomía, unida a las matemáticas, porque el orden de los astros revela la inteligencia divina."
+      },
+      {
+        "title": "Para leerla hoy",
+        "text": "El diálogo propone una religión astral, en la que los astros son dioses visibles. Por su estilo, muchos estudiosos lo atribuyen a Filipo de Opunte, discípulo de Platón."
+      }
+    ],
+    "quotes": [
+      {
+        "text": "Pero si aquí se encuentran los tres personajes, que Platón hace hablar en su gran diálogo, faltan el espíritu y el estilo de Platón.",
+        "chapter": "argumento",
+        "by": "Platón"
+      },
+      {
+        "text": "Si alguna vez este orden sufre alteraciones y cambios, no por eso hay que acusar á Dios, sino al hombre, que no vive conforme á las reglas de la justicia.",
+        "chapter": "parte-1",
+        "by": "Platón"
+      },
+      {
+        "text": "Ahora se ve la verdad de lo que dijimos al principio; que era imposible á los hombres, salvo un corto número, alcanzar una perfecta felicidad, una completa dicha.",
+        "chapter": "parte-3",
+        "by": "Platón"
+      }
+    ],
+    "faq": [
+      {
+        "q": "¿Escribió Platón el Epínomis?",
+        "a": "Se discute: muchos estudiosos lo atribuyen a Filipo de Opunte, discípulo de Platón y editor de Las Leyes."
+      },
+      {
+        "q": "¿Qué significa Epínomis?",
+        "a": "Después de las leyes: es una continuación de Las Leyes."
+      },
+      {
+        "q": "¿Qué ciencia es la más alta según el Epínomis?",
+        "a": "La astronomía, que estudia el movimiento ordenado de los astros y conduce a la piedad y a la sabiduría."
+      },
+      {
+        "q": "¿Cuántas partes tiene Epínomis?",
+        "a": "Nuestra edición digital de Epínomis tiene 4 partes, que pueden leerse online una a una o descargarse completas en PDF y EPUB, gratis y sin registro."
+      }
+    ]
+  }
+}

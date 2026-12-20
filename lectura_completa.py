@@ -27,7 +27,7 @@ TOOLBAR = ('<div class="reader-toolbar" hidden><a href="/biblioteca/">← Biblio
 
 
 BOOK_ASSETS = ('<link rel="stylesheet" href="/lector-libro.css"><script>document.documentElement.classList.add("book-js")</script>'
-               '<script defer src="/lector-libro.js"></script></head>')
+               '<script defer src="/lector-libro.js"></script><script defer src="/marcapaginas.js"></script></head>')
 
 
 def with_book_assets(document, meta):
@@ -306,10 +306,7 @@ def build(meta, blocks):
                       '<ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-6008420349068161" '
                       'data-ad-slot="4644817436" data-ad-format="horizontal" data-full-width-responsive="true"></ins>'
                       '<script>(adsbygoogle=window.adsbygoogle||[]).push({});</script></aside>')
-        lector_bottom = ('<aside class="ad-slot ad-slot--box" aria-label="Publicidad"><p class="ad-slot-label">Publicidad</p>'
-                         '<ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-6008420349068161" '
-                         'data-ad-slot="6569903387" data-ad-format="auto" data-full-width-responsive="true"></ins>'
-                         '<script>(adsbygoogle=window.adsbygoogle||[]).push({});</script></aside>')
+        lector_bottom = ''  # bloque del final: 18 % de visibilidad y 0 clics (limpiar_anuncios.py)
         aff_q = quote_plus(f'{meta["title"]} {meta["author"]}'.strip())
         cover_file = OUTPUT / "leer" / slug / "portada-ficha.jpg"
         cover_tag = f'<img src="/leer/{escape(slug)}/portada-ficha.jpg" alt="" width="120" height="180" loading="lazy">' if cover_file.exists() else ""

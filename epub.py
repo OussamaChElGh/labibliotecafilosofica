@@ -12,6 +12,7 @@ import json
 import posixpath
 import re
 import zipfile
+from urllib.parse import unquote
 from pathlib import Path
 
 from lxml import etree, html
@@ -29,7 +30,8 @@ def spine(z):
     base = posixpath.dirname(opf_path)
     items = {i.get("id"): i.get("href") for i in opf.xpath("//*[local-name()='item']")}
     order = [items[r.get("idref")] for r in opf.xpath("//*[local-name()='itemref']") if r.get("idref") in items]
-    return [posixpath.normpath(posixpath.join(base, h.split("#")[0])) for h in order]
+    # Los href del OPF van codificados como URL («discurso%20del%20metodo.html»).
+    return [posixpath.normpath(posixpath.join(base, unquote(h.split("#")[0]))) for h in order]
 
 
 def blocks_of(markup):

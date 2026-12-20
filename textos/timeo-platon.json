@@ -1,0 +1,262 @@
+{
+  "slug": "timeo-platon",
+  "title": "Timeo",
+  "author": "Platón",
+  "author_route": "/libros-pdf-gratis/autores/platon/",
+  "book_route": "/timeo-platon/",
+  "translator": "Patricio de Azcárate",
+  "edition": "Obras completas de Platón, tomo VI. Madrid: Medina y Navarro, 1872",
+  "source_url": "",
+  "license": "Dominio público",
+  "license_url": "",
+  "speakers": {
+    "30": "Sócrates",
+    "31": "Timeo",
+    "32": "Sócrates",
+    "33": "Timeo",
+    "34": "Sócrates",
+    "35": "Timeo",
+    "36": "Sócrates",
+    "37": "Timeo",
+    "38": "Sócrates",
+    "39": "Timeo",
+    "40": "Sócrates",
+    "41": "Timeo",
+    "42": "Sócrates",
+    "43": "Timeo",
+    "44": "Sócrates",
+    "45": "Timeo",
+    "46": "Sócrates",
+    "47": "Timeo",
+    "48": "Sócrates",
+    "49": "Timeo",
+    "50": "Sócrates",
+    "51": "Timeo",
+    "52": "Sócrates",
+    "53": "Timeo",
+    "54": "Sócrates",
+    "55": "Timeo",
+    "56": "Sócrates",
+    "57": "Timeo",
+    "58": "Sócrates",
+    "59": "Hermócrates",
+    "60": "Critias",
+    "61": "Timeo",
+    "62": "Critias",
+    "63": "Sócrates",
+    "64": "Critias",
+    "70": "Sócrates",
+    "71": "Critias",
+    "72": "Sócrates",
+    "73": "Timeo",
+    "76": "Sócrates",
+    "77": "Timeo"
+  },
+  "chapters": [
+    {
+      "slug": "argumento",
+      "title": "Argumento",
+      "summary": "Extenso estudio de Azcárate sobre el Timeo: resume la cosmología de Platón (el modelo eterno, el alma del mundo, los elementos y el cuerpo humano), la relaciona con los filósofos anteriores y destaca su idea central de que Dios es bueno y lo hizo todo lo mejor posible.",
+      "start": 0,
+      "end": 27
+    },
+    {
+      "slug": "parte-1",
+      "title": "Parte 1",
+      "summary": "Sócrates resume la ciudad ideal que describió el día anterior y pide verla en acción. Critias cuenta la historia que Solón oyó a los sacerdotes egipcios de Sais: nueve mil años antes, la antigua Atenas venció al poderoso imperio de la Atlántida, una isla mayor que Libia y Asia que después se hundió en el mar. Acuerdan que primero Timeo hablará del origen del mundo.",
+      "start": 28,
+      "end": 69
+    },
+    {
+      "slug": "parte-2",
+      "title": "Parte 2",
+      "summary": "Timeo distingue lo que siempre es de lo que nace, y explica que el mundo es obra de un artesano divino que, por ser bueno, lo hizo a imagen de un modelo eterno. Forma un cuerpo esférico con fuego, aire, agua y tierra, y le da un alma hecha de lo mismo, lo otro y la esencia, dividida según proporciones musicales y repartida en círculos.",
+      "start": 70,
+      "end": 92
+    },
+    {
+      "slug": "parte-3",
+      "title": "Parte 3",
+      "summary": "El demiurgo crea el tiempo, imagen móvil de la eternidad, junto con el sol, la luna y los planetas, y luego los dioses. Encarga a estos dioses que formen a los mortales y siembra las almas en los astros. Explica cómo el alma se une al cuerpo, cómo se forman la cabeza y los sentidos, y por qué la vista sirve para la filosofía. Después, Timeo empieza de nuevo para hablar de la necesidad.",
+      "start": 93,
+      "end": 105
+    },
+    {
+      "slug": "parte-4",
+      "title": "Parte 4",
+      "summary": "Timeo introduce un tercer principio, el receptáculo o nodriza de todo lo que nace, en el que las formas aparecen y desaparecen. Construye los cuatro elementos con triángulos: el fuego es una pirámide, el aire un octaedro, el agua un icosaedro y la tierra un cubo. Explica después cómo se transforman unos en otros.",
+      "start": 106,
+      "end": 117
+    },
+    {
+      "slug": "parte-5",
+      "title": "Parte 5",
+      "summary": "Las transformaciones de los elementos producen las distintas clases de fuego, aire, agua y tierra, incluidos los metales, el hielo, la sal y las piedras. Timeo explica luego las impresiones comunes a todo el cuerpo: lo caliente y lo frío, lo duro y lo blando, lo pesado y lo ligero, lo áspero y lo liso, y el placer y el dolor.",
+      "start": 118,
+      "end": 133
+    },
+    {
+      "slug": "parte-6",
+      "title": "Parte 6",
+      "summary": "Timeo explica las sensaciones de cada órgano: los sabores, los olores, los sonidos y los colores. Luego cuenta cómo los dioses alojaron el alma mortal en el pecho y el vientre, separada de la cabeza por el cuello, y describe el corazón, los pulmones, el hígado (que recibe imágenes adivinatorias) y el bazo, además de la médula.",
+      "start": 134,
+      "end": 144
+    },
+    {
+      "slug": "parte-7",
+      "title": "Parte 7",
+      "summary": "Los dioses forman los huesos, la carne, los tendones, la piel, el cabello y las uñas, y crean las plantas para alimentar a los hombres. Timeo describe las venas, la respiración, la nutrición y el crecimiento, y explica la vejez y la muerte natural. Empieza después a tratar de las enfermedades del cuerpo.",
+      "start": 145,
+      "end": 158
+    },
+    {
+      "slug": "parte-8",
+      "title": "Parte 8",
+      "summary": "Timeo explica las enfermedades de la médula, de los pulmones, las fiebres y las causadas por la flema y la bilis, y después las del alma, como la locura y la ignorancia. Recomienda equilibrar cuerpo y alma con ejercicio y estudio. Termina contando el origen de las mujeres y de los animales a partir de hombres degradados, y presenta el mundo como un dios visible, imagen del inteligible.",
+      "start": 159,
+      "end": 167
+    }
+  ],
+  "description": "Timeo de Platón: resumen, ideas principales y el libro completo para leer online gratis o descargar en PDF. Diálogo sobre el origen del universo y del ser humano.",
+  "intro": "<p>Al día siguiente de la conversación sobre la ciudad ideal, Critias cuenta la historia de la Atlántida que Solón oyó en Egipto, y después cede la palabra a Timeo de Locros, astrónomo pitagórico, que expone en un largo discurso cómo se formó el universo.</p><p>Aquí puedes leer Timeo completo, dividido en partes. Se respeta la ortografía de la edición original.</p>",
+  "cover": {
+    "color": "azul",
+    "number": 129
+  },
+  "ficha": {
+    "genero": "Diálogo",
+    "unidad": "partes",
+    "tema": "el origen del universo y del ser humano",
+    "resumen": [
+      "Al día siguiente de la conversación sobre la ciudad ideal, Critias cuenta la historia de la Atlántida que Solón oyó en Egipto, y después cede la palabra a Timeo de Locros, astrónomo pitagórico, que expone en un largo discurso cómo se formó el universo.",
+      "Un artesano divino, el demiurgo, ordena el caos mirando un modelo eterno, y crea un mundo vivo con alma, el tiempo como imagen móvil de la eternidad, los cuatro elementos hechos de triángulos y figuras geométricas y, por último, el cuerpo y el alma humanos. Fue el diálogo platónico más leído en la Edad Media."
+    ],
+    "personajes": [
+      [
+        "Timeo",
+        "Astrónomo pitagórico de Locros, que expone la cosmología."
+      ],
+      [
+        "Sócrates",
+        "Escucha y pide que le muestren su ciudad ideal en acción."
+      ],
+      [
+        "Critias",
+        "Narra la historia de la Atlántida."
+      ],
+      [
+        "Hermócrates",
+        "Político siracusano, presente en la conversación."
+      ]
+    ],
+    "ideas": [
+      "El demiurgo crea el mundo a imagen de un modelo eterno.",
+      "El tiempo es la imagen móvil de la eternidad.",
+      "Los elementos se componen de figuras geométricas.",
+      "El cosmos es un ser vivo con alma."
+    ],
+    "faq": [
+      [
+        "¿De qué trata el Timeo?",
+        "De la creación del universo por un demiurgo que ordena la materia según un modelo eterno, y de la naturaleza del ser humano."
+      ],
+      [
+        "¿Qué relación tiene el Timeo con la Atlántida?",
+        "Al principio del diálogo Critias resume la historia de la Atlántida, que desarrolla después en el Critias."
+      ]
+    ],
+    "año": "c. 360 a. C."
+  },
+  "guide": {
+    "seo_title": "Timeo de Platón: resumen por partes, ideas y análisis",
+    "description": "Resumen de Timeo de Platón (9 partes): de qué trata, recorrido por partes, ideas clave, frases destacadas y lectura completa gratis.",
+    "short": "Al día siguiente de la conversación sobre la ciudad ideal, Critias cuenta la historia de la Atlántida que Solón oyó en Egipto, y después cede la palabra a Timeo de Locros, astrónomo pitagórico, que expone en un largo discurso cómo se formó el universo.",
+    "intro": "<p>Al día siguiente de la conversación sobre la ciudad ideal, Critias cuenta la historia de la Atlántida que Solón oyó en Egipto, y después cede la palabra a Timeo de Locros, astrónomo pitagórico, que expone en un largo discurso cómo se formó el universo.</p><p>Un artesano divino, el demiurgo, ordena el caos mirando un modelo eterno, y crea un mundo vivo con alma, el tiempo como imagen móvil de la eternidad, los cuatro elementos hechos de triángulos y figuras geométricas y, por último, el cuerpo y el alma humanos. Fue el diálogo platónico más leído en la Edad Media.</p>",
+    "chapters": {
+      "argumento": "Extenso estudio de Azcárate sobre el Timeo: resume la cosmología de Platón (el modelo eterno, el alma del mundo, los elementos y el cuerpo humano), la relaciona con los filósofos anteriores y destaca su idea central de que Dios es bueno y lo hizo todo lo mejor posible.",
+      "parte-1": "Sócrates resume la ciudad ideal que describió el día anterior y pide verla en acción. Critias cuenta la historia que Solón oyó a los sacerdotes egipcios de Sais: nueve mil años antes, la antigua Atenas venció al poderoso imperio de la Atlántida, una isla mayor que Libia y Asia que después se hundió en el mar. Acuerdan que primero Timeo hablará del origen del mundo.",
+      "parte-2": "Timeo distingue lo que siempre es de lo que nace, y explica que el mundo es obra de un artesano divino que, por ser bueno, lo hizo a imagen de un modelo eterno. Forma un cuerpo esférico con fuego, aire, agua y tierra, y le da un alma hecha de lo mismo, lo otro y la esencia, dividida según proporciones musicales y repartida en círculos.",
+      "parte-3": "El demiurgo crea el tiempo, imagen móvil de la eternidad, junto con el sol, la luna y los planetas, y luego los dioses. Encarga a estos dioses que formen a los mortales y siembra las almas en los astros. Explica cómo el alma se une al cuerpo, cómo se forman la cabeza y los sentidos, y por qué la vista sirve para la filosofía. Después, Timeo empieza de nuevo para hablar de la necesidad.",
+      "parte-4": "Timeo introduce un tercer principio, el receptáculo o nodriza de todo lo que nace, en el que las formas aparecen y desaparecen. Construye los cuatro elementos con triángulos: el fuego es una pirámide, el aire un octaedro, el agua un icosaedro y la tierra un cubo. Explica después cómo se transforman unos en otros.",
+      "parte-5": "Las transformaciones de los elementos producen las distintas clases de fuego, aire, agua y tierra, incluidos los metales, el hielo, la sal y las piedras. Timeo explica luego las impresiones comunes a todo el cuerpo: lo caliente y lo frío, lo duro y lo blando, lo pesado y lo ligero, lo áspero y lo liso, y el placer y el dolor.",
+      "parte-6": "Timeo explica las sensaciones de cada órgano: los sabores, los olores, los sonidos y los colores. Luego cuenta cómo los dioses alojaron el alma mortal en el pecho y el vientre, separada de la cabeza por el cuello, y describe el corazón, los pulmones, el hígado (que recibe imágenes adivinatorias) y el bazo, además de la médula.",
+      "parte-7": "Los dioses forman los huesos, la carne, los tendones, la piel, el cabello y las uñas, y crean las plantas para alimentar a los hombres. Timeo describe las venas, la respiración, la nutrición y el crecimiento, y explica la vejez y la muerte natural. Empieza después a tratar de las enfermedades del cuerpo.",
+      "parte-8": "Timeo explica las enfermedades de la médula, de los pulmones, las fiebres y las causadas por la flema y la bilis, y después las del alma, como la locura y la ignorancia. Recomienda equilibrar cuerpo y alma con ejercicio y estudio. Termina contando el origen de las mujeres y de los animales a partir de hombres degradados, y presenta el mundo como un dios visible, imagen del inteligible."
+    },
+    "characters": [
+      {
+        "name": "Timeo",
+        "text": "Astrónomo pitagórico de Locros, que expone la cosmología."
+      },
+      {
+        "name": "Sócrates",
+        "text": "Escucha y pide que le muestren su ciudad ideal en acción."
+      },
+      {
+        "name": "Critias",
+        "text": "Narra la historia de la Atlántida."
+      },
+      {
+        "name": "Hermócrates",
+        "text": "Político siracusano, presente en la conversación."
+      }
+    ],
+    "ideas": [
+      {
+        "title": "Ideas principales",
+        "text": "El demiurgo crea el mundo a imagen de un modelo eterno. El tiempo es la imagen móvil de la eternidad. Los elementos se componen de figuras geométricas. El cosmos es un ser vivo con alma."
+      },
+      {
+        "title": "Contexto de Timeo",
+        "text": "Platón (c. 427-347 a. C.) escribió casi toda su obra en forma de diálogo, con Sócrates como protagonista de la mayoría. Los estudiosos dividen los diálogos en tres etapas: los de juventud, que discuten una virtud sin llegar a una definición; los de madurez, donde aparece la teoría de las Ideas; y los de vejez, más técnicos, en los que Sócrates pierde protagonismo. El Timeo pertenece a la última etapa."
+      },
+      {
+        "title": "Claves de lectura",
+        "text": "El Timeo es el único gran diálogo de Platón dedicado a la naturaleza. El astrónomo Timeo explica cómo un artesano divino, el demiurgo, ordenó el caos mirando a las Ideas eternas, y cómo hizo el alma del mundo, los astros, los cuatro elementos y el cuerpo humano."
+      },
+      {
+        "title": "Para leerla hoy",
+        "text": "Platón presenta su explicación como un «relato verosímil», no como ciencia segura. Fue el diálogo platónico más leído en la Edad Media, a través de la traducción latina de Calcidio, y marcó la cosmología hasta el Renacimiento."
+      }
+    ],
+    "quotes": [
+      {
+        "text": "Antes del cuerpo del mundo, Dios habia formado ya el alma del mismo, esta alma racional de que ya se ha hablado; porque ella es primera por su nacimiento, así como por su virtud.",
+        "chapter": "argumento",
+        "by": "Platón"
+      },
+      {
+        "text": "En cuanto á los principios superiores, que son los de los triángulos, Dios los conoce, y un pequeño número de hombres amados por los dioses.",
+        "chapter": "parte-4",
+        "by": "Platón"
+      },
+      {
+        "text": "Libre y restituida á su primitiva naturaleza, el alma vuela entonces llena de gozo; porque todo lo que es contra la naturaleza, es doloroso; y todo lo que és natural, agradable.",
+        "chapter": "parte-7",
+        "by": "Platón"
+      }
+    ],
+    "faq": [
+      {
+        "q": "¿De qué trata el Timeo?",
+        "a": "De la creación del universo por un demiurgo que ordena la materia según un modelo eterno, y de la naturaleza del ser humano."
+      },
+      {
+        "q": "¿Qué relación tiene el Timeo con la Atlántida?",
+        "a": "Al principio del diálogo Critias resume la historia de la Atlántida, que desarrolla después en el Critias."
+      },
+      {
+        "q": "¿Qué es el demiurgo?",
+        "a": "El artesano divino del Timeo que da forma al universo tomando como modelo las Ideas. No crea de la nada, sino que ordena una materia caótica."
+      },
+      {
+        "q": "¿Qué son los sólidos platónicos?",
+        "a": "Los cinco poliedros regulares. En el Timeo, cuatro de ellos forman los elementos: el cubo la tierra, el tetraedro el fuego, el octaedro el aire y el icosaedro el agua."
+      },
+      {
+        "q": "¿Cuántas partes tiene Timeo?",
+        "a": "Nuestra edición digital de Timeo tiene 9 partes, que pueden leerse online una a una o descargarse completas en PDF y EPUB, gratis y sin registro."
+      }
+    ]
+  }
+}

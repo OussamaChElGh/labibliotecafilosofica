@@ -25,6 +25,1276 @@
       "permanent": true
     },
     {
+      "source": "/leer/maria-jorge-isaacs/i/",
+      "destination": "/leer/maria-jorge-isaacs/capitulo-1/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/maria-jorge-isaacs/ii/",
+      "destination": "/leer/maria-jorge-isaacs/capitulo-2/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/maria-jorge-isaacs/iii/",
+      "destination": "/leer/maria-jorge-isaacs/capitulo-3/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/maria-jorge-isaacs/iv/",
+      "destination": "/leer/maria-jorge-isaacs/capitulo-4/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/maria-jorge-isaacs/v/",
+      "destination": "/leer/maria-jorge-isaacs/capitulo-5/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/maria-jorge-isaacs/vi/",
+      "destination": "/leer/maria-jorge-isaacs/capitulo-6/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/maria-jorge-isaacs/vii/",
+      "destination": "/leer/maria-jorge-isaacs/capitulo-7/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/maria-jorge-isaacs/viii/",
+      "destination": "/leer/maria-jorge-isaacs/capitulo-8/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/maria-jorge-isaacs/ix/",
+      "destination": "/leer/maria-jorge-isaacs/capitulo-9/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/maria-jorge-isaacs/x/",
+      "destination": "/leer/maria-jorge-isaacs/capitulo-10/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/maria-jorge-isaacs/xi/",
+      "destination": "/leer/maria-jorge-isaacs/capitulo-11/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/maria-jorge-isaacs/xii/",
+      "destination": "/leer/maria-jorge-isaacs/capitulo-12/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/maria-jorge-isaacs/xiii/",
+      "destination": "/leer/maria-jorge-isaacs/capitulo-13/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/maria-jorge-isaacs/xiv/",
+      "destination": "/leer/maria-jorge-isaacs/capitulo-14/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/maria-jorge-isaacs/xv/",
+      "destination": "/leer/maria-jorge-isaacs/capitulo-15/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/maria-jorge-isaacs/xvi/",
+      "destination": "/leer/maria-jorge-isaacs/capitulo-16/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/maria-jorge-isaacs/xvii/",
+      "destination": "/leer/maria-jorge-isaacs/capitulo-17/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/maria-jorge-isaacs/xviii/",
+      "destination": "/leer/maria-jorge-isaacs/capitulo-18/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/maria-jorge-isaacs/xix/",
+      "destination": "/leer/maria-jorge-isaacs/capitulo-19/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/maria-jorge-isaacs/xx/",
+      "destination": "/leer/maria-jorge-isaacs/capitulo-20/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/maria-jorge-isaacs/xxi/",
+      "destination": "/leer/maria-jorge-isaacs/capitulo-21/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/maria-jorge-isaacs/xxii/",
+      "destination": "/leer/maria-jorge-isaacs/capitulo-22/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/maria-jorge-isaacs/xxiii/",
+      "destination": "/leer/maria-jorge-isaacs/capitulo-23/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/maria-jorge-isaacs/xxiv/",
+      "destination": "/leer/maria-jorge-isaacs/capitulo-24/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/maria-jorge-isaacs/xxv/",
+      "destination": "/leer/maria-jorge-isaacs/capitulo-25/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/maria-jorge-isaacs/xxvi/",
+      "destination": "/leer/maria-jorge-isaacs/capitulo-26/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/maria-jorge-isaacs/xxvii/",
+      "destination": "/leer/maria-jorge-isaacs/capitulo-27/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/maria-jorge-isaacs/xxviii/",
+      "destination": "/leer/maria-jorge-isaacs/capitulo-28/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/maria-jorge-isaacs/xxix/",
+      "destination": "/leer/maria-jorge-isaacs/capitulo-29/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/maria-jorge-isaacs/xxx/",
+      "destination": "/leer/maria-jorge-isaacs/capitulo-30/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/maria-jorge-isaacs/xxxi/",
+      "destination": "/leer/maria-jorge-isaacs/capitulo-31/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/maria-jorge-isaacs/xxxii/",
+      "destination": "/leer/maria-jorge-isaacs/capitulo-32/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/maria-jorge-isaacs/xxxiii/",
+      "destination": "/leer/maria-jorge-isaacs/capitulo-33/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/maria-jorge-isaacs/xxxiv/",
+      "destination": "/leer/maria-jorge-isaacs/capitulo-34/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/maria-jorge-isaacs/xxxv/",
+      "destination": "/leer/maria-jorge-isaacs/capitulo-35/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/maria-jorge-isaacs/xxxvi/",
+      "destination": "/leer/maria-jorge-isaacs/capitulo-36/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/maria-jorge-isaacs/xxxvii/",
+      "destination": "/leer/maria-jorge-isaacs/capitulo-37/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/maria-jorge-isaacs/xxxviii/",
+      "destination": "/leer/maria-jorge-isaacs/capitulo-38/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/maria-jorge-isaacs/xxxix/",
+      "destination": "/leer/maria-jorge-isaacs/capitulo-39/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/maria-jorge-isaacs/xl/",
+      "destination": "/leer/maria-jorge-isaacs/capitulo-40/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/maria-jorge-isaacs/xli/",
+      "destination": "/leer/maria-jorge-isaacs/capitulo-41/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/maria-jorge-isaacs/xlii/",
+      "destination": "/leer/maria-jorge-isaacs/capitulo-42/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/maria-jorge-isaacs/xliii/",
+      "destination": "/leer/maria-jorge-isaacs/capitulo-43/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/maria-jorge-isaacs/xliv/",
+      "destination": "/leer/maria-jorge-isaacs/capitulo-44/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/maria-jorge-isaacs/xlv/",
+      "destination": "/leer/maria-jorge-isaacs/capitulo-45/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/maria-jorge-isaacs/xlvi/",
+      "destination": "/leer/maria-jorge-isaacs/capitulo-46/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/maria-jorge-isaacs/xlvii/",
+      "destination": "/leer/maria-jorge-isaacs/capitulo-47/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/maria-jorge-isaacs/xlviii/",
+      "destination": "/leer/maria-jorge-isaacs/capitulo-48/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/maria-jorge-isaacs/xlix/",
+      "destination": "/leer/maria-jorge-isaacs/capitulo-49/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/maria-jorge-isaacs/l/",
+      "destination": "/leer/maria-jorge-isaacs/capitulo-50/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/maria-jorge-isaacs/li/",
+      "destination": "/leer/maria-jorge-isaacs/capitulo-51/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/maria-jorge-isaacs/lii/",
+      "destination": "/leer/maria-jorge-isaacs/capitulo-52/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/maria-jorge-isaacs/liii/",
+      "destination": "/leer/maria-jorge-isaacs/capitulo-53/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/maria-jorge-isaacs/liv/",
+      "destination": "/leer/maria-jorge-isaacs/capitulo-54/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/maria-jorge-isaacs/lv/",
+      "destination": "/leer/maria-jorge-isaacs/capitulo-55/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/maria-jorge-isaacs/lvi/",
+      "destination": "/leer/maria-jorge-isaacs/capitulo-56/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/maria-jorge-isaacs/lvii/",
+      "destination": "/leer/maria-jorge-isaacs/capitulo-57/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/maria-jorge-isaacs/lviii/",
+      "destination": "/leer/maria-jorge-isaacs/capitulo-58/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/maria-jorge-isaacs/lix/",
+      "destination": "/leer/maria-jorge-isaacs/capitulo-59/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/maria-jorge-isaacs/lx/",
+      "destination": "/leer/maria-jorge-isaacs/capitulo-60/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/maria-jorge-isaacs/lxi/",
+      "destination": "/leer/maria-jorge-isaacs/capitulo-61/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/maria-jorge-isaacs/lxii/",
+      "destination": "/leer/maria-jorge-isaacs/capitulo-62/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/maria-jorge-isaacs/lxiii/",
+      "destination": "/leer/maria-jorge-isaacs/capitulo-63/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/maria-jorge-isaacs/lxiv/",
+      "destination": "/leer/maria-jorge-isaacs/capitulo-64/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/maria-jorge-isaacs/lxv/",
+      "destination": "/leer/maria-jorge-isaacs/capitulo-65/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/niebla-miguel-de-unamuno/i/",
+      "destination": "/leer/niebla-miguel-de-unamuno/capitulo-1/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/niebla-miguel-de-unamuno/ii/",
+      "destination": "/leer/niebla-miguel-de-unamuno/capitulo-2/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/niebla-miguel-de-unamuno/iii/",
+      "destination": "/leer/niebla-miguel-de-unamuno/capitulo-3/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/niebla-miguel-de-unamuno/iv/",
+      "destination": "/leer/niebla-miguel-de-unamuno/capitulo-4/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/niebla-miguel-de-unamuno/v/",
+      "destination": "/leer/niebla-miguel-de-unamuno/capitulo-5/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/niebla-miguel-de-unamuno/vi/",
+      "destination": "/leer/niebla-miguel-de-unamuno/capitulo-6/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/niebla-miguel-de-unamuno/vii/",
+      "destination": "/leer/niebla-miguel-de-unamuno/capitulo-7/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/niebla-miguel-de-unamuno/viii/",
+      "destination": "/leer/niebla-miguel-de-unamuno/capitulo-8/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/niebla-miguel-de-unamuno/ix/",
+      "destination": "/leer/niebla-miguel-de-unamuno/capitulo-9/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/niebla-miguel-de-unamuno/x/",
+      "destination": "/leer/niebla-miguel-de-unamuno/capitulo-10/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/niebla-miguel-de-unamuno/xi/",
+      "destination": "/leer/niebla-miguel-de-unamuno/capitulo-11/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/niebla-miguel-de-unamuno/xii/",
+      "destination": "/leer/niebla-miguel-de-unamuno/capitulo-12/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/niebla-miguel-de-unamuno/xiii/",
+      "destination": "/leer/niebla-miguel-de-unamuno/capitulo-13/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/niebla-miguel-de-unamuno/xiv/",
+      "destination": "/leer/niebla-miguel-de-unamuno/capitulo-14/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/niebla-miguel-de-unamuno/xv/",
+      "destination": "/leer/niebla-miguel-de-unamuno/capitulo-15/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/niebla-miguel-de-unamuno/xvi/",
+      "destination": "/leer/niebla-miguel-de-unamuno/capitulo-16/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/niebla-miguel-de-unamuno/xvii/",
+      "destination": "/leer/niebla-miguel-de-unamuno/capitulo-17/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/niebla-miguel-de-unamuno/xviii/",
+      "destination": "/leer/niebla-miguel-de-unamuno/capitulo-18/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/niebla-miguel-de-unamuno/xix/",
+      "destination": "/leer/niebla-miguel-de-unamuno/capitulo-19/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/niebla-miguel-de-unamuno/xx/",
+      "destination": "/leer/niebla-miguel-de-unamuno/capitulo-20/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/niebla-miguel-de-unamuno/xxi/",
+      "destination": "/leer/niebla-miguel-de-unamuno/capitulo-21/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/niebla-miguel-de-unamuno/xxii/",
+      "destination": "/leer/niebla-miguel-de-unamuno/capitulo-22/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/niebla-miguel-de-unamuno/xxiii/",
+      "destination": "/leer/niebla-miguel-de-unamuno/capitulo-23/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/niebla-miguel-de-unamuno/xxiv/",
+      "destination": "/leer/niebla-miguel-de-unamuno/capitulo-24/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/niebla-miguel-de-unamuno/xxv/",
+      "destination": "/leer/niebla-miguel-de-unamuno/capitulo-25/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/niebla-miguel-de-unamuno/xxvi/",
+      "destination": "/leer/niebla-miguel-de-unamuno/capitulo-26/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/niebla-miguel-de-unamuno/xxvii/",
+      "destination": "/leer/niebla-miguel-de-unamuno/capitulo-27/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/niebla-miguel-de-unamuno/xxviii/",
+      "destination": "/leer/niebla-miguel-de-unamuno/capitulo-28/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/niebla-miguel-de-unamuno/xxix/",
+      "destination": "/leer/niebla-miguel-de-unamuno/capitulo-29/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/niebla-miguel-de-unamuno/xxx/",
+      "destination": "/leer/niebla-miguel-de-unamuno/capitulo-30/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/niebla-miguel-de-unamuno/xxxi/",
+      "destination": "/leer/niebla-miguel-de-unamuno/capitulo-31/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/niebla-miguel-de-unamuno/xxxii/",
+      "destination": "/leer/niebla-miguel-de-unamuno/capitulo-32/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/niebla-miguel-de-unamuno/xxxiii/",
+      "destination": "/leer/niebla-miguel-de-unamuno/capitulo-33/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/niebla-miguel-de-unamuno/xxxiv/",
+      "destination": "/leer/niebla-miguel-de-unamuno/capitulo-34/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/misericordia-benito-perez-galdos/i/",
+      "destination": "/leer/misericordia-benito-perez-galdos/capitulo-1/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/misericordia-benito-perez-galdos/ii/",
+      "destination": "/leer/misericordia-benito-perez-galdos/capitulo-2/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/misericordia-benito-perez-galdos/iii/",
+      "destination": "/leer/misericordia-benito-perez-galdos/capitulo-3/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/misericordia-benito-perez-galdos/iv/",
+      "destination": "/leer/misericordia-benito-perez-galdos/capitulo-4/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/misericordia-benito-perez-galdos/v/",
+      "destination": "/leer/misericordia-benito-perez-galdos/capitulo-5/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/misericordia-benito-perez-galdos/vi/",
+      "destination": "/leer/misericordia-benito-perez-galdos/capitulo-6/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/misericordia-benito-perez-galdos/vii/",
+      "destination": "/leer/misericordia-benito-perez-galdos/capitulo-7/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/misericordia-benito-perez-galdos/viii/",
+      "destination": "/leer/misericordia-benito-perez-galdos/capitulo-8/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/misericordia-benito-perez-galdos/ix/",
+      "destination": "/leer/misericordia-benito-perez-galdos/capitulo-9/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/misericordia-benito-perez-galdos/x/",
+      "destination": "/leer/misericordia-benito-perez-galdos/capitulo-10/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/misericordia-benito-perez-galdos/xi/",
+      "destination": "/leer/misericordia-benito-perez-galdos/capitulo-11/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/misericordia-benito-perez-galdos/xii/",
+      "destination": "/leer/misericordia-benito-perez-galdos/capitulo-12/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/misericordia-benito-perez-galdos/xiii/",
+      "destination": "/leer/misericordia-benito-perez-galdos/capitulo-13/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/misericordia-benito-perez-galdos/xiv/",
+      "destination": "/leer/misericordia-benito-perez-galdos/capitulo-14/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/misericordia-benito-perez-galdos/xv/",
+      "destination": "/leer/misericordia-benito-perez-galdos/capitulo-15/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/misericordia-benito-perez-galdos/xvi/",
+      "destination": "/leer/misericordia-benito-perez-galdos/capitulo-16/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/misericordia-benito-perez-galdos/xvii/",
+      "destination": "/leer/misericordia-benito-perez-galdos/capitulo-17/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/misericordia-benito-perez-galdos/xviii/",
+      "destination": "/leer/misericordia-benito-perez-galdos/capitulo-18/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/misericordia-benito-perez-galdos/xix/",
+      "destination": "/leer/misericordia-benito-perez-galdos/capitulo-19/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/misericordia-benito-perez-galdos/xx/",
+      "destination": "/leer/misericordia-benito-perez-galdos/capitulo-20/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/misericordia-benito-perez-galdos/xxi/",
+      "destination": "/leer/misericordia-benito-perez-galdos/capitulo-21/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/misericordia-benito-perez-galdos/xxii/",
+      "destination": "/leer/misericordia-benito-perez-galdos/capitulo-22/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/misericordia-benito-perez-galdos/xxiii/",
+      "destination": "/leer/misericordia-benito-perez-galdos/capitulo-23/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/misericordia-benito-perez-galdos/xxiv/",
+      "destination": "/leer/misericordia-benito-perez-galdos/capitulo-24/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/misericordia-benito-perez-galdos/xxv/",
+      "destination": "/leer/misericordia-benito-perez-galdos/capitulo-25/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/misericordia-benito-perez-galdos/xxvi/",
+      "destination": "/leer/misericordia-benito-perez-galdos/capitulo-26/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/misericordia-benito-perez-galdos/xxvii/",
+      "destination": "/leer/misericordia-benito-perez-galdos/capitulo-27/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/misericordia-benito-perez-galdos/xxviii/",
+      "destination": "/leer/misericordia-benito-perez-galdos/capitulo-28/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/misericordia-benito-perez-galdos/xxix/",
+      "destination": "/leer/misericordia-benito-perez-galdos/capitulo-29/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/misericordia-benito-perez-galdos/xxx/",
+      "destination": "/leer/misericordia-benito-perez-galdos/capitulo-30/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/misericordia-benito-perez-galdos/xxxi/",
+      "destination": "/leer/misericordia-benito-perez-galdos/capitulo-31/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/misericordia-benito-perez-galdos/xxxii/",
+      "destination": "/leer/misericordia-benito-perez-galdos/capitulo-32/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/misericordia-benito-perez-galdos/xxxiii/",
+      "destination": "/leer/misericordia-benito-perez-galdos/capitulo-33/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/misericordia-benito-perez-galdos/xxxiv/",
+      "destination": "/leer/misericordia-benito-perez-galdos/capitulo-34/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/misericordia-benito-perez-galdos/xxxv/",
+      "destination": "/leer/misericordia-benito-perez-galdos/capitulo-35/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/misericordia-benito-perez-galdos/xxxvi/",
+      "destination": "/leer/misericordia-benito-perez-galdos/capitulo-36/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/misericordia-benito-perez-galdos/xxxvii/",
+      "destination": "/leer/misericordia-benito-perez-galdos/capitulo-37/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/misericordia-benito-perez-galdos/xxxviii/",
+      "destination": "/leer/misericordia-benito-perez-galdos/capitulo-38/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/misericordia-benito-perez-galdos/xxxix/",
+      "destination": "/leer/misericordia-benito-perez-galdos/capitulo-39/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/misericordia-benito-perez-galdos/xl/",
+      "destination": "/leer/misericordia-benito-perez-galdos/capitulo-40/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/dona-perfecta-benito-perez-galdos/i/",
+      "destination": "/leer/dona-perfecta-benito-perez-galdos/capitulo-1/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/dona-perfecta-benito-perez-galdos/ii/",
+      "destination": "/leer/dona-perfecta-benito-perez-galdos/capitulo-2/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/dona-perfecta-benito-perez-galdos/iii/",
+      "destination": "/leer/dona-perfecta-benito-perez-galdos/capitulo-3/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/dona-perfecta-benito-perez-galdos/iv/",
+      "destination": "/leer/dona-perfecta-benito-perez-galdos/capitulo-4/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/dona-perfecta-benito-perez-galdos/v/",
+      "destination": "/leer/dona-perfecta-benito-perez-galdos/capitulo-5/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/dona-perfecta-benito-perez-galdos/vi/",
+      "destination": "/leer/dona-perfecta-benito-perez-galdos/capitulo-6/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/dona-perfecta-benito-perez-galdos/vii/",
+      "destination": "/leer/dona-perfecta-benito-perez-galdos/capitulo-7/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/dona-perfecta-benito-perez-galdos/viii/",
+      "destination": "/leer/dona-perfecta-benito-perez-galdos/capitulo-8/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/dona-perfecta-benito-perez-galdos/ix/",
+      "destination": "/leer/dona-perfecta-benito-perez-galdos/capitulo-9/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/dona-perfecta-benito-perez-galdos/x/",
+      "destination": "/leer/dona-perfecta-benito-perez-galdos/capitulo-10/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/dona-perfecta-benito-perez-galdos/xi/",
+      "destination": "/leer/dona-perfecta-benito-perez-galdos/capitulo-11/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/dona-perfecta-benito-perez-galdos/xii/",
+      "destination": "/leer/dona-perfecta-benito-perez-galdos/capitulo-12/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/dona-perfecta-benito-perez-galdos/xiii/",
+      "destination": "/leer/dona-perfecta-benito-perez-galdos/capitulo-13/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/dona-perfecta-benito-perez-galdos/xiv/",
+      "destination": "/leer/dona-perfecta-benito-perez-galdos/capitulo-14/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/dona-perfecta-benito-perez-galdos/xv/",
+      "destination": "/leer/dona-perfecta-benito-perez-galdos/capitulo-15/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/dona-perfecta-benito-perez-galdos/xvi/",
+      "destination": "/leer/dona-perfecta-benito-perez-galdos/capitulo-16/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/dona-perfecta-benito-perez-galdos/xvii/",
+      "destination": "/leer/dona-perfecta-benito-perez-galdos/capitulo-17/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/dona-perfecta-benito-perez-galdos/xviii/",
+      "destination": "/leer/dona-perfecta-benito-perez-galdos/capitulo-18/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/dona-perfecta-benito-perez-galdos/xix/",
+      "destination": "/leer/dona-perfecta-benito-perez-galdos/capitulo-19/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/dona-perfecta-benito-perez-galdos/xx/",
+      "destination": "/leer/dona-perfecta-benito-perez-galdos/capitulo-20/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/dona-perfecta-benito-perez-galdos/xxi/",
+      "destination": "/leer/dona-perfecta-benito-perez-galdos/capitulo-21/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/dona-perfecta-benito-perez-galdos/xxii/",
+      "destination": "/leer/dona-perfecta-benito-perez-galdos/capitulo-22/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/dona-perfecta-benito-perez-galdos/xxiii/",
+      "destination": "/leer/dona-perfecta-benito-perez-galdos/capitulo-23/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/dona-perfecta-benito-perez-galdos/xxiv/",
+      "destination": "/leer/dona-perfecta-benito-perez-galdos/capitulo-24/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/dona-perfecta-benito-perez-galdos/xxv/",
+      "destination": "/leer/dona-perfecta-benito-perez-galdos/capitulo-25/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/dona-perfecta-benito-perez-galdos/xxvi/",
+      "destination": "/leer/dona-perfecta-benito-perez-galdos/capitulo-26/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/dona-perfecta-benito-perez-galdos/xxvii/",
+      "destination": "/leer/dona-perfecta-benito-perez-galdos/capitulo-27/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/dona-perfecta-benito-perez-galdos/xxviii/",
+      "destination": "/leer/dona-perfecta-benito-perez-galdos/capitulo-28/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/dona-perfecta-benito-perez-galdos/xxix/",
+      "destination": "/leer/dona-perfecta-benito-perez-galdos/capitulo-29/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/dona-perfecta-benito-perez-galdos/xxx/",
+      "destination": "/leer/dona-perfecta-benito-perez-galdos/capitulo-30/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/dona-perfecta-benito-perez-galdos/xxxi/",
+      "destination": "/leer/dona-perfecta-benito-perez-galdos/capitulo-31/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/dona-perfecta-benito-perez-galdos/xxxii/",
+      "destination": "/leer/dona-perfecta-benito-perez-galdos/capitulo-32/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/dona-perfecta-benito-perez-galdos/xxxiii/",
+      "destination": "/leer/dona-perfecta-benito-perez-galdos/capitulo-33/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/marianela-benito-perez-galdos/i/",
+      "destination": "/leer/marianela-benito-perez-galdos/capitulo-1/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/marianela-benito-perez-galdos/ii/",
+      "destination": "/leer/marianela-benito-perez-galdos/capitulo-2/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/marianela-benito-perez-galdos/iii/",
+      "destination": "/leer/marianela-benito-perez-galdos/capitulo-3/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/marianela-benito-perez-galdos/iv/",
+      "destination": "/leer/marianela-benito-perez-galdos/capitulo-4/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/marianela-benito-perez-galdos/v/",
+      "destination": "/leer/marianela-benito-perez-galdos/capitulo-5/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/marianela-benito-perez-galdos/vi/",
+      "destination": "/leer/marianela-benito-perez-galdos/capitulo-6/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/marianela-benito-perez-galdos/vii/",
+      "destination": "/leer/marianela-benito-perez-galdos/capitulo-7/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/marianela-benito-perez-galdos/viii/",
+      "destination": "/leer/marianela-benito-perez-galdos/capitulo-8/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/marianela-benito-perez-galdos/ix/",
+      "destination": "/leer/marianela-benito-perez-galdos/capitulo-9/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/marianela-benito-perez-galdos/x/",
+      "destination": "/leer/marianela-benito-perez-galdos/capitulo-10/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/marianela-benito-perez-galdos/xi/",
+      "destination": "/leer/marianela-benito-perez-galdos/capitulo-11/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/marianela-benito-perez-galdos/xii/",
+      "destination": "/leer/marianela-benito-perez-galdos/capitulo-12/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/marianela-benito-perez-galdos/xiii/",
+      "destination": "/leer/marianela-benito-perez-galdos/capitulo-13/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/marianela-benito-perez-galdos/xiv/",
+      "destination": "/leer/marianela-benito-perez-galdos/capitulo-14/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/marianela-benito-perez-galdos/xv/",
+      "destination": "/leer/marianela-benito-perez-galdos/capitulo-15/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/marianela-benito-perez-galdos/xvi/",
+      "destination": "/leer/marianela-benito-perez-galdos/capitulo-16/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/marianela-benito-perez-galdos/xvii/",
+      "destination": "/leer/marianela-benito-perez-galdos/capitulo-17/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/marianela-benito-perez-galdos/xviii/",
+      "destination": "/leer/marianela-benito-perez-galdos/capitulo-18/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/marianela-benito-perez-galdos/xix/",
+      "destination": "/leer/marianela-benito-perez-galdos/capitulo-19/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/marianela-benito-perez-galdos/xx/",
+      "destination": "/leer/marianela-benito-perez-galdos/capitulo-20/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/marianela-benito-perez-galdos/xxi/",
+      "destination": "/leer/marianela-benito-perez-galdos/capitulo-21/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/marianela-benito-perez-galdos/xxii/",
+      "destination": "/leer/marianela-benito-perez-galdos/capitulo-22/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/trafalgar-benito-perez-galdos/1/",
+      "destination": "/leer/trafalgar-benito-perez-galdos/capitulo-1/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/trafalgar-benito-perez-galdos/2/",
+      "destination": "/leer/trafalgar-benito-perez-galdos/capitulo-2/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/trafalgar-benito-perez-galdos/3/",
+      "destination": "/leer/trafalgar-benito-perez-galdos/capitulo-3/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/trafalgar-benito-perez-galdos/4/",
+      "destination": "/leer/trafalgar-benito-perez-galdos/capitulo-4/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/trafalgar-benito-perez-galdos/5/",
+      "destination": "/leer/trafalgar-benito-perez-galdos/capitulo-5/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/trafalgar-benito-perez-galdos/6/",
+      "destination": "/leer/trafalgar-benito-perez-galdos/capitulo-6/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/trafalgar-benito-perez-galdos/7/",
+      "destination": "/leer/trafalgar-benito-perez-galdos/capitulo-7/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/trafalgar-benito-perez-galdos/8/",
+      "destination": "/leer/trafalgar-benito-perez-galdos/capitulo-8/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/trafalgar-benito-perez-galdos/9/",
+      "destination": "/leer/trafalgar-benito-perez-galdos/capitulo-9/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/trafalgar-benito-perez-galdos/10/",
+      "destination": "/leer/trafalgar-benito-perez-galdos/capitulo-10/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/trafalgar-benito-perez-galdos/11/",
+      "destination": "/leer/trafalgar-benito-perez-galdos/capitulo-11/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/trafalgar-benito-perez-galdos/12/",
+      "destination": "/leer/trafalgar-benito-perez-galdos/capitulo-12/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/trafalgar-benito-perez-galdos/13/",
+      "destination": "/leer/trafalgar-benito-perez-galdos/capitulo-13/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/trafalgar-benito-perez-galdos/14/",
+      "destination": "/leer/trafalgar-benito-perez-galdos/capitulo-14/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/trafalgar-benito-perez-galdos/15/",
+      "destination": "/leer/trafalgar-benito-perez-galdos/capitulo-15/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/trafalgar-benito-perez-galdos/16/",
+      "destination": "/leer/trafalgar-benito-perez-galdos/capitulo-16/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/trafalgar-benito-perez-galdos/17/",
+      "destination": "/leer/trafalgar-benito-perez-galdos/capitulo-17/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/el-buscon-francisco-de-quevedo/libro-primero-capitulo-i/",
+      "destination": "/leer/el-buscon-francisco-de-quevedo/libro-primero-capitulo-1/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/el-buscon-francisco-de-quevedo/libro-primero-capitulo-ii/",
+      "destination": "/leer/el-buscon-francisco-de-quevedo/libro-primero-capitulo-2/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/el-buscon-francisco-de-quevedo/libro-primero-capitulo-iii/",
+      "destination": "/leer/el-buscon-francisco-de-quevedo/libro-primero-capitulo-3/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/el-buscon-francisco-de-quevedo/libro-primero-capitulo-iv/",
+      "destination": "/leer/el-buscon-francisco-de-quevedo/libro-primero-capitulo-4/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/el-buscon-francisco-de-quevedo/libro-primero-capitulo-v/",
+      "destination": "/leer/el-buscon-francisco-de-quevedo/libro-primero-capitulo-5/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/el-buscon-francisco-de-quevedo/libro-primero-capitulo-vi/",
+      "destination": "/leer/el-buscon-francisco-de-quevedo/libro-primero-capitulo-6/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/el-buscon-francisco-de-quevedo/libro-primero-capitulo-vii/",
+      "destination": "/leer/el-buscon-francisco-de-quevedo/libro-primero-capitulo-7/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/el-buscon-francisco-de-quevedo/libro-segundo-capitulo-i/",
+      "destination": "/leer/el-buscon-francisco-de-quevedo/libro-segundo-capitulo-1/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/el-buscon-francisco-de-quevedo/libro-segundo-capitulo-ii/",
+      "destination": "/leer/el-buscon-francisco-de-quevedo/libro-segundo-capitulo-2/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/el-buscon-francisco-de-quevedo/libro-segundo-capitulo-iii/",
+      "destination": "/leer/el-buscon-francisco-de-quevedo/libro-segundo-capitulo-3/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/el-buscon-francisco-de-quevedo/libro-segundo-capitulo-iv/",
+      "destination": "/leer/el-buscon-francisco-de-quevedo/libro-segundo-capitulo-4/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/el-buscon-francisco-de-quevedo/libro-segundo-capitulo-v/",
+      "destination": "/leer/el-buscon-francisco-de-quevedo/libro-segundo-capitulo-5/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/el-buscon-francisco-de-quevedo/libro-segundo-capitulo-vi/",
+      "destination": "/leer/el-buscon-francisco-de-quevedo/libro-segundo-capitulo-6/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/el-buscon-francisco-de-quevedo/libro-tercero-capitulo-i/",
+      "destination": "/leer/el-buscon-francisco-de-quevedo/libro-tercero-capitulo-1/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/el-buscon-francisco-de-quevedo/libro-tercero-capitulo-ii/",
+      "destination": "/leer/el-buscon-francisco-de-quevedo/libro-tercero-capitulo-2/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/el-buscon-francisco-de-quevedo/libro-tercero-capitulo-iii/",
+      "destination": "/leer/el-buscon-francisco-de-quevedo/libro-tercero-capitulo-3/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/el-buscon-francisco-de-quevedo/libro-tercero-capitulo-iv/",
+      "destination": "/leer/el-buscon-francisco-de-quevedo/libro-tercero-capitulo-4/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/el-buscon-francisco-de-quevedo/libro-tercero-capitulo-v/",
+      "destination": "/leer/el-buscon-francisco-de-quevedo/libro-tercero-capitulo-5/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/el-buscon-francisco-de-quevedo/libro-tercero-capitulo-vi/",
+      "destination": "/leer/el-buscon-francisco-de-quevedo/libro-tercero-capitulo-6/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/el-buscon-francisco-de-quevedo/libro-tercero-capitulo-vii/",
+      "destination": "/leer/el-buscon-francisco-de-quevedo/libro-tercero-capitulo-7/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/el-buscon-francisco-de-quevedo/libro-tercero-capitulo-viii/",
+      "destination": "/leer/el-buscon-francisco-de-quevedo/libro-tercero-capitulo-8/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/el-buscon-francisco-de-quevedo/libro-tercero-capitulo-ix/",
+      "destination": "/leer/el-buscon-francisco-de-quevedo/libro-tercero-capitulo-9/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/el-buscon-francisco-de-quevedo/libro-tercero-capitulo-x/",
+      "destination": "/leer/el-buscon-francisco-de-quevedo/libro-tercero-capitulo-10/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/cumbres-borrascosas-emily-bronte/cumbres-borrascosas-emily-bronte.pdf",
+      "destination": "/leer/",
+      "permanent": true
+    },
+    {
+      "source": "/la-filosofia-moderna-descartes-spinoza-/",
+      "destination": "/la-filosofia-moderna-descartes-spinoza-leibniz-locke-hume-y-kant/",
+      "permanent": true
+    },
+    {
+      "source": "/el-shinigami-ryuk-explorando-la-doble-moral-en-death-note/_wp_link_placeholder/",
+      "destination": "/el-shinigami-ryuk-explorando-la-doble-moral-en-death-note/",
+      "permanent": true
+    },
+    {
+      "source": "/author/flinix/",
+      "destination": "/acerca-de-labibliotecafilosofica/",
+      "permanent": true
+    },
+    {
+      "source": "/albert-camus-la-caida/",
+      "destination": "/albert-camus-la-caida-pdf/",
+      "permanent": true
+    },
+    {
+      "source": "/albert-camus-el-malentendido/",
+      "destination": "/albert-camus-el-malentendido-pdf/",
+      "permanent": true
+    },
+    {
+      "source": "/ecce-homo-como-se-llega-a-ser-lo-que-se-es-friedrich-nietzsche/",
+      "destination": "/ecce-homo-friedrich-nietzsche-pdf/",
+      "permanent": true
+    },
+    {
+      "source": "/20-libros-de-filosofia-sobre-etica-gratis-pdf/",
+      "destination": "/libros-de-filosofia-sobre-etica-gratis-pdf/",
+      "permanent": true
+    },
+    {
+      "source": "/20-libros-de-filosofia-sobre-epistemologia-gratis-pdf/",
+      "destination": "/libros-filosofia-epistemologia-pdf/",
+      "permanent": true
+    },
+    {
+      "source": "/de-20-libros-online-gratis-con-los-mejores-generos-literarios/",
+      "destination": "/libros-online-gratis-mejores-generos-literarios/",
+      "permanent": true
+    },
+    {
+      "source": "/contact/",
+      "destination": "/acerca-de-labibliotecafilosofica/",
+      "permanent": true
+    },
+    {
+      "source": "/contact-us/",
+      "destination": "/acerca-de-labibliotecafilosofica/",
+      "permanent": true
+    },
+    {
+      "source": "/about-us/",
+      "destination": "/acerca-de-labibliotecafilosofica/",
+      "permanent": true
+    },
+    {
+      "source": "/labibliotecafilosofica-com/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/home-v2/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/",
+      "destination": "/articulos/",
+      "permanent": true
+    },
+    {
+      "source": "/home/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/categorias/libros-pdf-gratis/autores/platon/",
+      "destination": "/libros-pdf-gratis/autores/platon/",
+      "permanent": true
+    },
+    {
+      "source": "/:a/:b/feed/",
+      "destination": "/:a/:b/",
+      "permanent": true
+    },
+    {
+      "source": "/:a/:b/:c/feed/",
+      "destination": "/:a/:b/:c/",
+      "permanent": true
+    },
+    {
       "source": "/rutas/aprender-idiomas-leyendo/",
       "destination": "/rutas/aprender-ingles-leyendo/",
       "permanent": true
@@ -1500,6 +2770,31 @@
       "permanent": true
     },
     {
+      "source": "/leer/el-gato-negro-poe/",
+      "destination": "/el-gato-negro-poe/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/el-fantasma-de-canterville-wilde/",
+      "destination": "/el-fantasma-de-canterville-wilde/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/la-caida-de-la-casa-usher-poe/",
+      "destination": "/la-caida-de-la-casa-usher-poe/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/el-corazon-delator-poe/",
+      "destination": "/el-corazon-delator-poe/",
+      "permanent": true
+    },
+    {
+      "source": "/inicio/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
       "source": "/leer/el-principe-maquiavelo/",
       "destination": "/el-principe-maquiavelo/",
       "permanent": true
@@ -1877,6 +3172,61 @@
     {
       "source": "/leer/rinconete-y-cortadillo-cervantes/",
       "destination": "/rinconete-y-cortadillo-cervantes/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/discurso-del-metodo-descartes/",
+      "destination": "/descartes-discurso-del-metodo-pdf/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/robinson-crusoe-defoe/",
+      "destination": "/robinson-crusoe-pdf-daniel-defoe/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/voltaire-el-hombre-de-los-cuarenta-escudos/",
+      "destination": "/voltaire-el-hombre-de-los-cuarenta-escudos/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/voltaire-el-ingenuo/",
+      "destination": "/voltaire-el-ingenuo/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/voltaire-la-henriada/",
+      "destination": "/voltaire-la-henriada/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/voltaire-la-princesa-de-babilonia/",
+      "destination": "/voltaire-la-princesa-de-babilonia/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/critias-platon/",
+      "destination": "/critias-platon/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/epinomis-platon/",
+      "destination": "/epinomis-platon/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/hipias-mayor-platon/",
+      "destination": "/hipias-mayor-platon/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/menexeno-platon/",
+      "destination": "/menexeno-platon/",
+      "permanent": true
+    },
+    {
+      "source": "/leer/timeo-platon/",
+      "destination": "/timeo-platon/",
       "permanent": true
     }
   ],

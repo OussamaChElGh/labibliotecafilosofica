@@ -1,0 +1,217 @@
+{
+  "slug": "voltaire-la-henriada",
+  "title": "La Henriada",
+  "author": "Voltaire",
+  "author_route": "/libros-pdf-gratis/autores/voltaire/",
+  "book_route": "/voltaire-la-henriada/",
+  "translator": "Pedro Bazán de Mendoza",
+  "edition": "1816",
+  "source_url": "https://es.wikisource.org/wiki/La_Henriada",
+  "source_revision": 1512384,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.es",
+  "speakers": {},
+  "chapters": [
+    {
+      "slug": "canto-1",
+      "title": "Canto I",
+      "summary": "Enrique III unido con Enrique de Borbón, rey de Navarra, contra la Liga, habiendo comenzado ya el bloqueo de París, envía secretamente Enrique a pedir socorro a Isabel, reina de Inglaterra. Sufre el Héroe una tempestad. Aporta a una isla, donde un anciano católico le predice su conversión y su advenimiento al trono. Descripción de la Inglaterra y de su Gobierno.",
+      "start": 0,
+      "end": 717
+    },
+    {
+      "slug": "canto-2",
+      "title": "Canto II",
+      "summary": "Enrique el Grande cuenta a la reina Isabel la historia de las desgracias de la Francia. Se remonta hasta el origen de ellas, y entra en el detalle de la carnicería ejecutada la noche de San Bartolomé.",
+      "start": 718,
+      "end": 1384
+    },
+    {
+      "slug": "canto-3",
+      "title": "Canto III",
+      "summary": "Continua el Héroe la historia de las guerras civiles de Francia. Funesta muerte de Carlos IX. Reinado de Enrique III. Su carácter. El del famoso Duque de Guisa, conocido por el apodo de Balafré. Batalla de Cutrás. Asesinato del duque de Guisa. Extremos a que se vio reducido Enrique III. Mayena Jefe de la Liga. De Omala su Héroe. Reconciliación de Enrique III con Enrique Rey de Navarra. Socorros prometidos por la Reina Isabel. Su respuesta a Enrique de Borbón.",
+      "start": 1385,
+      "end": 2132
+    },
+    {
+      "slug": "canto-4",
+      "title": "Canto IV",
+      "summary": "De Aumale se hallaba a punto de apoderarse del campo de Enrique III, cuando volviendo el Héroe de Inglaterra, bate a los Ligados, y hace cambiar la fortuna. La Discordia consuela a Mayenne, y vuela a Roma en busca de socorros. Descripción de Roma, donde reinaba al tiempo Sixto V. La Discordia encuentra allí la Política. Vuelve con ella a París. Subleva la Sorbona. Anima a losDez-y-seis, y arma a los frailes. Entréganse al brazo del verdugo magistrados del partido del Rey. Turbaciones y confusión horribles en París.",
+      "start": 2133,
+      "end": 3019
+    },
+    {
+      "slug": "canto-5",
+      "title": "Canto V",
+      "summary": "Apriétase vivamente a los sitiados. La Discordia excita a Jacobo Clemente a salir de París, para asesinar al Rey. Llama del profundo de los infiernos al Demonio del Fanatismo, que dirige el parricidio. Sacrificio de los ligados a los espíritus infernales. Enrique III es asesinado. Sentimientos de Enrique IV. Este es reconocido Rey por el Ejército.",
+      "start": 3020,
+      "end": 3735
+    },
+    {
+      "slug": "canto-6",
+      "title": "Canto VI",
+      "summary": "Después de la muerte de Enrique III los estados de la Liga se juntan en París para elegir Rey. Mientras ellos se ocupan en deliberaciones, Enrique IV da un asalto a la ciudad. Disuélvese la Asamblea de los estados. Sus miembros van a combatir sobre la muralla. Descripción de este combate. Aparición de S. Luis a Enrique IV.",
+      "start": 3736,
+      "end": 4434
+    },
+    {
+      "slug": "canto-7",
+      "title": "Canto VII",
+      "summary": "San Luis transporta a Enrique IV en espíritu al cielo y a los infiernos. Le hace ver allí el palacio de los destinos, su posteridad, y los grandes hombres que debía producir la Francia.",
+      "start": 4435,
+      "end": 5343
+    },
+    {
+      "slug": "canto-8",
+      "title": "Canto VIII",
+      "summary": "El Conde de Egmond viene de parte del Rey de España al socorro de Mayenne, y de los Ligados. Batalla de Ivry, en que es deshecho Mayenne, y muerto de Egmond. Valor y clemencia de Enrique el Grande.",
+      "start": 5344,
+      "end": 6281
+    },
+    {
+      "slug": "canto-9",
+      "title": "Canto IX",
+      "summary": "Descripción del templo del Amor. La Discordia implora su poder para afeminar el valor de Enrique IV. Este héroe es retenido algún tiempo cerca de Mma. De Estrée, tan célebre bajo el nombre de la bella Gabriela. Morné le arranca a su amor y el Rey vuelve a su ejército.",
+      "start": 6282,
+      "end": 6942
+    },
+    {
+      "slug": "canto-10",
+      "title": "Canto X",
+      "summary": "Vuelve el Rey a su ejército. Renuévase el sitio. Combate singular del vizconde de Turena y el caballero de Aumale. Hambre horrible, que consume la ciudad. El Rey alimenta a los mismos sitiados. El Cielo recompensa, por fin, sus virtudes. La Verdad viene a iluminarle. París le abre sus puertas, y acábase la guerra.",
+      "start": 6943,
+      "end": 7882
+    }
+  ],
+  "description": "La Henriada de Voltaire: resumen, ideas principales y el libro completo para leer online gratis o descargar en PDF. Poema épico sobre las guerras de religión y la tolerancia.",
+  "intro": "<p>La Henriada es un poema épico en diez cantos sobre Enrique de Navarra, el futuro Enrique IV de Francia, durante las guerras de religión del siglo XVI. Enrique narra a la reina Isabel de Inglaterra la matanza de San Bartolomé y las luchas entre católicos y protestantes.</p><p>Aquí puedes leer La Henriada completo, dividido en cantos. Se respeta la ortografía de la edición original.</p>",
+  "cover": {
+    "color": "negro",
+    "number": 126
+  },
+  "ficha": {
+    "genero": "Poema épico",
+    "unidad": "cantos",
+    "tema": "las guerras de religión y la tolerancia",
+    "resumen": [
+      "La Henriada es un poema épico en diez cantos sobre Enrique de Navarra, el futuro Enrique IV de Francia, durante las guerras de religión del siglo XVI. Enrique narra a la reina Isabel de Inglaterra la matanza de San Bartolomé y las luchas entre católicos y protestantes.",
+      "El poema culmina con el asedio de París, la conversión de Enrique al catolicismo y la paz del reino. Voltaire convierte a Enrique IV en el modelo de rey tolerante y denuncia el fanatismo de la Liga católica. Fue la obra que le dio fama en su tiempo."
+    ],
+    "personajes": [
+      [
+        "Enrique IV",
+        "Rey de Navarra y de Francia, héroe tolerante del poema."
+      ],
+      [
+        "Isabel I de Inglaterra",
+        "Reina a la que Enrique cuenta la historia de las guerras."
+      ],
+      [
+        "Mayenne",
+        "Jefe de la Liga católica, enemigo de Enrique."
+      ]
+    ],
+    "ideas": [
+      "El fanatismo religioso como origen de las guerras civiles.",
+      "Enrique IV como modelo de rey tolerante.",
+      "La epopeya puesta al servicio de las ideas ilustradas."
+    ],
+    "faq": [
+      [
+        "¿De qué trata La Henriada?",
+        "Es un poema épico sobre Enrique IV de Francia y las guerras de religión entre católicos y protestantes, con la matanza de San Bartolomé y el asedio de París."
+      ],
+      [
+        "¿Cuándo se publicó La Henriada?",
+        "Una primera versión apareció en 1723 con el título La Liga; la edición definitiva se publicó en Londres en 1728."
+      ]
+    ],
+    "año": "1728"
+  },
+  "guide": {
+    "auto": true,
+    "seo_title": "La Henriada de Voltaire: resumen por cantos, ideas y análisis",
+    "description": "Resumen de La Henriada de Voltaire (10 cantos): de qué trata, recorrido por cantos, ideas clave, frases destacadas y lectura completa gratis.",
+    "short": "La Henriada es un poema épico en diez cantos sobre Enrique de Navarra, el futuro Enrique IV de Francia, durante las guerras de religión del siglo XVI. Enrique narra a la reina Isabel de Inglaterra la matanza de San Bartolomé y las luchas entre católicos y protestantes.",
+    "intro": "<p>La Henriada es un poema épico en diez cantos sobre Enrique de Navarra, el futuro Enrique IV de Francia, durante las guerras de religión del siglo XVI. Enrique narra a la reina Isabel de Inglaterra la matanza de San Bartolomé y las luchas entre católicos y protestantes.</p><p>El poema culmina con el asedio de París, la conversión de Enrique al catolicismo y la paz del reino. Voltaire convierte a Enrique IV en el modelo de rey tolerante y denuncia el fanatismo de la Liga católica. Fue la obra que le dio fama en su tiempo.</p>",
+    "chapters": {
+      "canto-1": "Enrique III unido con Enrique de Borbón, rey de Navarra, contra la Liga, habiendo comenzado ya el bloqueo de París, envía secretamente Enrique a pedir socorro a Isabel, reina de Inglaterra. Sufre el Héroe una tempestad. Aporta a una isla, donde un anciano católico le predice su conversión y su advenimiento al trono. Descripción de la Inglaterra y de su Gobierno.",
+      "canto-2": "Enrique el Grande cuenta a la reina Isabel la historia de las desgracias de la Francia. Se remonta hasta el origen de ellas, y entra en el detalle de la carnicería ejecutada la noche de San Bartolomé.",
+      "canto-3": "Continua el Héroe la historia de las guerras civiles de Francia. Funesta muerte de Carlos IX. Reinado de Enrique III. Su carácter. El del famoso Duque de Guisa, conocido por el apodo de Balafré. Batalla de Cutrás. Asesinato del duque de Guisa. Extremos a que se vio reducido Enrique III. Mayena Jefe de la Liga. De Omala su Héroe. Reconciliación de Enrique III con Enrique Rey de Navarra. Socorros prometidos por la Reina Isabel. Su respuesta a Enrique de Borbón.",
+      "canto-4": "De Aumale se hallaba a punto de apoderarse del campo de Enrique III, cuando volviendo el Héroe de Inglaterra, bate a los Ligados, y hace cambiar la fortuna. La Discordia consuela a Mayenne, y vuela a Roma en busca de socorros. Descripción de Roma, donde reinaba al tiempo Sixto V. La Discordia encuentra allí la Política. Vuelve con ella a París. Subleva la Sorbona. Anima a losDez-y-seis, y arma a los frailes. Entréganse al brazo del verdugo magistrados del partido del Rey. Turbaciones y confusión horribles en París.",
+      "canto-5": "Apriétase vivamente a los sitiados. La Discordia excita a Jacobo Clemente a salir de París, para asesinar al Rey. Llama del profundo de los infiernos al Demonio del Fanatismo, que dirige el parricidio. Sacrificio de los ligados a los espíritus infernales. Enrique III es asesinado. Sentimientos de Enrique IV. Este es reconocido Rey por el Ejército.",
+      "canto-6": "Después de la muerte de Enrique III los estados de la Liga se juntan en París para elegir Rey. Mientras ellos se ocupan en deliberaciones, Enrique IV da un asalto a la ciudad. Disuélvese la Asamblea de los estados. Sus miembros van a combatir sobre la muralla. Descripción de este combate. Aparición de S. Luis a Enrique IV.",
+      "canto-7": "San Luis transporta a Enrique IV en espíritu al cielo y a los infiernos. Le hace ver allí el palacio de los destinos, su posteridad, y los grandes hombres que debía producir la Francia.",
+      "canto-8": "El Conde de Egmond viene de parte del Rey de España al socorro de Mayenne, y de los Ligados. Batalla de Ivry, en que es deshecho Mayenne, y muerto de Egmond. Valor y clemencia de Enrique el Grande.",
+      "canto-9": "Descripción del templo del Amor. La Discordia implora su poder para afeminar el valor de Enrique IV. Este héroe es retenido algún tiempo cerca de Mma. De Estrée, tan célebre bajo el nombre de la bella Gabriela. Morné le arranca a su amor y el Rey vuelve a su ejército.",
+      "canto-10": "Vuelve el Rey a su ejército. Renuévase el sitio. Combate singular del vizconde de Turena y el caballero de Aumale. Hambre horrible, que consume la ciudad. El Rey alimenta a los mismos sitiados. El Cielo recompensa, por fin, sus virtudes. La Verdad viene a iluminarle. París le abre sus puertas, y acábase la guerra."
+    },
+    "characters": [
+      {
+        "name": "Enrique IV",
+        "text": "Rey de Navarra y de Francia, héroe tolerante del poema."
+      },
+      {
+        "name": "Isabel I de Inglaterra",
+        "text": "Reina a la que Enrique cuenta la historia de las guerras."
+      },
+      {
+        "name": "Mayenne",
+        "text": "Jefe de la Liga católica, enemigo de Enrique."
+      }
+    ],
+    "ideas": [
+      {
+        "title": "Ideas principales",
+        "text": "El fanatismo religioso como origen de las guerras civiles. Enrique IV como modelo de rey tolerante. La epopeya puesta al servicio de las ideas ilustradas."
+      },
+      {
+        "title": "Contexto de La Henriada",
+        "text": "Voltaire empezó el poema con poco más de veinte años, en parte durante su encierro en la Bastilla. La primera versión apareció en 1723 con el título de La Liga, y la versión definitiva, dedicada a la reina de Inglaterra, en 1728."
+      },
+      {
+        "title": "Claves de lectura",
+        "text": "La Henriada canta el asedio de París por Enrique III y Enrique de Navarra durante las guerras de religión, la matanza de San Bartolomé y la conversión de Enrique IV. Su tema es la tolerancia frente a la violencia religiosa."
+      },
+      {
+        "title": "Para leerla hoy",
+        "text": "En su tiempo se consideró la gran epopeya francesa y dio a Voltaire una fama enorme. Hoy se lee menos, pero muestra que la defensa de la tolerancia está en su obra desde el principio."
+      }
+    ],
+    "quotes": [
+      {
+        "text": "El héroe canto, que reinó en la Francia",
+        "chapter": "canto-1",
+        "by": "Voltaire"
+      },
+      {
+        "text": "Que más grande y más héroe en verdad fuera;",
+        "chapter": "canto-3",
+        "by": "Voltaire"
+      },
+      {
+        "text": "Fuera un tiempo, es verdad; más ¿que importaba?",
+        "chapter": "canto-5",
+        "by": "Voltaire"
+      }
+    ],
+    "faq": [
+      {
+        "q": "¿De qué trata La Henriada?",
+        "a": "Es un poema épico sobre Enrique IV de Francia y las guerras de religión entre católicos y protestantes, con la matanza de San Bartolomé y el asedio de París."
+      },
+      {
+        "q": "¿Cuándo se publicó La Henriada?",
+        "a": "Una primera versión apareció en 1723 con el título La Liga; la edición definitiva se publicó en Londres en 1728."
+      },
+      {
+        "q": "¿Quién es el héroe de La Henriada?",
+        "a": "Enrique IV de Francia, que puso fin a las guerras de religión y promulgó el Edicto de Nantes."
+      },
+      {
+        "q": "¿Cuántas cantos tiene La Henriada?",
+        "a": "Nuestra edición digital de La Henriada tiene 10 cantos, que pueden leerse online una a una o descargarse completas en PDF y EPUB, gratis y sin registro."
+      }
+    ]
+  }
+}

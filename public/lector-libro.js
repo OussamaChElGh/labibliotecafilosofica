@@ -152,6 +152,7 @@
   const go = delta => {
     if (!enabled) return
     const target = page + delta * perView
+    if (delta > 0 && target + perView >= pages) window.bibliotecaChapterComplete?.('libro')
     if (target < 0) { if (data.prev) location.href = data.prev + '#final'; return }
     if (target >= pages) { if (data.next) { const all = readAll(); all[data.book] = { ...all[data.book], route: data.next, position: 0 }; writeAll(all); location.href = data.next } return }
     page = clampPage(target); render(true, delta)

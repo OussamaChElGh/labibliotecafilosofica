@@ -1,11 +1,46 @@
 const catalog = document.querySelector("[data-catalog]");
 const readingRoute = document.querySelector('[data-reading-route]');
+// Eventos de GA4. gtag.js no lee los objetos {event: …} que se meten en el dataLayer (eso solo lo hace
+// Google Tag Manager), así que el evento se envía con gtag('event', …). sync-biblioteca.js usa window.bibliotecaTrack.
 const track = (name, detail = {}) => {
-  const event = { event: name, ...detail, ts: Date.now() };
-  window.dataLayer = window.dataLayer || [];
-  window.dataLayer.push(event);
-  window.dispatchEvent(new CustomEvent('biblioteca:analytics', { detail: event }));
+  try { if (typeof window.gtag === 'function') window.gtag('event', name, detail); } catch {}
+  window.dispatchEvent(new CustomEvent('biblioteca:analytics', { detail: { event: name, ...detail, ts: Date.now() } }));
 };
+window.bibliotecaTrack = track;
+
+// Clics en Amazon (afiliados), descargas de PDF/EPUB y capítulos leídos hasta el final.
+document.addEventListener('click', (event) => {
+  const link = event.target.closest?.('a[href]');
+  if (!link) return;
+  const book = location.pathname.split('/').filter(Boolean)[location.pathname.startsWith('/leer/') ? 1 : 0] || '';
+  if (/(^|\.)amazon\./.test(link.hostname)) {
+    const placement = link.closest('.paper-box') ? 'recuadro_papel' : link.closest('.book-detail') ? 'botones_ficha'
+      : link.closest('.reader-article') ? 'lector' : 'texto';
+    track('affiliate_click', { store: link.hostname.replace(/^www\./, ''), placement, book, link_text: link.textContent.trim().slice(0, 80) });
+  } else if (/\.(pdf|epub)$/i.test(link.pathname)) {
+    track('book_download', { file_extension: link.pathname.split('.').pop().toLowerCase(), book, file_name: link.pathname.split('/').pop() });
+  }
+}, true);
+;(() => {
+  // Capítulo terminado: en lectura continua, al ver los botones de capítulo; en modo libro, lector-libro.js
+  // llama a bibliotecaChapterComplete al llegar a la última página. Una vez por página vista.
+  const pager = document.querySelector('.reader-article .chapter-pager');
+  if (!pager) return;
+  const [, , book = '', chapter = ''] = location.pathname.split('/');
+  let sent = false;
+  window.bibliotecaChapterComplete = (mode) => {
+    if (sent) return;
+    sent = true;
+    track('chapter_complete', { book, chapter, mode });
+  };
+  if (!('IntersectionObserver' in window)) return;
+  const observer = new IntersectionObserver((entries) => {
+    if (!entries.some((entry) => entry.isIntersecting)) return;
+    observer.disconnect();
+    window.bibliotecaChapterComplete('continua');
+  });
+  observer.observe(pager);
+})();
 if (readingRoute) {
   const key = 'biblioteca.route.intro-filosofia.v1';
   const steps = [...readingRoute.querySelectorAll('[data-route-step]')];
@@ -712,7 +747,7 @@ if(document.querySelector('.reader-v2')){
     const s = document.createElement('script'); s.src = src; s.defer = true;
     s.onload = resolve; s.onerror = reject; document.head.append(s);
   });
-  loadScript('/supabase-config.js').then(() => loadScript('/sync-biblioteca.js')).catch(() => {});
+  loadScript('/supabase-config.js?v=a499adcf').then(() => loadScript('/sync-biblioteca.js?v=e531a07a')).catch(() => {});
 })();
 
 // Muestra en la cabecera cuántos libros tiene el lector en «Mi biblioteca».
@@ -730,4 +765,193 @@ if(document.querySelector('.reader-v2')){
   addEventListener('biblioteca:local-change', updateCount);
   addEventListener('biblioteca:synced', updateCount);
   updateCount();
+})();
+
+// Boletín por correo (Brevo, doble confirmación). Recuadro en un punto visible de cada tipo de página (no al pie):
+// portada tras el buscador, capítulos tras la paginación, guías y artículos tras el resumen rápido, fichas tras el
+// aviso de la guía. Ni en el propio boletín ni en privacidad. El formulario de /boletin/ usa el mismo envío.
+// Ver api/suscribir.js y boletin.py.
+;(() => {
+  const KEY = 'biblioteca.boletin.v1';
+  const path = location.pathname;
+  const skip = /^\/(boletin|politica-de-privacidad)\//.test(path);
+  const footer = document.querySelector('footer.editorial-footer');
+  let done = false;
+  try { done = localStorage.getItem(KEY) === 'enviado'; } catch {}
+  if (footer && !skip && !done) {
+    const box = document.createElement('section');
+    box.className = 'boletin-box';
+    box.setAttribute('aria-labelledby', 'boletin-titulo');
+    box.innerHTML = `<div class="boletin-texto"><p class="eyebrow">Boletín gratuito</p>
+<h2 id="boletin-titulo">Una lectura clásica cada semana en tu correo</h2>
+<p>Una obra para leer gratis, su resumen y una idea para pensar. Sin publicidad y con baja en un clic.</p></div>
+<form class="boletin-form" data-boletin data-origen="recuadro" novalidate>
+<label for="boletin-email">Tu correo electrónico</label>
+<div class="boletin-fila"><input id="boletin-email" type="email" name="email" autocomplete="email" required placeholder="nombre@correo.com"><button type="submit">Suscribirme</button></div>
+<input class="boletin-trampa" type="text" name="web" tabindex="-1" autocomplete="off" aria-hidden="true">
+<label class="boletin-acepto"><input type="checkbox" name="acepto" required> Acepto recibir el boletín y la <a href="/politica-de-privacidad/">política de privacidad</a>.</label>
+<p class="boletin-estado" role="status"></p></form>`;
+    const q = (selector) => document.querySelector(selector);
+    const spot = (path === '/' && q('.folio-discover') && ['after', q('.folio-discover')])
+      || (q('.reader-article .chapter-pager') && ['after', q('.reader-article .chapter-pager')])
+      || (q('.reader-article .quick-answer') && ['after', q('.reader-article .quick-answer')])
+      || (q('.reader-article .guide-callout') && ['after', q('.reader-article .guide-callout')])
+      || (q('.reader-article .entry > h2:nth-of-type(3)') && ['before', q('.reader-article .entry > h2:nth-of-type(3)')])
+      || ['before', footer];
+    if (spot[1].closest('.reader-article')) box.classList.add('boletin-box--en-texto');
+    spot[1][spot[0]](box);
+  }
+  document.querySelectorAll('form[data-boletin]').forEach((form) => {
+    const status = form.querySelector('.boletin-estado');
+    const button = form.querySelector('button[type=submit]');
+    const say = (text, ok) => { status.textContent = text; status.dataset.ok = ok ? '1' : '0'; };
+    form.addEventListener('submit', async (event) => {
+      event.preventDefault();
+      const email = form.elements.email.value.trim();
+      if (!form.elements.email.checkValidity() || !email) return say('Escribe un correo electrónico válido.', false);
+      if (!form.elements.acepto.checked) return say('Marca la casilla para aceptar la política de privacidad.', false);
+      button.disabled = true; say('Enviando…', true);
+      try {
+        const res = await fetch('/api/suscribir/', {
+          method: 'POST', headers: { 'content-type': 'application/json' },
+          body: JSON.stringify({ email, acepto: true, web: form.elements.web.value, origen: `${form.dataset.origen} ${path}` }),
+        });
+        const data = await res.json().catch(() => ({}));
+        if (!res.ok || !data.ok) throw new Error(data.error || res.status);
+        say('¡Casi está! Te hemos enviado un correo: pulsa el enlace para confirmar la suscripción.', true);
+        form.querySelectorAll('.boletin-fila, label').forEach((el) => { el.hidden = true; });
+        try { localStorage.setItem(KEY, 'enviado'); } catch {}
+        track('newsletter_signup', { placement: form.dataset.origen, page_path: path });
+      } catch (error) {
+        say(String(error.message) === 'email' ? 'Ese correo no parece válido. Revísalo, por favor.'
+          : 'No hemos podido completar la suscripción. Inténtalo de nuevo en unos minutos.', false);
+      } finally { button.disabled = false; }
+    });
+  });
+})();
+
+// Cuenta: botón «Entrar» siempre visible en la cabecera, ventana de acceso con Google y One Tap.
+// La sesión la lleva sync-biblioteca.js (Supabase); aquí solo se carga cuando hace falta, para no pesar en cada página.
+;(() => {
+  const AUTH_HINT = 'biblioteca.auth.active';
+  const VISITS = 'biblioteca.visitas.v1';
+  const get = (key) => { try { return localStorage.getItem(key); } catch { return null; } };
+  const set = (key, value) => { try { localStorage.setItem(key, value); } catch {} };
+  const loggedIn = () => get(AUTH_HINT) === '1';
+  const path = location.pathname;
+  const GOOGLE_G = '<svg class="g-logo" viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.5 0 6.6 1.2 9.1 3.6l6.8-6.8C35.8 2.4 30.3 0 24 0 14.6 0 6.6 5.4 2.6 13.3l7.9 6.1C12.4 13.6 17.7 9.5 24 9.5z"/><path fill="#4285F4" d="M46.1 24.6c0-1.6-.1-3.1-.4-4.6H24v9h12.4c-.5 2.9-2.2 5.3-4.6 6.9l7.4 5.7c4.3-4 6.9-9.9 6.9-17z"/><path fill="#FBBC05" d="M10.5 28.6c-.5-1.4-.8-3-.8-4.6s.3-3.2.8-4.6l-7.9-6.1C.9 16.6 0 20.2 0 24s.9 7.4 2.6 10.7l7.9-6.1z"/><path fill="#34A853" d="M24 48c6.5 0 11.9-2.1 15.9-5.8l-7.4-5.7c-2.1 1.4-4.8 2.3-8.5 2.3-6.3 0-11.6-4.1-13.5-9.8l-7.9 6.1C6.6 42.6 14.6 48 24 48z"/></svg>';
+  const USER_ICON = '<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg>';
+
+  const loadScript = (src) => new Promise((resolve, reject) => {
+    if (document.querySelector(`script[src="${src}"]`)) return resolve();
+    const script = Object.assign(document.createElement('script'), { src, async: true });
+    script.onload = resolve; script.onerror = reject;
+    document.head.append(script);
+  });
+  const waitAuth = () => new Promise((resolve) => {
+    const started = Date.now();
+    const check = () => window.bibliotecaAuth ? resolve(window.bibliotecaAuth)
+      : Date.now() - started > 15000 ? resolve(null) : setTimeout(check, 150);
+    check();
+  });
+  let loading = null;
+  const loadAuth = () => (loading ||= loadScript('/supabase-config.js?v=a499adcf').then(() => loadScript('/sync-biblioteca.js?v=e531a07a')).then(waitAuth).catch(() => null));
+  window.bibliotecaLoadAuth = loadAuth;
+
+  const savedCount = () => {
+    try { const s = JSON.parse(get('biblioteca.saved-books.v1') || '[]'); return Array.isArray(s) ? new Set(s).size : 0; } catch { return 0; }
+  };
+
+  // Botón de la cabecera (sustituye al enlace «Mi biblioteca», que el CSS ocultaba en móvil y portátiles).
+  const tools = document.querySelector('.masthead .header-tools');
+  let pill = null;
+  const renderPill = () => {
+    if (!tools) return;
+    const fresh = loggedIn()
+      ? Object.assign(document.createElement('a'), { href: '/mi-biblioteca/', className: 'account-pill is-in' })
+      : Object.assign(document.createElement('button'), { type: 'button', className: 'account-pill' });
+    const n = savedCount();
+    fresh.innerHTML = USER_ICON + (loggedIn() ? `<span>Mi biblioteca${n ? ` · ${n}` : ''}</span>` : '<span>Entrar</span>');
+    if (!loggedIn()) fresh.dataset.accountOpen = 'cabecera';
+    if (pill) pill.replaceWith(fresh); else tools.prepend(fresh);
+    pill = fresh;
+  };
+  renderPill();
+
+  // Portada: si ya hay sesión, la tarjeta de acceso pasa a llevar a la biblioteca personal.
+  const heroButton = document.querySelector('.hero-desk-card [data-account-open]');
+  if (heroButton && loggedIn()) {
+    const card = heroButton.closest('.hero-desk-card');
+    card.querySelector('h2').textContent = 'Tu biblioteca te espera';
+    card.querySelector('.hero-desk-copy p').textContent = 'Sigue leyendo donde lo dejaste: tus libros, tu marcapáginas y tus sellos están sincronizados.';
+    const a = Object.assign(document.createElement('a'), { href: '/mi-biblioteca/', className: 'hero-desk-primary', textContent: 'Abrir mi biblioteca ↗' });
+    heroButton.replaceWith(a);
+  }
+
+  // Ventana de acceso.
+  let dialog = null;
+  const buildDialog = () => {
+    dialog = document.createElement('dialog');
+    dialog.className = 'account-dialog';
+    dialog.setAttribute('aria-labelledby', 'account-title');
+    dialog.innerHTML = `<button class="account-close" type="button" aria-label="Cerrar">×</button>
+<p class="eyebrow">Cuenta gratuita · sin contraseña</p>
+<h2 id="account-title">Tu biblioteca, contigo en todos tus dispositivos</h2>
+<ul class="account-benefits">
+<li><strong>Sigue leyendo donde lo dejaste</strong>, en el móvil o en el ordenador.</li>
+<li><strong>Guarda libros en tus baldas</strong> y marca lo que lees y lo que quieres leer.</li>
+<li><strong>Consigue sellos y retratos de filósofos</strong> a medida que avanzas.</li>
+</ul>
+<div class="account-google" data-account-google><span class="account-loading">${GOOGLE_G} Preparando el acceso con Google…</span></div>
+<p class="account-alt"><a href="/mi-biblioteca/" data-account-email>Prefiero entrar con mi correo</a></p>
+<p class="account-status" role="status" aria-live="polite"></p>
+<p class="account-legal">Solo usamos tu correo para guardar tu biblioteca. <a href="/politica-de-privacidad/">Privacidad</a></p>
+<div class="account-boletin"><span>¿Prefieres una lectura por semana en tu correo?</span><a href="/boletin/">Suscribirme al boletín →</a></div>`;
+    document.body.append(dialog);
+    const close = () => dialog.close();
+    dialog.querySelector('.account-close').addEventListener('click', () => { close(); track('login_prompt_dismiss', { location: dialog.dataset.source }); });
+    dialog.addEventListener('click', (event) => { if (event.target === dialog) close(); });
+    dialog.querySelector('[data-account-email]').addEventListener('click', () => track('login_prompt_more', { location: dialog.dataset.source }));
+    const status = dialog.querySelector('.account-status');
+    window.addEventListener('biblioteca:auth-status', (event) => {
+      if (!dialog.open) return;
+      status.textContent = event.detail.text;
+      if (event.detail.user && /sincronizada/.test(event.detail.text)) {
+        status.textContent = '¡Listo! Tu biblioteca ya está guardada en tu cuenta.';
+        setTimeout(() => { close(); renderPill(); }, 1600);
+      }
+    });
+    loadAuth().then((auth) => auth ? auth.renderGoogle(dialog.querySelector('[data-account-google]'), 'ventana') : false)
+      .then((ok) => {
+        dialog.querySelector('.account-loading')?.remove();
+        if (!ok) dialog.querySelector('[data-account-google]').innerHTML = '<a class="account-fallback" href="/mi-biblioteca/">Entrar en Mi biblioteca ↗</a>';
+      })
+      .catch(() => { dialog.querySelector('[data-account-google]').innerHTML = '<a class="account-fallback" href="/mi-biblioteca/">Entrar en Mi biblioteca ↗</a>'; });
+  };
+  const openDialog = (source) => {
+    if (loggedIn()) { location.href = '/mi-biblioteca/'; return; }
+    if (!dialog) buildDialog();
+    dialog.dataset.source = source;
+    if (typeof dialog.showModal === 'function') dialog.showModal(); else dialog.setAttribute('open', '');
+    track('login_prompt_view', { location: source });
+  };
+  window.bibliotecaOpenAccount = openDialog;
+  document.addEventListener('click', (event) => {
+    const trigger = event.target.closest?.('[data-account-open]');
+    if (!trigger) return;
+    event.preventDefault();
+    openDialog(trigger.dataset.accountOpen || 'enlace');
+  });
+  // Sesión iniciada en otra pestaña o con One Tap: actualiza el botón.
+  addEventListener('storage', (event) => { if (event.key === AUTH_HINT) renderPill(); });
+  addEventListener('biblioteca:synced', renderPill);
+  addEventListener('biblioteca:auth-status', (event) => { if (event.detail.user) setTimeout(renderPill, 300); });
+
+  // One Tap desde la tercera página vista, fuera de los capítulos (allí está el aviso del marcapáginas).
+  const visits = Number(get(VISITS) || 0) + 1;
+  set(VISITS, String(visits));
+  if (!loggedIn() && visits >= 3 && !/^\/(leer\/[^/]+\/(?!resumen\/)[^/]+|mi-biblioteca)\//.test(path)) {
+    const go = () => loadAuth().then((auth) => auth?.oneTap('one_tap')).catch(() => {});
+    setTimeout(() => ('requestIdleCallback' in window ? requestIdleCallback(go, { timeout: 4000 }) : go()), 6000);
+  }
 })();

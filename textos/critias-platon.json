@@ -1,0 +1,156 @@
+{
+  "slug": "critias-platon",
+  "title": "Critias",
+  "author": "Platón",
+  "author_route": "/libros-pdf-gratis/autores/platon/",
+  "book_route": "/critias-platon/",
+  "translator": "Patricio de Azcárate",
+  "edition": "Obras completas de Platón, tomo VI. Madrid: Medina y Navarro, 1872",
+  "source_url": "",
+  "license": "Dominio público",
+  "license_url": "",
+  "speakers": {
+    "7": "Timeo",
+    "8": "Critias",
+    "11": "Sócrates",
+    "12": "Hermócrates",
+    "13": "Critias"
+  },
+  "chapters": [
+    {
+      "slug": "argumento",
+      "title": "Argumento",
+      "summary": "Azcárate señala que el Critias continúa directamente el Timeo y quedó inacabado. Resume la descripción de la antigua Atenas y de la Atlántida, y supone que Platón quiso dar realidad a la ciudad ideal de la República.",
+      "start": 0,
+      "end": 4
+    },
+    {
+      "slug": "parte-1",
+      "title": "Parte 1",
+      "summary": "Timeo termina su discurso y Critias pide indulgencia para el suyo. Cuenta que, hace nueve mil años, los dioses se repartieron la tierra: la antigua Atenas, de Atenea y Hefesto, tenía un suelo fértil y era gobernada por guerreros que vivían en común. La Atlántida correspondió a Poseidón, que tuvo con Clito cinco parejas de gemelos. Atlas, el mayor, dio nombre a la isla, que se llenó de riquezas, metales como el oricalco, templos y palacios.",
+      "start": 5,
+      "end": 19
+    },
+    {
+      "slug": "parte-2",
+      "title": "Parte 2",
+      "summary": "Critias describe los canales y puertos circulares de la capital, la gran llanura regada por canales y la organización del ejército. Los diez reyes se gobernaban por las leyes de Poseidón grabadas en una columna, donde se reunían a juzgar tras sacrificar un toro. Con el tiempo, su parte divina se debilitó y se volvieron codiciosos. Zeus reunió a los dioses para castigarlos, y el texto se interrumpe.",
+      "start": 20,
+      "end": 27
+    }
+  ],
+  "description": "Critias de Platón: resumen, ideas principales y el libro completo para leer online gratis o descargar en PDF. Diálogo sobre la Atlántida y la antigua Atenas.",
+  "intro": "<p>Continuación del Timeo, el Critias narra la historia que Solón oyó a los sacerdotes egipcios: nueve mil años atrás, una Atenas primitiva, virtuosa y bien gobernada se enfrentó a la Atlántida, una isla inmensa situada más allá de las columnas de Hércules.</p><p>Aquí puedes leer Critias completo, dividido en partes. Se respeta la ortografía de la edición original.</p>",
+  "cover": {
+    "color": "verde",
+    "number": 130
+  },
+  "ficha": {
+    "genero": "Diálogo",
+    "unidad": "partes",
+    "tema": "la Atlántida y la antigua Atenas",
+    "resumen": [
+      "Continuación del Timeo, el Critias narra la historia que Solón oyó a los sacerdotes egipcios: nueve mil años atrás, una Atenas primitiva, virtuosa y bien gobernada se enfrentó a la Atlántida, una isla inmensa situada más allá de las columnas de Hércules.",
+      "Critias describe la Atlántida con detalle: fundada por Poseidón, con anillos de tierra y agua, templos de oro y un poderoso imperio. Con el tiempo, sus reyes se dejaron llevar por la ambición y Zeus reunió a los dioses para castigarlos. El diálogo se interrumpe en ese momento: Platón nunca lo terminó."
+    ],
+    "personajes": [
+      [
+        "Critias",
+        "Narrador de la historia de la Atlántida."
+      ],
+      [
+        "Sócrates",
+        "Oyente."
+      ],
+      [
+        "Timeo",
+        "Cede la palabra a Critias tras su discurso."
+      ]
+    ],
+    "ideas": [
+      "La Atlántida como imagen de una potencia corrompida por la ambición.",
+      "La antigua Atenas como modelo de ciudad virtuosa.",
+      "El mito al servicio de la reflexión política."
+    ],
+    "faq": [
+      [
+        "¿Existió la Atlántida?",
+        "No hay pruebas: la mayoría de los estudiosos la consideran un mito inventado por Platón para ilustrar sus ideas políticas."
+      ],
+      [
+        "¿Por qué el Critias está inacabado?",
+        "Se interrumpe justo cuando Zeus va a hablar a los dioses; no se sabe si Platón lo abandonó o lo dejó sin terminar al morir."
+      ]
+    ],
+    "año": "c. 360 a. C."
+  },
+  "guide": {
+    "seo_title": "Critias de Platón: resumen por partes, ideas y análisis",
+    "description": "Resumen de Critias de Platón (3 partes): de qué trata, recorrido por partes, ideas clave, frases destacadas y lectura completa gratis.",
+    "short": "Continuación del Timeo, el Critias narra la historia que Solón oyó a los sacerdotes egipcios: nueve mil años atrás, una Atenas primitiva, virtuosa y bien gobernada se enfrentó a la Atlántida, una isla inmensa situada más allá de las columnas de Hércules.",
+    "intro": "<p>Continuación del Timeo, el Critias narra la historia que Solón oyó a los sacerdotes egipcios: nueve mil años atrás, una Atenas primitiva, virtuosa y bien gobernada se enfrentó a la Atlántida, una isla inmensa situada más allá de las columnas de Hércules.</p><p>Critias describe la Atlántida con detalle: fundada por Poseidón, con anillos de tierra y agua, templos de oro y un poderoso imperio. Con el tiempo, sus reyes se dejaron llevar por la ambición y Zeus reunió a los dioses para castigarlos. El diálogo se interrumpe en ese momento: Platón nunca lo terminó.</p>",
+    "chapters": {
+      "argumento": "Azcárate señala que el Critias continúa directamente el Timeo y quedó inacabado. Resume la descripción de la antigua Atenas y de la Atlántida, y supone que Platón quiso dar realidad a la ciudad ideal de la República.",
+      "parte-1": "Timeo termina su discurso y Critias pide indulgencia para el suyo. Cuenta que, hace nueve mil años, los dioses se repartieron la tierra: la antigua Atenas, de Atenea y Hefesto, tenía un suelo fértil y era gobernada por guerreros que vivían en común. La Atlántida correspondió a Poseidón, que tuvo con Clito cinco parejas de gemelos. Atlas, el mayor, dio nombre a la isla, que se llenó de riquezas, metales como el oricalco, templos y palacios.",
+      "parte-2": "Critias describe los canales y puertos circulares de la capital, la gran llanura regada por canales y la organización del ejército. Los diez reyes se gobernaban por las leyes de Poseidón grabadas en una columna, donde se reunían a juzgar tras sacrificar un toro. Con el tiempo, su parte divina se debilitó y se volvieron codiciosos. Zeus reunió a los dioses para castigarlos, y el texto se interrumpe."
+    },
+    "characters": [
+      {
+        "name": "Critias",
+        "text": "Narrador de la historia de la Atlántida."
+      },
+      {
+        "name": "Sócrates",
+        "text": "Oyente."
+      },
+      {
+        "name": "Timeo",
+        "text": "Cede la palabra a Critias tras su discurso."
+      }
+    ],
+    "ideas": [
+      {
+        "title": "Ideas principales",
+        "text": "La Atlántida como imagen de una potencia corrompida por la ambición. La antigua Atenas como modelo de ciudad virtuosa. El mito al servicio de la reflexión política."
+      },
+      {
+        "title": "Claves de lectura",
+        "text": "El Critias continúa el Timeo y debía contar la guerra entre la Atenas primitiva, una ciudad ideal parecida a la de La República, y la Atlántida, un imperio rico y poderoso más allá de las columnas de Hércules."
+      },
+      {
+        "title": "Para leerla hoy",
+        "text": "Platón describe con detalle la isla, sus anillos de agua y tierra, sus templos y su organización política, y cuenta cómo sus habitantes se volvieron soberbios. El texto se interrumpe justo cuando Zeus reúne a los dioses para castigarlos."
+      }
+    ],
+    "quotes": [
+      {
+        "text": "De los indígenas hicieron hombres de bien, y pusieron en su corazón el amor al orden político.",
+        "chapter": "parte-1",
+        "by": "Platón"
+      },
+      {
+        "text": "Por esta razón, mirando con desden todo lo que no es la virtud, hacían poco aprecio de los bienes presentes, y consideraban naturalmente como una carga el oro, las riquezas y las ventajas de la fortuna.",
+        "chapter": "parte-2",
+        "by": "Platón"
+      }
+    ],
+    "faq": [
+      {
+        "q": "¿Existió la Atlántida?",
+        "a": "No hay pruebas: la mayoría de los estudiosos la consideran un mito inventado por Platón para ilustrar sus ideas políticas."
+      },
+      {
+        "q": "¿Por qué el Critias está inacabado?",
+        "a": "Se interrumpe justo cuando Zeus va a hablar a los dioses; no se sabe si Platón lo abandonó o lo dejó sin terminar al morir."
+      },
+      {
+        "q": "¿Qué otro diálogo menciona la Atlántida?",
+        "a": "El Timeo, donde Critias cuenta por primera vez la historia, que Solón habría oído a unos sacerdotes egipcios."
+      },
+      {
+        "q": "¿Cuántas partes tiene Critias?",
+        "a": "Nuestra edición digital de Critias tiene 3 partes, que pueden leerse online una a una o descargarse completas en PDF y EPUB, gratis y sin registro."
+      }
+    ]
+  }
+}

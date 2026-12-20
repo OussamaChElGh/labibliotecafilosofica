@@ -110,6 +110,20 @@ def obras(n):
     return f"{n} obra" if n == 1 else f"{n} obras"
 
 
+def autor_meta(name, books):
+    """Título y descripción de la página de un autor. Con una sola obra se nombra la obra y solo se promete
+    lectura online, PDF y EPUB si existen (antes decía «Explora las 1 obras… PDF y EPUB» en todas)."""
+    if len(books) == 1:
+        book = books[0]
+        if book["online"]:
+            return (f"{name}: {book['title']}, leer online gratis, PDF y EPUB",
+                    f"{book['title']}, de {name}: texto completo para leer online gratis, con resumen y descarga en PDF y EPUB.")
+        return (f"{name}: {book['title']}, resumen y análisis",
+                f"{book['title']}, de {name}: resumen, personajes, ideas principales y claves de lectura de la obra.")
+    return (f"{name}: libros PDF, EPUB y lectura online gratis",
+            f"Explora las {len(books)} obras de {name} en {BRAND}: lectura online completa, resúmenes, PDF y EPUB.")
+
+
 # --- Piezas comunes ---------------------------------------------------------------
 
 def breadcrumbs(trail):
@@ -377,8 +391,7 @@ class Catalogo:
                          hero(f"Autor · {obras(len(books))}", name,
                               f"Todas las obras y guías disponibles de {esc(name)} en nuestra biblioteca.", quotes),
                          self.authors_sidebar(), listing(f"Obras de {esc(name)}", len(books), [book_item(b) for b in books]))
-        return (route, f"{name}: libros PDF, EPUB y lectura online gratis",
-                f"Explora las {len(books)} obras de {name} en {BRAND}: lectura online completa, resúmenes, PDF y EPUB.", trail, main)
+        return (route, *autor_meta(name, books), trail, main)
 
     def biblioteca(self):
         records = self.records
@@ -467,6 +480,23 @@ def sincronizar(records, public, textos):
     """
     known = {r["route"] for r in records}
     books = [r for r in records if r["type"] == "libro"]
+    # Fichas que ya estaban en el catálogo y ahora tienen lectura (las heredadas de WordPress): se marcan
+    # como online con su PDF, EPUB, portada y guía. Solo se añade, nunca se quita.
+    by_route = {r["route"]: r for r in books}
+    for path in sorted(textos.glob("*.json")):
+        meta = json.loads(path.read_text(encoding="utf-8"))
+        record = by_route.get(meta.get("book_route", ""))
+        folder = public / "leer" / meta["slug"]
+        if not record or not meta.get("ficha") or not folder.is_dir():
+            continue
+        files = {f.name for f in folder.iterdir()}
+        record["online"] = True
+        record["pdf"] = record.get("pdf") or any(f.endswith(".pdf") for f in files)
+        record["epub"] = record.get("epub") or any(f.endswith(".epub") for f in files)
+        if "portada-ficha.jpg" in files:
+            record["cover"] = f"/leer/{meta['slug']}/portada-ficha.jpg"
+        if (folder / "resumen" / "index.html").is_file():
+            record["resumen"] = f"/leer/{meta['slug']}/resumen/"
     genre_votes, origin_votes, author_slugs = {}, {}, {}
     for b in books:
         genre_votes.setdefault(b["rawGenre"], []).append(tuple(b["genres"]))
@@ -540,8 +570,9 @@ def main():
     args = parser.parse_args()
     public = args.public
     records = json.loads(args.datos.read_text(encoding="utf-8"))
+    before = json.dumps(records, ensure_ascii=False)
     added, warnings = sincronizar(records, public, PROJECT / "textos")
-    if added:
+    if added or json.dumps(records, ensure_ascii=False) != before:
         args.datos.write_text(json.dumps(records, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
         print(f"Añadidas al catálogo: {', '.join(added)}")
     for warning in warnings:

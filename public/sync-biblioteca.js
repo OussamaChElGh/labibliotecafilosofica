@@ -14,6 +14,13 @@
   };
   const ROUTE_RE = /^\/[\w%\-/.]+\/$/;
   const VALID_STATES = new Set(['leyendo', 'quiero', 'leido']);
+  // Eventos de GA4 (biblioteca.js define bibliotecaTrack; si aún no ha cargado, gtag directo).
+  const track = (name, params = {}) => {
+    if (window.bibliotecaTrack) return window.bibliotecaTrack(name, params);
+    try { if (typeof window.gtag === 'function') window.gtag('event', name, params); } catch {}
+  };
+  let loginMethod = '';
+  let promptSeen = false;
 
   const readJson = (key, fallback) => {
     try {
@@ -125,6 +132,7 @@
   let hydrated = false;
 
   const setStatus = (text) => {
+    window.dispatchEvent(new CustomEvent('biblioteca:auth-status', { detail: { text, user: !!currentUser } }));
     const el = mount?.querySelector('[data-auth-status]');
     if (el) el.textContent = text;
   };
@@ -168,6 +176,7 @@
     } else {
       if (guestBox) guestBox.hidden = false;
       if (userBox) userBox.hidden = true;
+      if (!promptSeen) { promptSeen = true; track('login_prompt_view', { location: location.pathname }); }
       if (deviceNote) deviceNote.textContent = 'Se guarda solo en este navegador y dispositivo. Inicia sesión para sincronizarlo en la nube.';
     }
   };
@@ -175,6 +184,10 @@
   const hydrateUser = async (user) => {
     currentUser = user || null;
     if (currentUser) {
+      // Inicio de sesión nuevo en este navegador (también al volver del enlace del correo o de Google).
+      let known = false;
+      try { known = localStorage.getItem(AUTH_HINT) === '1'; } catch {}
+      if (!known) track('login', { method: loginMethod || currentUser.app_metadata?.provider || 'desconocido' });
       try { localStorage.setItem(AUTH_HINT, '1'); } catch {}
     } else {
       try { localStorage.removeItem(AUTH_HINT); } catch {}
@@ -210,6 +223,72 @@
     setStatus('Biblioteca sincronizada con tu cuenta.');
   };
 
+  // Botón de Google (Identity Services) en cualquier contenedor: el panel de /mi-biblioteca/ o el aviso
+  // «Guarda tu marcapáginas» del lector (marcapaginas.js). El inicio de sesión no sale de la página.
+  const makeNonce = async () => {
+    const bytes = new Uint8Array(16);
+    crypto.getRandomValues(bytes);
+    const raw = [...bytes].map(b => b.toString(16).padStart(2, '0')).join('');
+    const hashBuf = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(raw));
+    const hashed = [...new Uint8Array(hashBuf)].map(b => b.toString(16).padStart(2, '0')).join('');
+    return { raw, hashed };
+  };
+  const loadGsi = () => new Promise((resolve, reject) => {
+    if (window.google?.accounts?.id) return resolve();
+    const s = document.createElement('script');
+    s.src = 'https://accounts.google.com/gsi/client';
+    s.async = true;
+    s.onload = resolve;
+    s.onerror = reject;
+    document.head.append(s);
+  });
+  // Google Identity Services: un solo initialize por página (el botón y One Tap comparten la llamada de vuelta).
+  let gsiReady = null;
+  const initGoogle = (place) => {
+    if (!cfg.googleClientId) return Promise.resolve(false);
+    gsiReady ||= Promise.all([makeNonce(), loadGsi()]).then(([{ raw, hashed }]) => {
+    window.google.accounts.id.initialize({
+      use_fedcm_for_prompt: true,
+      cancel_on_tap_outside: false,
+      client_id: cfg.googleClientId,
+      nonce: hashed,
+      callback: async (response) => {
+        loginMethod = 'google';
+        track('login_start', { method: 'google', location: place });
+        setStatus('Iniciando sesión con Google…');
+        const { error } = await supabase.auth.signInWithIdToken({
+          provider: 'google',
+          token: response.credential,
+          nonce: raw,
+        });
+        if (error) { setStatus('No se pudo iniciar sesión con Google.'); track('login_error', { method: 'google' }); }
+      },
+    });
+    return true;
+    });
+    return gsiReady;
+  };
+  const renderGoogle = async (slot, place = location.pathname) => {
+    if (!slot || !(await initGoogle(place))) return false;
+    window.google.accounts.id.renderButton(slot, {
+      theme: 'outline',
+      size: 'large',
+      shape: 'pill',
+      text: 'continue_with',
+      locale: 'es',
+    });
+    slot.hidden = false;
+    return true;
+  };
+  // One Tap: el aviso de Google «Continuar como…» en la esquina. Google limita por su cuenta cuántas veces sale.
+  const oneTap = async (place = 'one_tap') => {
+    if (currentUser || !(await initGoogle(place))) return false;
+    window.google.accounts.id.prompt();
+    track('login_prompt_view', { location: place });
+    return true;
+  };
+  window.bibliotecaAuth = { renderGoogle, oneTap, user: () => currentUser };
+
   if (mount) {
     const googleBtn = mount.querySelector('[data-auth-google]');
     const googleSlot = mount.querySelector('[data-auth-google-slot]');
@@ -218,49 +297,10 @@
     const logoutBtn = mount.querySelector('[data-auth-logout]');
 
     if (cfg.googleClientId && googleSlot) {
-      const makeNonce = async () => {
-        const bytes = new Uint8Array(16);
-        crypto.getRandomValues(bytes);
-        const raw = [...bytes].map(b => b.toString(16).padStart(2, '0')).join('');
-        const hashBuf = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(raw));
-        const hashed = [...new Uint8Array(hashBuf)].map(b => b.toString(16).padStart(2, '0')).join('');
-        return { raw, hashed };
-      };
-      const loadGsi = () => new Promise((resolve, reject) => {
-        if (window.google?.accounts?.id) return resolve();
-        const s = document.createElement('script');
-        s.src = 'https://accounts.google.com/gsi/client';
-        s.async = true;
-        s.onload = resolve;
-        s.onerror = reject;
-        document.head.append(s);
-      });
-      Promise.all([makeNonce(), loadGsi()]).then(([{ raw, hashed }]) => {
-        window.google.accounts.id.initialize({
-          client_id: cfg.googleClientId,
-          nonce: hashed,
-          callback: async (response) => {
-            setStatus('Iniciando sesión con Google…');
-            const { error } = await supabase.auth.signInWithIdToken({
-              provider: 'google',
-              token: response.credential,
-              nonce: raw,
-            });
-            if (error) setStatus('No se pudo iniciar sesión con Google.');
-          },
-        });
-        window.google.accounts.id.renderButton(googleSlot, {
-          theme: 'outline',
-          size: 'large',
-          shape: 'pill',
-          text: 'continue_with',
-          locale: 'es',
-        });
-        googleSlot.hidden = false;
-        if (googleBtn) googleBtn.hidden = true;
-      }).catch(() => {});
+      renderGoogle(googleSlot).then((ok) => { if (ok && googleBtn) googleBtn.hidden = true; }).catch(() => {});
     } else {
       googleBtn?.addEventListener('click', async () => {
+        track('login_start', { method: 'google_oauth', location: location.pathname });
         setStatus('Redirigiendo a Google…');
         const { error } = await supabase.auth.signInWithOAuth({
           provider: 'google',
@@ -274,6 +314,8 @@
       event.preventDefault();
       const email = emailInput?.value.trim();
       if (!email) return;
+      loginMethod = 'email';
+      track('login_start', { method: 'email', location: location.pathname });
       setStatus('Enviando enlace de acceso…');
       const { error } = await supabase.auth.signInWithOtp({
         email,

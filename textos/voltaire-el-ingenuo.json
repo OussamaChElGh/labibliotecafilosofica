@@ -1,0 +1,313 @@
+{
+  "slug": "voltaire-el-ingenuo",
+  "title": "El ingenuo",
+  "author": "Voltaire",
+  "author_route": "/libros-pdf-gratis/autores/voltaire/",
+  "book_route": "/voltaire-el-ingenuo/",
+  "translator": "José Marchena",
+  "edition": "Biblioteca Perojo, Madrid, 1878",
+  "source_url": "",
+  "license": "Dominio público",
+  "license_url": "",
+  "speakers": {},
+  "chapters": [
+    {
+      "slug": "capitulo-i",
+      "title": "Capítulo I",
+      "summary": "Que cuenta cómo el prior de Nuestra Señora de la Montaña y su hermana encontraron a un hurón.",
+      "start": 0,
+      "end": 48
+    },
+    {
+      "slug": "capitulo-ii",
+      "title": "Capítulo II",
+      "summary": "Cómo fue conocido por sus parientes el hurón llamado el Ingenuo.",
+      "start": 49,
+      "end": 69
+    },
+    {
+      "slug": "capitulo-iii",
+      "title": "Capítulo III",
+      "summary": "Donde se cuenta la conversión del hurón llamado el Ingenuo.",
+      "start": 70,
+      "end": 78
+    },
+    {
+      "slug": "capitulo-iv",
+      "title": "Capítulo IV",
+      "summary": "Del bautismo del Ingenuo.",
+      "start": 79,
+      "end": 101
+    },
+    {
+      "slug": "capitulo-v",
+      "title": "Capítulo V",
+      "summary": "Amores del Ingenuo.",
+      "start": 102,
+      "end": 129
+    },
+    {
+      "slug": "capitulo-vi",
+      "title": "Capítulo VI",
+      "summary": "Del arribo del Ingenuo a casa de su querida, y de otros sucesos que le enfurecieron.",
+      "start": 130,
+      "end": 152
+    },
+    {
+      "slug": "capitulo-vii",
+      "title": "Capítulo VII",
+      "summary": "Que cuenta cómo el Ingenuo ahuyentó a los ingleses.",
+      "start": 153,
+      "end": 173
+    },
+    {
+      "slug": "capitulo-viii",
+      "title": "Capítulo VIII",
+      "summary": "Que trata del viaje del Ingenuo a la corte, y de la cena que en el camino hizo con unos hugonotes.",
+      "start": 174,
+      "end": 192
+    },
+    {
+      "slug": "capitulo-ix",
+      "title": "Capítulo IX",
+      "summary": "Que cuenta el arribo del Ingenuo a Versalles y su recibimiento en palacio.",
+      "start": 193,
+      "end": 219
+    },
+    {
+      "slug": "capitulo-x",
+      "title": "Capítulo X",
+      "summary": "Donde se cuenta lo que hizo el Ingenuo encarcelado en la Bastilla con un jansenista.",
+      "start": 220,
+      "end": 251
+    },
+    {
+      "slug": "capitulo-xi",
+      "title": "Capítulo XI",
+      "summary": "Que trata de los progresos de la inteligencia del Ingenuo.",
+      "start": 252,
+      "end": 268
+    },
+    {
+      "slug": "capitulo-xii",
+      "title": "Capítulo XII",
+      "summary": "Del juicio que hizo el Ingenuo de las piezas dramáticas.",
+      "start": 269,
+      "end": 291
+    },
+    {
+      "slug": "capitulo-xiii",
+      "title": "Capítulo XIII",
+      "summary": "Del viaje a Versalles de la hermosa Hortensia.",
+      "start": 292,
+      "end": 315
+    },
+    {
+      "slug": "capitulo-xiv",
+      "title": "Capítulo XIV",
+      "summary": "De los progresos de la inteligencia del Ingenuo.",
+      "start": 316,
+      "end": 330
+    },
+    {
+      "slug": "capitulo-xv",
+      "title": "Capítulo XV",
+      "summary": "De cómo se resistió la hermosa Hortensia a propuestas muy delicadas.",
+      "start": 331,
+      "end": 348
+    },
+    {
+      "slug": "capitulo-xvi",
+      "title": "Capítulo XVI",
+      "summary": "De cómo Hortensia consultó con un jesuita.",
+      "start": 349,
+      "end": 357
+    },
+    {
+      "slug": "capitulo-xvii",
+      "title": "Capítulo XVII",
+      "summary": "Que cuenta cómo se rindió Hortensia de puro virtuosa.",
+      "start": 358,
+      "end": 365
+    },
+    {
+      "slug": "capitulo-xviii",
+      "title": "Capítulo XVIII",
+      "summary": "Que refiere cómo libró Hortensia a su amante y a un jansenista.",
+      "start": 366,
+      "end": 385
+    },
+    {
+      "slug": "capitulo-xix",
+      "title": "Capítulo XIX",
+      "summary": "Cómo se reunieron el Ingenuo, la bella Hortensia y sus parientes.",
+      "start": 386,
+      "end": 420
+    },
+    {
+      "slug": "capitulo-xx",
+      "title": "Capítulo XX",
+      "summary": "De la muerte de la hermosa Hortensia y otros sucesos.",
+      "start": 421,
+      "end": 452
+    }
+  ],
+  "description": "El ingenuo de Voltaire: resumen, ideas principales y el libro completo para leer online gratis o descargar en PDF. Cuento filosófico sobre la mirada natural frente a las instituciones.",
+  "intro": "<p>Un joven hurón llega desde Canadá a la Baja Bretaña y descubre que es sobrino del prior de Nuestra Señora de la Montaña. Lo llaman el Ingenuo porque dice siempre lo que piensa. Su sentido común choca con la Iglesia, las costumbres y las leyes de Francia, como cuando pretende bautizarse en un río o casarse sin más con la señorita de Saint-Yves, de la que se enamora.</p><p>Aquí puedes leer El ingenuo completo, dividido en capítulos. Se respeta la ortografía de la edición original.</p>",
+  "cover": {
+    "color": "verde",
+    "number": 122
+  },
+  "ficha": {
+    "genero": "Cuento filosófico",
+    "unidad": "capítulos",
+    "tema": "la mirada natural frente a las instituciones",
+    "resumen": [
+      "Un joven hurón llega desde Canadá a la Baja Bretaña y descubre que es sobrino del prior de Nuestra Señora de la Montaña. Lo llaman el Ingenuo porque dice siempre lo que piensa. Su sentido común choca con la Iglesia, las costumbres y las leyes de Francia, como cuando pretende bautizarse en un río o casarse sin más con la señorita de Saint-Yves, de la que se enamora.",
+      "Tras defender la costa contra los ingleses viaja a Versalles para pedir una recompensa y acaba encerrado en la Bastilla, donde un jansenista, Gordon, lo inicia en la lectura y la filosofía. Para liberarlo, la señorita de Saint-Yves se entrega a un ministro corrupto y muere de vergüenza. El tono cómico se vuelve trágico."
+    ],
+    "personajes": [
+      [
+        "El Ingenuo",
+        "Joven criado entre los hurones, franco, valiente y lleno de sentido común."
+      ],
+      [
+        "La señorita de Saint-Yves",
+        "Joven bretona que ama al Ingenuo y se sacrifica por él."
+      ],
+      [
+        "El prior de Kerkabon",
+        "Tío del Ingenuo, buen hombre y un poco simple."
+      ],
+      [
+        "Gordon",
+        "Jansenista encarcelado en la Bastilla que se vuelve su maestro y amigo."
+      ]
+    ],
+    "ideas": [
+      "El buen salvaje revela lo absurdo de las costumbres europeas.",
+      "Crítica de la arbitrariedad del poder absoluto: las cartas de detención y la Bastilla.",
+      "La educación y la lectura forman al ser humano.",
+      "La corrupción de la corte destruye a los inocentes."
+    ],
+    "faq": [
+      [
+        "¿De qué trata El ingenuo de Voltaire?",
+        "De un joven criado entre los hurones de Canadá que llega a Francia y, con su sentido común, deja en evidencia las contradicciones de la religión, la ley y la corte de Luis XIV."
+      ],
+      [
+        "¿Cómo termina El ingenuo?",
+        "La señorita de Saint-Yves consigue la libertad del Ingenuo a cambio de entregarse a un ministro y muere de pena. El Ingenuo se convierte en un oficial respetado."
+      ],
+      [
+        "¿Cuándo se publicó El ingenuo?",
+        "En 1767."
+      ]
+    ],
+    "año": "1767"
+  },
+  "guide": {
+    "auto": true,
+    "seo_title": "El ingenuo de Voltaire: resumen por capítulos, ideas y análisis",
+    "description": "Resumen de El ingenuo de Voltaire (20 capítulos): de qué trata, recorrido por capítulos, ideas clave, frases destacadas y lectura completa gratis.",
+    "short": "Un joven hurón llega desde Canadá a la Baja Bretaña y descubre que es sobrino del prior de Nuestra Señora de la Montaña. Lo llaman el Ingenuo porque dice siempre lo que piensa. Su sentido común choca con la Iglesia, las costumbres y las leyes de Francia, como cuando pretende bautizarse en un río o casarse sin más con la señorita de Saint-Yves, de la que se enamora.",
+    "intro": "<p>Un joven hurón llega desde Canadá a la Baja Bretaña y descubre que es sobrino del prior de Nuestra Señora de la Montaña. Lo llaman el Ingenuo porque dice siempre lo que piensa. Su sentido común choca con la Iglesia, las costumbres y las leyes de Francia, como cuando pretende bautizarse en un río o casarse sin más con la señorita de Saint-Yves, de la que se enamora.</p><p>Tras defender la costa contra los ingleses viaja a Versalles para pedir una recompensa y acaba encerrado en la Bastilla, donde un jansenista, Gordon, lo inicia en la lectura y la filosofía. Para liberarlo, la señorita de Saint-Yves se entrega a un ministro corrupto y muere de vergüenza. El tono cómico se vuelve trágico.</p>",
+    "chapters": {
+      "capitulo-i": "Que cuenta cómo el prior de Nuestra Señora de la Montaña y su hermana encontraron a un hurón.",
+      "capitulo-ii": "Cómo fue conocido por sus parientes el hurón llamado el Ingenuo.",
+      "capitulo-iii": "Donde se cuenta la conversión del hurón llamado el Ingenuo.",
+      "capitulo-iv": "Del bautismo del Ingenuo.",
+      "capitulo-v": "Amores del Ingenuo.",
+      "capitulo-vi": "Del arribo del Ingenuo a casa de su querida, y de otros sucesos que le enfurecieron.",
+      "capitulo-vii": "Que cuenta cómo el Ingenuo ahuyentó a los ingleses.",
+      "capitulo-viii": "Que trata del viaje del Ingenuo a la corte, y de la cena que en el camino hizo con unos hugonotes.",
+      "capitulo-ix": "Que cuenta el arribo del Ingenuo a Versalles y su recibimiento en palacio.",
+      "capitulo-x": "Donde se cuenta lo que hizo el Ingenuo encarcelado en la Bastilla con un jansenista.",
+      "capitulo-xi": "Que trata de los progresos de la inteligencia del Ingenuo.",
+      "capitulo-xii": "Del juicio que hizo el Ingenuo de las piezas dramáticas.",
+      "capitulo-xiii": "Del viaje a Versalles de la hermosa Hortensia.",
+      "capitulo-xiv": "De los progresos de la inteligencia del Ingenuo.",
+      "capitulo-xv": "De cómo se resistió la hermosa Hortensia a propuestas muy delicadas.",
+      "capitulo-xvi": "De cómo Hortensia consultó con un jesuita.",
+      "capitulo-xvii": "Que cuenta cómo se rindió Hortensia de puro virtuosa.",
+      "capitulo-xviii": "Que refiere cómo libró Hortensia a su amante y a un jansenista.",
+      "capitulo-xix": "Cómo se reunieron el Ingenuo, la bella Hortensia y sus parientes.",
+      "capitulo-xx": "De la muerte de la hermosa Hortensia y otros sucesos."
+    },
+    "characters": [
+      {
+        "name": "El Ingenuo",
+        "text": "Joven criado entre los hurones, franco, valiente y lleno de sentido común."
+      },
+      {
+        "name": "La señorita de Saint-Yves",
+        "text": "Joven bretona que ama al Ingenuo y se sacrifica por él."
+      },
+      {
+        "name": "El prior de Kerkabon",
+        "text": "Tío del Ingenuo, buen hombre y un poco simple."
+      },
+      {
+        "name": "Gordon",
+        "text": "Jansenista encarcelado en la Bastilla que se vuelve su maestro y amigo."
+      }
+    ],
+    "ideas": [
+      {
+        "title": "Ideas principales",
+        "text": "El buen salvaje revela lo absurdo de las costumbres europeas. Crítica de la arbitrariedad del poder absoluto: las cartas de detención y la Bastilla. La educación y la lectura forman al ser humano. La corrupción de la corte destruye a los inocentes."
+      },
+      {
+        "title": "Contexto de El ingenuo",
+        "text": "Voltaire (1694-1778) escribió sus cuentos filosóficos como armas ligeras de la Ilustración: historias breves, llenas de viajes, exotismo y humor, que le permitían atacar el fanatismo, la intolerancia y los abusos del poder sin escribir un tratado. Muchos se publicaron de forma anónima para esquivar la censura."
+      },
+      {
+        "title": "Claves de lectura",
+        "text": "El ingenuo usa el recurso de la mirada extranjera: un joven criado lejos de Europa ve con ojos nuevos lo que los franceses consideran normal. Lo que resulta ridículo no es él, sino las costumbres, los trámites y los dogmas que se encuentra."
+      },
+      {
+        "title": "Para leerla hoy",
+        "text": "A diferencia de Cándido, el cuento se vuelve trágico al final. La muerte de la señorita de Saint-Yves muestra que la crítica de Voltaire no es solo un juego: el poder arbitrario destruye vidas reales."
+      }
+    ],
+    "quotes": [
+      {
+        "text": "Era el señor Gordon un anciano robusto y sereno que sabía dos cosas muy arduas: llevar con paciencia la adversidad y consolar a los desgraciados.",
+        "chapter": "capitulo-x",
+        "by": "Voltaire"
+      },
+      {
+        "text": "Luego leyó el primer tomo de la Investigación de la verdad, y esta nueva luz alumbró su inteligencia.",
+        "chapter": "capitulo-x",
+        "by": "Voltaire"
+      },
+      {
+        "text": "Es un absurdo, y un agravio al linaje humano, es una injuria al Ser infinito y supremo decir que haya una sola verdad esencial para el hombre que Dios haya escondido.",
+        "chapter": "capitulo-xiv",
+        "by": "Voltaire"
+      }
+    ],
+    "faq": [
+      {
+        "q": "¿De qué trata El ingenuo de Voltaire?",
+        "a": "De un joven criado entre los hurones de Canadá que llega a Francia y, con su sentido común, deja en evidencia las contradicciones de la religión, la ley y la corte de Luis XIV."
+      },
+      {
+        "q": "¿Cómo termina El ingenuo?",
+        "a": "La señorita de Saint-Yves consigue la libertad del Ingenuo a cambio de entregarse a un ministro y muere de pena. El Ingenuo se convierte en un oficial respetado."
+      },
+      {
+        "q": "¿Cuándo se publicó El ingenuo?",
+        "a": "En 1767."
+      },
+      {
+        "q": "¿Por qué el protagonista se llama el Ingenuo?",
+        "a": "Porque siempre dice lo que piensa y hace lo que cree justo, sin conocer las convenciones de la sociedad francesa."
+      },
+      {
+        "q": "¿Cuántas capítulos tiene El ingenuo?",
+        "a": "Nuestra edición digital de El ingenuo tiene 20 capítulos, que pueden leerse online una a una o descargarse completas en PDF y EPUB, gratis y sin registro."
+      }
+    ]
+  }
+}

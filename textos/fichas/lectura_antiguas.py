@@ -38,6 +38,23 @@ BOOKS = {
     "don-quijote-de-la-mancha-cervantes": dict(route="/don-quijote-de-la-mancha-pdf-miguel-de-cervantes/", color="ocre",
                                                unidad="capítulos", numerar="", number=53,
                                                alcance="la primera parte (1605) completa"),
+    # Tanda de 2026-12: textos limpiados con textos/fichas/fix_antiguas_epub.py (La Henriada, de Wikisource).
+    "discurso-del-metodo-descartes": dict(route="/descartes-discurso-del-metodo-pdf/", color="negro", unidad="partes",
+                                          numerar="", number=120),
+    "voltaire-el-ingenuo": dict(route="/voltaire-el-ingenuo/", color="verde", unidad="capítulos", numerar="", number=122),
+    "voltaire-el-hombre-de-los-cuarenta-escudos": dict(route="/voltaire-el-hombre-de-los-cuarenta-escudos/", color="ocre",
+                                                       unidad="capítulos", numerar="", number=123),
+    "voltaire-la-princesa-de-babilonia": dict(route="/voltaire-la-princesa-de-babilonia/", color="burdeos",
+                                              unidad="partes", numerar="", number=124),
+    "robinson-crusoe-defoe": dict(route="/robinson-crusoe-pdf-daniel-defoe/", color="azul", unidad="capítulos",
+                                  numerar="", number=125),
+    "voltaire-la-henriada": dict(route="/voltaire-la-henriada/", color="negro", unidad="cantos", numerar="", number=126),
+    # Platón, traducción de Azcárate (1871-72), desde el facsímil: facsimil.py → textos/fichas/ocr_platon.py.
+    "menexeno-platon": dict(route="/menexeno-platon/", color="ocre", unidad="partes", numerar="", number=127),
+    "hipias-mayor-platon": dict(route="/hipias-mayor-platon/", color="burdeos", unidad="partes", numerar="", number=128),
+    "timeo-platon": dict(route="/timeo-platon/", color="azul", unidad="partes", numerar="", number=129),
+    "critias-platon": dict(route="/critias-platon/", color="verde", unidad="partes", numerar="", number=130),
+    "epinomis-platon": dict(route="/epinomis-platon/", color="negro", unidad="partes", numerar="", number=131),
 }
 
 
@@ -57,8 +74,12 @@ def numbered(chapters, mode):
 
 
 def main():
+    """Sin argumentos procesa todas; con slugs, solo esas (python textos/fichas/lectura_antiguas.py slug1 slug2)."""
     fichas = load_books()
+    only = set(sys.argv[1:])
     for number, (slug, conf) in enumerate(BOOKS.items(), start=NUMBER_START):
+        if only and slug not in only:
+            continue
         config = TEXTS / f"{slug}.json"
         if not config.exists():
             print("sin texto:", slug)
@@ -73,11 +94,11 @@ def main():
         (TEXTS / f"{slug}.txt").write_text("\n".join(blocks), encoding="utf-8")
         title, author, unit = meta["title"], meta["author"], conf["unidad"]
         meta["book_route"] = conf["route"]
-        meta["author_route"] = data.get("ruta_autor", "")
+        meta["author_route"] = data.get("ruta_autor") or meta.get("author_route", "")
         meta["description"] = (f"{title} de {author}: resumen, ideas principales y el libro completo para leer online "
                                f"gratis o descargar en PDF. {data['genero']} sobre {data['tema']}.")[:300]
-        meta["intro"] = f"<p>{data['resumen'][0]}</p><p>Aquí puedes leer {conf.get('alcance', title + ' completo')}, dividido en {unit}. " \
-                        "Se respeta la ortografía de la edición original.</p>"
+        reading = conf.get("lectura") or f"Aquí puedes leer {conf.get('alcance', title + ' completo')}, dividido en {unit}."
+        meta["intro"] = f"<p>{data['resumen'][0]}</p><p>{reading} Se respeta la ortografía de la edición original.</p>"
         meta.setdefault("cover", {}).update({"color": conf["color"], "number": conf.get("number", number)})
         for chapter in meta["chapters"]:
             if not chapter.get("summary"):

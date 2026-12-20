@@ -66,11 +66,8 @@ def ads(document, resumen):
     if 'class="adsbygoogle"' in document.split("<main", 1)[-1]:
         return document
     document = document.replace('<div class="entry"', (AD_TOP if resumen else AD_BOX) + '<div class="entry"', 1)
-    closing = AD_BOX if resumen else AD.format(kind="article", style="display:block;text-align:center", slot="7374922556",
-                                               attrs='data-ad-layout="in-article" data-ad-format="fluid"')
-    if '<section class="related">' in document:
-        return document.replace('<section class="related">', closing + '<section class="related">', 1)
-    return document.replace("</article></main>", closing + "</article></main>", 1)
+    # Sin bloque de cierre: el in-article y el del final apenas se veían (limpiar_anuncios.py).
+    return document
 
 
 def guide_callout(document, route, guides):

@@ -62,7 +62,13 @@
   const progress = document.createElement('div'); progress.className = 'book-progress'
   const progressFill = document.createElement('span'); progress.append(progressFill)
   status.append(statusText, progress)
-  controls.append(btnPrev, status, btnNext)
+  // Al cambiar de capítulo se navega con un enlace de verdad (no con location.href): así
+  // AdSense puede mostrar la viñeta entre capítulos, como en cualquier otra página.
+  const link = (cls, text, href) => { const a = Object.assign(document.createElement('a'), { className: 'book-nav ' + cls, textContent: text, href }); a.hidden = true; return a }
+  const linkPrev = link('prev', '← Capítulo anterior', data.prev ? data.prev + '#final' : '')
+  const linkNext = link('next', 'Capítulo siguiente →', data.next || '')
+  linkNext.addEventListener('click', () => { const all = readAll(); all[data.book] = { ...all[data.book], route: data.next, position: 0 }; writeAll(all) })
+  controls.append(btnPrev, linkPrev, status, btnNext, linkNext)
   const note = document.createElement('p'); note.className = 'book-bookmark-note'
   const toggle = Object.assign(document.createElement('button'), { className: 'book-mode-toggle', type: 'button' })
   book.after(controls, note, toggle)
@@ -141,8 +147,10 @@
     const atStart = page === 0, atEnd = page + perView >= pages
     btnPrev.disabled = atStart && !data.prev
     btnNext.disabled = atEnd && !data.next
-    btnPrev.textContent = atStart && data.prev ? '← Capítulo anterior' : '← Anterior'
-    btnNext.textContent = atEnd && data.next ? 'Capítulo siguiente →' : 'Siguiente →'
+    btnPrev.textContent = '← Anterior'
+    btnNext.textContent = 'Siguiente →'
+    linkPrev.hidden = !(atStart && data.prev); btnPrev.hidden = !linkPrev.hidden
+    linkNext.hidden = !(atEnd && data.next); btnNext.hidden = !linkNext.hidden
     zonePrev.disabled = btnPrev.disabled; zoneNext.disabled = btnNext.disabled
     note.textContent = 'Marcapáginas guardado automáticamente en este navegador.'
     jumpInput.max = pages; jumpInput.value = first; jumpTotal.textContent = `de ${pages}`
@@ -153,8 +161,8 @@
     if (!enabled) return
     const target = page + delta * perView
     if (delta > 0 && target + perView >= pages) window.bibliotecaChapterComplete?.('libro')
-    if (target < 0) { if (data.prev) location.href = data.prev + '#final'; return }
-    if (target >= pages) { if (data.next) { const all = readAll(); all[data.book] = { ...all[data.book], route: data.next, position: 0 }; writeAll(all); location.href = data.next } return }
+    if (target < 0) { if (data.prev) linkPrev.click(); return }
+    if (target >= pages) { if (data.next) linkNext.click(); return }
     page = clampPage(target); render(true, delta)
   }
 

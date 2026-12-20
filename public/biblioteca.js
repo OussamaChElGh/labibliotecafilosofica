@@ -968,7 +968,7 @@ if(document.querySelector('.reader-v2')){
   const CLIENT = 'ca-pub-6008420349068161';
   const SLOT_MEDIO = '1887934644';   // contenido-medio (display adaptable)
   const SLOT_CAPITULO = '6569903387'; // lector-bottom, al acabar el capítulo
-  const MIN_GAP = 1300;  // px mínimos entre anuncios
+  const MIN_GAP = 1100;  // px mínimos entre anuncios
   const START = 700;     // nada en la primera pantalla del artículo
 
   // El <ins> se crea al acercarse el lector: push({}) rellena el primer <ins> pendiente de la
@@ -1004,9 +1004,13 @@ if(document.querySelector('.reader-v2')){
   const place = () => {
     const pager = article.querySelector('.chapter-pager');
     if (pager) {
-      // Capítulo: un bloque tras la paginación (y tras el boletín, si está), lejos del texto.
-      let anchor = pager;
-      if (anchor.nextElementSibling?.classList.contains('boletin-box')) anchor = anchor.nextElementSibling;
+      // Capítulo: un bloque justo al acabar el texto (bajo los controles del libro), antes de la
+      // paginación y del boletín; nunca entre párrafos. Sin libro, tras la paginación.
+      let anchor = article.querySelector('.book-mode-toggle');
+      if (!anchor) {
+        anchor = pager;
+        if (anchor.nextElementSibling?.classList.contains('boletin-box')) anchor = anchor.nextElementSibling;
+      }
       const aside = make(SLOT_CAPITULO, 'capitulo');
       anchor.after(aside);
       arm(aside);
@@ -1015,9 +1019,10 @@ if(document.querySelector('.reader-v2')){
     // Guías, fichas y artículos: antes de algunos h2, espaciados, sin pisar otros anuncios ni el boletín.
     const top = (el) => el.getBoundingClientRect().top + scrollY;
     const base = top(article);
-    // Uno cada ~2.500 px de artículo, hasta 5, repartidos a lo largo de la página.
+    // Uno cada ~2.500 px de artículo, hasta 8, repartidos a lo largo de la página
+    // (≈11 % de la altura: muy por debajo del 30 % que tolera la Coalition for Better Ads).
     const height = article.offsetHeight;
-    const max = Math.min(5, Math.floor(height / 2500));
+    const max = Math.min(8, Math.floor(height / 2500));
     const gap = Math.max(MIN_GAP, (height / (max + 1)) * 0.75);
     const heads = [...article.querySelectorAll('h2, h3')].filter((h) =>
       !h.closest('aside, details, nav, .boletin-box, .chapter-pager, .quick-answer, .guide-callout, .paper-box'));

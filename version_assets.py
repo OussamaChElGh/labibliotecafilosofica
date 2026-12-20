@@ -5,6 +5,7 @@ cambiar la URL los lectores habituales siguen viendo la versión antigua tras un
 Ejecútalo después de tocar cualquiera de ASSETS. Idempotente: python version_assets.py
 """
 import hashlib
+import time
 import re
 from pathlib import Path
 
@@ -42,7 +43,16 @@ def main():
             d = f.read()
         new = pattern.sub(lambda m: f'{m.group(1)}/{m.group(2)}?v={hashes[m.group(2)]}{m.group(1)}', d)
         if new != d:
-            page.write_text(new, encoding="utf-8", newline="")
+            for intento in range(5):  # en Windows el antivirus a veces bloquea un instante el archivo
+                try:
+                    with open(page, "r+", encoding="utf-8", newline="") as f:
+                        f.write(new)
+                        f.truncate()
+                    break
+                except OSError:
+                    if intento == 4:
+                        raise
+                    time.sleep(1)
             changed += 1
     print(f"{changed} páginas actualizadas: " + ", ".join(f"{a}?v={h}" for a, h in hashes.items()))
 

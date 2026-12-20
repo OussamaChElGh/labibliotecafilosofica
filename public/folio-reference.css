@@ -228,3 +228,5 @@ body[data-paper=noir] .account-dialog{background:#1d2421;color:#e9ece8}
 /* Boletín dentro del texto de capítulos, guías y artículos: una columna */
 .boletin-box--en-texto{grid-template-columns:1fr;gap:16px;max-width:none;margin:36px 0;padding:26px 26px 22px}.reading.reader-article .boletin-box.boletin-box--en-texto h2{font-size:clamp(22px,2.4vw,28px);line-height:1.15;margin:4px 0 6px}
 @media(max-width:760px){.hero-desk-card .hero-desk-media{display:none}.reading.reader-article .boletin-box.boletin-box--en-texto h2{font-size:23px}.account-pill{min-height:38px;padding:0 12px 0 10px;font-size:12px}.account-dialog{padding:26px 20px 18px}.account-dialog h2{font-size:24px}}
+.ad-slot--medio{min-height:280px;margin:40px auto}
+.ad-slot--capitulo{min-height:280px;margin:48px auto 32px}

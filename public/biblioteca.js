@@ -955,3 +955,87 @@ if(document.querySelector('.reader-v2')){
     setTimeout(() => ('requestIdleCallback' in window ? requestIdleCallback(go, { timeout: 4000 }) : go()), 6000);
   }
 })();
+
+// Bloques manuales de AdSense colocados según el tipo de página. Los anuncios automáticos
+// in-page están apagados en AdSense; siguen el ancla y la viñeta. Cada bloque se pide cuando
+// el lector se acerca (más visibilidad, mejor puja). En los capítulos nunca entre párrafos.
+;(() => {
+  if (!document.querySelector('script[src*="adsbygoogle.js"]')) return;
+  const path = location.pathname;
+  if (path === '/' || /^\/(mi-biblioteca|boletin|politica-de-privacidad)\//.test(path)) return;
+  const article = document.querySelector('.reader-article, main article.reading');
+  if (!article) return;
+  const CLIENT = 'ca-pub-6008420349068161';
+  const SLOT_MEDIO = '1887934644';   // contenido-medio (display adaptable)
+  const SLOT_CAPITULO = '6569903387'; // lector-bottom, al acabar el capítulo
+  const MIN_GAP = 1300;  // px mínimos entre anuncios
+  const START = 700;     // nada en la primera pantalla del artículo
+
+  // El <ins> se crea al acercarse el lector: push({}) rellena el primer <ins> pendiente de la
+  // página, así que solo debe haber uno sin procesar cuando se llama.
+  const fill = (aside) => {
+    if (aside.dataset.pedido) return;
+    aside.dataset.pedido = '1';
+    const ins = document.createElement('ins');
+    ins.className = 'adsbygoogle';
+    ins.style.display = 'block';
+    Object.assign(ins.dataset, { adClient: CLIENT, adSlot: aside.dataset.slot, adFormat: 'auto', fullWidthResponsive: 'true' });
+    aside.append(ins);
+    try { (window.adsbygoogle = window.adsbygoogle || []).push({}); } catch {}
+  };
+  const observer = 'IntersectionObserver' in window
+    ? new IntersectionObserver((entries) => entries.forEach((e) => {
+        if (!e.isIntersecting) return;
+        observer.unobserve(e.target);
+        fill(e.target);
+      }), { rootMargin: '800px 0px' })
+    : null;
+
+  const make = (slot, kind) => {
+    const aside = document.createElement('aside');
+    aside.className = `ad-slot ad-slot--${kind}`;
+    aside.setAttribute('aria-label', 'Publicidad');
+    aside.dataset.slot = slot;
+    aside.innerHTML = '<p class="ad-slot-label">Publicidad</p>';
+    return aside;
+  };
+  const arm = (aside) => (observer ? observer.observe(aside) : fill(aside));
+
+  const place = () => {
+    const pager = article.querySelector('.chapter-pager');
+    if (pager) {
+      // Capítulo: un bloque tras la paginación (y tras el boletín, si está), lejos del texto.
+      let anchor = pager;
+      if (anchor.nextElementSibling?.classList.contains('boletin-box')) anchor = anchor.nextElementSibling;
+      const aside = make(SLOT_CAPITULO, 'capitulo');
+      anchor.after(aside);
+      arm(aside);
+      return;
+    }
+    // Guías, fichas y artículos: antes de algunos h2, espaciados, sin pisar otros anuncios ni el boletín.
+    const top = (el) => el.getBoundingClientRect().top + scrollY;
+    const base = top(article);
+    // Uno cada ~2.500 px de artículo, hasta 5, repartidos a lo largo de la página.
+    const height = article.offsetHeight;
+    const max = Math.min(5, Math.floor(height / 2500));
+    const gap = Math.max(MIN_GAP, (height / (max + 1)) * 0.75);
+    const heads = [...article.querySelectorAll('h2, h3')].filter((h) =>
+      !h.closest('aside, details, nav, .boletin-box, .chapter-pager, .quick-answer, .guide-callout, .paper-box'));
+    let placed = 0;
+    for (const h of heads) {
+      if (placed >= max) break;
+      const y = top(h);
+      if (y - base < START) continue;
+      const taken = [...document.querySelectorAll('.ad-slot, .boletin-box')].map(top);
+      if (taken.some((t) => Math.abs(t - y) < gap)) continue;
+      if (base + article.offsetHeight - y < 500) continue; // no al final del todo
+      if (h.previousElementSibling?.matches('h2, h3, .ad-slot')) continue; // no entre título y subtítulo
+      const aside = make(SLOT_MEDIO, 'medio');
+      h.before(aside);
+      placed += 1;
+      arm(aside);
+    }
+  };
+  const run = () => ('requestIdleCallback' in window ? requestIdleCallback(place, { timeout: 2500 }) : setTimeout(place, 300));
+  if (document.readyState === 'complete') run(); else addEventListener('load', run, { once: true });
+})();
